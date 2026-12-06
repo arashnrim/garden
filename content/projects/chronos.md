@@ -6,7 +6,7 @@ title: Chronos
 ---
 Chronos is a shared calendar tool that displays availability info at a glance. It's primarily a web UI for seeing at-a-glance info of availability based on a shared calendar in Google Calendar, since my current team keeps track of offs, leaves, and other general unavailabilities there. While this gives easy-to-see, at-a-glance info of who would be unavailable, there isn't a way to see who's left. This little tool was therefore built to quickly determine this, based on a config file.
 
-[Visit the GitHub repository here!](https://github.com/arashnrim/chronos)
+[Visit the GitHub repository here](https://github.com/arashnrim/chronos) and [check out the live site here](https://chronos.ns.arash.codes) (auth required)!
 
 # Devlog
 
@@ -14,7 +14,7 @@ Chronos is a shared calendar tool that displays availability info at a glance. I
 
 The more I handle this project, the more I'm wondering if I'm just interacting with another React-heavy app. The only difference with this one is that the overall wrapper is an Astro site, but most of the processing and interactive elements are being handled by a React island instead. I wonder if I should've gone for [Next.js](https://nextjs.org) this whole time?
 
-Re: vibe coding; I'm realising a pattern where the LLM I'm using, with its harness, doesn't really understand the conceptual links between components. With this particular scenario of React components, I think this is where a knowledgeable developer can step in with knowledge of things like React Contexts to refactor the code and enhance its overall stability. Vibe coding lowers the barrier to entry to creating something with code, but how *well* it's written is still dependent on human review and knowledge of frameworks. [See this commit](https://github.com/arashnrim/chronos/commit/8bfbd2458167aa7b8030bdf080efd0d9d9909653) as an example.
+Re: vibe coding; I'm realising a pattern where the LLM I'm using, with its harness, doesn't really understand the conceptual links between components. With this particular scenario of React components, I noticed that there's a lot of code smells — not really unworkable code, but implementations I wouldn't have considered was good practice (e.g. prop drilling, items that may be better shared across many different components being passed as props instead). I think this is where a knowledgeable developer can step in with knowledge of things like React Contexts to refactor the code and enhance its overall stability. Vibe coding lowers the barrier to entry to creating something with code, but how *well* it's written is still dependent on human review and knowledge of frameworks. [See this commit](https://github.com/arashnrim/chronos/commit/8bfbd2458167aa7b8030bdf080efd0d9d9909653) as an example.
 
 Also, people can introduce stubborn code preferences — like for me, I'm painfully insistent on arrow functions over `function`, and I have no idea why.
 
