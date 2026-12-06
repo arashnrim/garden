@@ -3,7 +3,6 @@ title: Arash's guestbook
 created: 2026-03-23
 tags:
   - spark
-  - project
 ---
 I've been inspired by the many different guestbooks as I explored [[personal-internet|the personal internet]], so what better time to have my own one than now? I wrecked my brain whether I should use something tried-and-tested or to create one of my own — ultimately, I leaned towards the latter because I should remind myself about the joy (and pain) of creating from scratch.
 

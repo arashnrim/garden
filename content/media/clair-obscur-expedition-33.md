@@ -4,6 +4,7 @@ created: 2025-11-16
 tags:
   - thoughts
   - ember
+developer: Sandfall Interactive
 ---
 > [!warning] Spoilers ahead!
 > 

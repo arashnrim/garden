@@ -3,6 +3,10 @@ title: Music as a function of memory
 tags:
   - spark
 ---
+> [!success] Published!
+> 
+> This post has been published on my blog — [read it here](https://blog.arash.codes/posts/music-as-a-function-of-memory).
+
 I previously wrote [a blog post](https://blog.arash.codes/posts/music-as-a-function-of-memory) about this. Throughout my life, I've had certain songs that I've been drawn to so much in a recurring manner that they've eventually become "theme songs" for parts of my life. Here's a collection of some of these songs, just for brevity and memory.
 
 - [Good Times by All Time Low](https://song.link/s/3aAoy02NwrmZcqXYYjqNh2) representing my Sec 4 year — the song feels bittersweet because it's so enjoyable to listen to (its melody was what drew me in at first), but the lyrics paint a picture of a hurtful goodbye. Something about the line "I'll hate the goodbye, but I won't forget the good times" hit me well at that time, y'know?

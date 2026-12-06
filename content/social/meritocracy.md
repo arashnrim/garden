@@ -7,6 +7,7 @@ tags:
   - knowledge
 ---
 > [!question] Leading question
+> 
 > What is meritocracy, and is it really fair?
 
 > [!todo] Sources to evaluate

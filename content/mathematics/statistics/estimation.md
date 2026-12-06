@@ -20,6 +20,7 @@ In statistics, estimation is the process of using a sample statistic to estimate
 If the estimator of parameter $\theta$ ($\hat\theta$) is equal to $\theta$, $\hat\theta$ is an unbiased estimator of $\theta$. The unbiased estimate of the population mean is the sample mean.
 
 ## Unbiased estimator of a population's mean
+
 The unbiased estimator of a population's mean is the sample mean. Expressed mathematically:
 $$
 \hat \mu = \bar X = \frac {\sum X} n
@@ -34,6 +35,7 @@ $$
 $$
 
 ## Unbiased estimator of a population's variance
+
 The unbiased estimator of a population's variance is the sample variance. Expressed mathematically:
 $$
 \hat {\sigma^2} = S^2 = \frac {\sum (X - \bar X)^2} {n - 1} = \frac 1 {n - 1} (\sum X^2 - \frac {(\sum X)^2} {n})
@@ -51,6 +53,7 @@ It is not practically possible that a point estimate from a given sample is exac
 Where interval estimates are valid, the confidence level of an interval estimate is the probability the interval estimate will contain the parameter. Confidence levels usually are 90%, 95%, or 99%.
 
 ## Confidence intervals of large samples or populations with variance
+
 Where $\bar X$ is the mean of a sample of size $n$, and either:
 - the population is normal with a known variance $\sigma^2$; or
 - the population has a known variance $\sigma^2$ and $n \geq 30$,
@@ -64,6 +67,7 @@ $$
 $$
 
 ## Confidence intervals of small samples or populations with unknown variance
+
 The [[continuous-probability-distribution#$t$-distribution|t-distribution]] is employed here. Where $\bar X$ is the mean of a sample of size $n$, and:
 - the sample size is small ($n < 30$); and
 - the population does not have a known variance $\sigma^2$,
@@ -73,6 +77,7 @@ $$
 $$
 
 ## Confidence intervals of the population proportion
+
 Where $n$ is large ($n \geq 30$), for a $100(1 - \alpha)$% confidence interval for $\mu$, the formula is:
 $$
 \hat p \pm Z_{\frac a 2} (\sqrt {\frac {\hat p \hat q} n})
@@ -87,12 +92,14 @@ where:
 In the formula for calculating a confidence interval, there is a term that is added and subtracted to find the interval. This term in particular is known as the maximum error of the mean, and is the maximum likely difference between the point estimate of the parameter and the actual value of the parameter.
 
 ## Maximum error of the mean for confidence intervals of large samples or populations with variance
+
 The maximum error of the mean for this scenario is as follows:
 $$
 Z_{\frac \alpha 2} (\frac \sigma {\sqrt n})
 $$
 
 ## Maximum error of the mean for confidence intervals of small samples or populations with unknown variance
+
 The maximum error of the mean for this scenario is as follows:
 $$
 t (\frac s {\sqrt n})

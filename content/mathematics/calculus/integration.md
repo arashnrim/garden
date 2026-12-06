@@ -7,7 +7,7 @@ tags:
 ---
 Integration is seen as the reverse process of [[differentiation]], where a derived equation is restored to its original equation. There is a loss when differentiating an equation (i.e., constants are stripped away), which is why integration is only able to add an arbitrary constant $C$ or $K$ to the restored equation.
 
-Has a notation of $\int f(x) \space dx$, read as "the integral of $f(x)$ with respect to $x$". 
+Integration uses the notation $\int f(x) \space dx$, read as "the integral of $f(x)$ with respect to $x$". 
 - $f(x)$ is known as the integrand;
 - $F(x)$ is known as anti-derivative of $f(x)$
 - $C$ an arbitrary constant of integration.
@@ -32,6 +32,7 @@ $$
 $$
 
 ## Reciprocal rule
+
 When the exponent of $x$ is $-1$, it's not possible to use the power rule as it'll leave with a fraction dividing by zero. In this case, this rule is used instead:
 
 $$

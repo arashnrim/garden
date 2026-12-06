@@ -10,6 +10,12 @@ Chronos is a shared calendar tool that displays availability info at a glance. I
 
 # Devlog
 
+**6 December 2026**
+
+From my current observations, the harness + LLM combination I'm using — GitHub Copilot with GPT-6 Luna — feels like it understands the code it reads, but not necessarily how it fits within the wider system. Time and again, I find myself eventually correcting — or maybe more like nagging, tbh — the agent over the changes it's made. Call me opinionated, but I believe this feels like how AI-assisted software development should be like; both human and AI writing code together.
+
+I read a bit more about AI-assisted software development and learned of something called [[approval-fatigue|approval fatigue]], which describes a specific kind of human-in-the-loop failure where the developer becomes fatigued by repetitive, high-volume approval requests by the agent to the point where they often approve actions without scrutinising them.
+
 **28 November 2026**
 
 The more I handle this project, the more I'm wondering if I'm just interacting with another React-heavy app. The only difference with this one is that the overall wrapper is an Astro site, but most of the processing and interactive elements are being handled by a React island instead. I wonder if I should've gone for [Next.js](https://nextjs.org) this whole time?

@@ -12,7 +12,6 @@ y=ax^2 + bx + c
 $$
 
 where:
-
 - $a$ is the quadratic coefficient, which controls the "width" and shape of the parabola ($a < 0 \implies$ sad face, $a > 0 \implies$ smiley face)
 - $b$ is the linear coefficient, which controls the horizontal position and slope at the $y$-intercept
 - $c$ is the constant coefficient, which specifies the $y$-intercept

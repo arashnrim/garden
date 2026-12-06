@@ -5,9 +5,6 @@ tags:
   - spark
   - knowledge
 ---
-
-Intellectual humility refers to the idea that
-
 > People who are intellectually humble know that their beliefs, opinions, and viewpoints are fallible because they realize that the evidence on which their beliefs are based could be limited or flawed or that they may not have the expertise or ability to understand and evaluate the evidence. Intellectual humility involves understanding that we can’t fully trust our beliefs and opinions because we might be relying on faulty or incomplete information or are incapable of understanding the details.
 >
 > [What Does Intellectual Humility Look Like?](https://greatergood.berkeley.edu/article/item/what_does_intellectual_humility_look_like)

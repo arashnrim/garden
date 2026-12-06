@@ -3,7 +3,6 @@ title: Semantica
 date: 2025-06-02
 tags:
   - spark
-  - project
 ---
 A browser extension and digital literacy tool to help you scrutinise and understand the media you consume better.
 
