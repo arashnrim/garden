@@ -1,0 +1,16 @@
+allowBuilds:
+  '@parcel/watcher': true
+  esbuild: true
+minimumReleaseAgeExclude:
+  - '@quartz-community/alias-redirects@1.0.7'
+  - '@quartz-community/canvas-page@1.2.0'
+  - '@quartz-community/comments@1.1.0'
+  - '@quartz-community/description@1.0.4'
+  - '@quartz-community/explorer@1.2.6'
+  - '@quartz-community/folder-page@1.1.6'
+  - '@quartz-community/graph@1.0.11'
+  - '@quartz-community/note-properties@1.3.0'
+  - '@quartz-community/obsidian-flavored-markdown@2.5.6'
+  - '@quartz-community/og-image@1.3.0'
+  - '@quartz-community/short-permalinks@1.2.0'
+  - '@quartz-community/tag-page@1.1.0'

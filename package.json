@@ -38,6 +38,7 @@
   "bin": {
     "quartz": "./quartz/bootstrap-cli.mjs"
   },
+  "packageManager": "pnpm@12.26.0",
   "dependencies": {
     "@clack/prompts": "^1.8.0",
     "@floating-ui/dom": "^1.7.4",
