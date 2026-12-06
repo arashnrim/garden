@@ -5,7 +5,6 @@ tags:
   - spark
   - knowledge
 ---
-
 There's a lot to life that I tend to forget about, but there are always the little things that make life all the more interesting and enjoyable to live in. As I come across them, I hope to update this little list.
 
 > [!question] Leading question

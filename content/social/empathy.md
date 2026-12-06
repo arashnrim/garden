@@ -6,7 +6,6 @@ tags:
   - knowledge
   - thoughts
 ---
-
 The ability to see the world through other people's eyes; to step into the shoes of other people and comprehend what they see, feel, and experience. Involves putting aside personal preconceived ideas and choosing to understand the ideas, thoughts, and needs of others instead.
 
 Empathy involves understanding different perspectives from different target audiences (users). Users may differ through:

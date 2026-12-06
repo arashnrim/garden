@@ -6,7 +6,6 @@ tags:
   - knowledge
   - thoughts
 ---
-
 The process of actively maintaining and documenting one's learnings in a publicly-accessible manner. It's where the individual opens up their learning process for the public to view.[^1]
 
 > [!todo] Sources to evaluate

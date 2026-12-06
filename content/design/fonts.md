@@ -11,7 +11,7 @@ tags:
 
 # Font foundries and collections
 
-Thank you to these people for sharing their lists: [Mutammim](https://mutammim.com)
+Thanks to [Mutammim](https://mutammim.com) for sharing your list!
 
 * [Fontshare](https://fontshare.com)
 * [Google Fonts](https://fonts.google.com)

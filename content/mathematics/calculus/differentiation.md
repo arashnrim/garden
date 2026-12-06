@@ -6,10 +6,12 @@ tags:
   - knowledge
 ---
 Differentiation is the process of finding the rate of change of one variable compared to another. Useful when the rate of change is non-linear. Given a function $f(x)$, its derivative can be denoted by either:
+
 - $\frac {dy} {dx}$, and the derivative $y'$ (y prime); or
 - $\frac {d} {dx} f(x)$, and the derivative $f'$ (f prime).
 
 Because it deals with the rate of change, differentiation is useful for:
+
 - finding the gradient of a curve at a point;
 - calculating distance, velocity, and acceleration given their graphs;
 - determining the maximum and minimum points of curves;
@@ -19,6 +21,7 @@ Because it deals with the rate of change, differentiation is useful for:
 # Rules
 
 There are five rules that can be implemented to differentiate an equation. These rules include the:
+
 - power rule;
 - sum and difference rule;
 - constant multiple rule;
@@ -38,6 +41,7 @@ $$
 TL;DR, power bring down, power minus one.
 
 ## Sum and difference rule
+
 Expressed with $y$:
 $$
 y = f(x) + g(x) \implies \frac d {dx} [f(x) + g(x)] = f'(x) + g'(x)
@@ -49,12 +53,14 @@ $$
 ## Constant multiple rule
 
 ## Product rule
+
 Expressed with $y$:
 $$
 y = f(x) \times g(x) \implies \frac {dy} {dx} = f(x) \space g'(x) + f'(x) \space g(x) 
 $$
 
 ## Quotient rule
+
 Expressed with $y$:
 $$
 y = \frac {f(x)} {g(x)} \implies \frac {dy} {dx} = \frac {g(x)f'(x) - g'(x)f(x)} {[g(x)]^2}
@@ -62,6 +68,7 @@ $$
 Where possible, attempt to convert the fraction into a form such that the product rule may be applied (e.g., converting $\frac {x+1} {x^2}$ into $(x+1)(x^-2)$).
 
 ## Chain rule
+
 Expressed with $y$, if $y$ is a function of $u$, and $u$ is a function of $x$ (i.e., $y$ is expressed in terms of $u$ and $u$ is expressed in terms of $x$), the chain rule can be formed:
 $$
 \frac {dy} {dx} = \frac {dy} {du} \times \frac {du} {dx}
@@ -70,6 +77,7 @@ $$
 # Differentiating different types of equations
 
 ## Trigonometric equations
+
 Remembering trigonometric equations to differentiate is a bit complicated but still possible.
 
 $$
@@ -107,6 +115,7 @@ Generally, differentiation is used where gradients or rates of changes are invol
 - rates of change.
 
 ## Derivative tests
+
 Derivative tests are used in the first ($f'(x)$) and second ($f''(x)$) derivatives of a function. They are used to determine the nature of stationary points.
 - The first derivative test evaluates $f'(x)$ by getting the values adjacent to the value of $x$. This method can determine whether the point is a maximum, minimum, or inflexion point.
 - The second derivative test evaluates $f''(x)$ by checking whether the value is greater than or less than zero. This method can only determine whether the point is a maximum or minimum point; otherwise, use the first derivative test.

@@ -3,6 +3,7 @@ title: On Earth We're Briefly Gorgeous
 created: 2026-02-17
 tags:
   - spark
+author: Ocean Vuong
 ---
 - [See Open Library page](https://openlibrary.org/works/OL20783698W/On_Earth_We%27re_Briefly_Gorgeous)
 

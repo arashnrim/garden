@@ -73,15 +73,19 @@ $$
 Depending on whether the test static falls in the rejection or acceptance region, difference statements can be said.
 
 ### $z$ falls in the rejection region
+
 When the test statistic falls in the rejection region, the test is said to be statistically significant and means that there is a significant difference between the sample statistic and the hypothesised population parameter.
 
 A conclusion can therefore be made, stating such:
+
 > Since the test statistic $z$ falls in the rejection region, there is sufficient evidence at the $\alpha$% significance level to reject $H_0$. Therefore, we can accept $H_1$.
 
 ### $z$ falls in the acceptance region
+
 When the test statistic falls in the acceptance region, there is insufficient evidence to reject $H_0$, meaning that the test is statistically non-significant.
 
 A conclusion can therefore be made, stating such:
+
 > Since the test statistic $z$ does not fall in the rejection region there is no sufficient evidence at the $\alpha$% significance level to reject $H_0$. Therefore we accept $H_0$.
 
 # $p$-value

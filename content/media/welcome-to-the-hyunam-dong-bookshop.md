@@ -3,6 +3,7 @@ title: Welcome to the Hyunam-dong Bookshop
 created: 2026-06-15
 tags:
   - spark
+author: Hwang Bo-reum
 ---
 - [See Open Library page](https://openlibrary.org/books/OL50659149M/Welcome_to_the_Hyunam-Dong_Bookshop)
 

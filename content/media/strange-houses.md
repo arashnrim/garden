@@ -3,6 +3,7 @@ title: Strange Houses
 created: 2026-05-23
 tags:
   - spark
+author: Uketsu
 ---
 - [See Open Library page](https://openlibrary.org/books/OL60126678M/Strange_Houses)
  

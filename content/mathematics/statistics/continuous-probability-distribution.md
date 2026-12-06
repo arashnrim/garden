@@ -32,6 +32,7 @@ There are certain values that are good to know when it comes to the area bound b
 - $P(\mu - 3\sigma < X < \mu + 3\sigma) = 0.997$
 
 ## Standard normal distribution
+
 To compute the area for different normal curves with different $\mu$ and $\sigma$ values, standardisation needs to be done. This standard form is known as standard normal distribution. A standard normal distribution has the following notation:
 $$
 Z \sim N(0, 1)
@@ -61,6 +62,7 @@ Generally, to perform continuity correction, each discrete number must be treate
 > Provided $X = 1$, correction will be done such that $X$ becomes a range ($0.5 < X < 1.5$).
 
 ### Normal approximation from [[discrete-probability-distribution#Binomial distribution|binomial distribution]]
+
 When a binomial distribution has a high number of independent trails ($n$) and a low probability ($p$), we can approximate the binomial distribution into a normal distribution.
 
 Expressed mathematically, when $n \to \infty, \space p \approx 0.5$ such that $np > 5, nq > 5$,
@@ -68,6 +70,7 @@ $$
 X \sim B(n, p) \approx X \sim N (np, npq)
 $$
 ### Normal approximation from [[discrete-probability-distribution#Poisson distribution|Poisson distribution]]
+
 When a Poisson distribution has an average value ($\lambda$) sufficiently larger than its square root ($\sqrt \lambda$), we can approximate the Poisson distribution into a normal distribution.
 
 Expressed mathematically, when $\lambda > 10$:
@@ -75,6 +78,7 @@ $$
 X \sim P_O (\lambda) \approx X \sim N (\lambda, \lambda)
 $$
 ## Normal approximation to [[sampling#Sampling distribution of the sample mean|sampling distribution of the sample mean]]
+
 If $X_1, X_2, ..., X_n$ is a random sample (of size $n$) taken from a population where $X \sim N (\mu, \sigma^2)$, then the sample mean ($\bar X$) follows a normal distribution.
 
 Expressed mathematically, when $X \sim N (\mu, \sigma^2)$,
@@ -82,6 +86,7 @@ $$
 \bar X \sim N(\mu, \frac {\sigma^2} n)
 $$
 ## Central Limit Theorem
+
 The Theorem states that if $X_1, X_2, ..., X_n$ is a random sample of a large size $n$ (where $n \geq 30$) and $X$ is of any distribution with mean $\mu$ and variance $\sigma^2$, the sample mean ($\bar X$) is approximately normal.
 
 Expressed mathematically, when $n \geq 30$ and $\mu$ and $\sigma^2$ are present,

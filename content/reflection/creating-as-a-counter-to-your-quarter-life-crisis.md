@@ -5,6 +5,10 @@ tags:
   - blog
 title: Creating as a counter to your quarter-life crisis
 ---
+> [!success] Published!
+> 
+> This post has been published on my blog — [read it here](https://blog.arash.codes/posts/creating-as-a-counter-to-your-quarter-life-crisis).
+
 I've since revised the angle this post aims to cover; instead of that adage, I'm emphasising more about the benefits that can come about with creating and what it meant to me as an individual.
 
 - Within the post, I covered things like different perspectives in which creating can help you as an individual — to put yourself out there; to remember yourself; to grow.
