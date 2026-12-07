@@ -8,13 +8,13 @@ tags:
 
 A helpful assistant that runs on a Telegram interface. Started out as a branch from [[homelabbing|my home labbing project]], Pip emerged as a fun experiment for me to see what n8n is capable of with its AI-first workflow capabilities. Currently, I'm experimenting with Hermes Agent to see what agentic systems are capable of — and the risks they play in it as well. This sounds suspiciously close to [another attempt by another dev](https://anselmlong.com/blog/ava?utm_source=garden.arash.codes&utm_medium=referral&utm_campaign=digital-garden&utm_content=projects-pip) I find cool, but that's just a similarity!
 
-The name Pip sounded cute in my head, and it took me an embarrassingly long time to realise it could also be a play on names with Python's package manager, `pip`. Since Hermes Agent runs internally with Python in its scripting, that's pretty fitting!
+The name Pip sounded cute in my head, and it took me an embarrassingly long time to realise it could also be a play on names with [Python's package manager, `pip`](https://pip.pypa.io/en/stable/). Since Hermes Agent runs internally with Python in its scripting, that's pretty fitting!
 
 # In a previous life...
 
-In its infancy, Pip was essentially an n8n workflow that listened for user messages at its bot DM page. n8n is a workflow tool just like any other — it listens for an input, does a process defined by the user, and ends with an output or closure. Pip isn't any different; its input are either webhooks or listening for a Telegram message, the process an [[agentic-systems|agentic AI system]] powered by tools, and the output a response to the webhooks or a reply on Telegram.
+In its infancy, Pip was essentially an [n8n](https://n8n.io/) workflow that listened for user messages at its bot DM page. n8n is a workflow tool just like any other — it listens for an input, does a process defined by the user, and ends with an output or closure. Pip isn't any different; its input being either webhooks or a Telegram message, the process an [[agentic-systems|agentic AI system]] powered by tools, and the output a response to the webhooks or a reply on Telegram.
 
-What's fun are the tools that supercharge the agent's abilities to do things. All of them are custom-made for the services and things I use, so they seem *somewhat* arbitrary but very personally useful. These tools include:
+What's fun to work on are the tools that supercharge the agent's abilities to do things. All of them are custom-made for the services and things I use, so they seem *somewhat* arbitrary but very personally useful. These tools include:
 
 - Web search + knowledge gathering with SearXNG + Wikipedia tools
 - Home lab management tools including Tailscale and command execution tools

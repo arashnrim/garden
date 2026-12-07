@@ -1,3 +1,0 @@
----
-title: Artificial intelligence
----

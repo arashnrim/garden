@@ -29,6 +29,92 @@ The two diagrams below that show different aspects of the home lab:
 
 ![[homelab-service-access-flow.png]]
 
+```mermaid
+graph LR
+
+EXT["External Device<br/>(e.g. iPhone)"]
+
+CLIENT["Tailscale client"]
+
+  
+
+EXT -- "Public-facing endpoint<br/>(i.e. <code>xxx.arash.codes</code>)" --> DNS
+
+EXT -.- CLIENT
+
+CLIENT -- "Public-facing endpoint<br/>(i.e. <code>xxx.arash.codes</code>)" --> DNS
+
+  
+
+subgraph INTERNET["Internet"]
+
+subgraph CF["Cloudflare"]
+
+subgraph DNS["Cloudflare DNS"]
+
+A1["A record<br/>(<code>100.xxx.xxx.xxx</code>)"]
+
+A2["A record<br/>(<code>5.xxx.xxx.xxx</code>)"]
+
+end
+
+end
+
+  
+
+subgraph TS["Tailscale"]
+
+MDNS["MagicDNS"]
+
+end
+
+  
+
+subgraph VPS["VPS<br/>(<code>5.xxx.xxx.xxx)"]
+
+CADDY["Caddy"]
+
+end
+
+  
+
+TIMEOUT@{ shape: stop }
+
+  
+
+A1 -- "Resolves<br/>(Connected to tailnet)" --> CADDY
+
+A1 -- "Fails<br/>(Not connected to tailnet)" --> TIMEOUT
+
+A2 --> CADDY
+
+CADDY -- Reverse-proxies using --> MDNS
+
+end
+
+INTERNET@{ shape: cloud }
+
+  
+
+subgraph HOME["Home Lab Node<br/>(e.g. Raspberry Pi, Mac mini, ThinkCentre)"]
+
+HOME_TS["Tailscale client"]
+
+subgraph DOCKER["Docker"]
+
+SERVICE["Service<br/>(e.g. Joplin Server, n8n)"]
+
+end
+
+HOME_TS --> SERVICE
+
+end
+
+  
+
+MDNS --> HOME_TS
+```
+
 The **service access diagram** (above) shows the way a client (e.g. my phone on the go), can connect to and access the services running in Nusantara through a chain that bridges it to the internet.
 
 The client has two means of connecting:
