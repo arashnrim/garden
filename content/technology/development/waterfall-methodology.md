@@ -8,7 +8,35 @@ tags:
 
 A traditional [[software-development-methodology|methodology]] for information systems development. Known as waterfall because of its strict linear path, where each component depends on the one before it.
 
-![[waterfall-methodology.png]]
+```mermaid
+---
+config:
+    layout: grid
+    grid:
+        placements:
+            ra: { row: 1, column: 1 }
+            design: { row: 2, column: 2 }
+            const: { row: 3, column: 3 }
+            test: { row: 4, column: 4 }
+            install: { row: 5, column: 5 }
+            maint: { row: 6, column: 6 }
+        rowGap: 5
+---
+
+graph TB
+    ra["Requirement analysis"]
+    design["Design"]
+    const["Construction"]
+    test["Testing"]
+    install["Installation"]
+    maint["Maintenance"]
+
+    ra --> design
+    design --> const
+    const --> test
+    test --> install
+    install --> maint
+```
 
 # Evaluation
 

@@ -27,92 +27,46 @@ My home lab's name is *Nusantara*, meaning archipelago[^1] in Malay. I think it'
 
 The two diagrams below that show different aspects of the home lab:
 
-![[homelab-service-access-flow.png]]
-
 ```mermaid
-graph LR
+graph TB
+    ext["External Device<br/>(e.g. iPhone)"]
+    extClient["Tailscale client"]
 
-EXT["External Device<br/>(e.g. iPhone)"]
+    ext -- "Public-facing endpoint<br/>(i.e. <code>xxx.arash.codes</code>)" --> dns
+    ext -.- extClient
+    extClient -- "Public-facing endpoint<br/>(i.e. <code>xxx.arash.codes</code>)" --> dns
 
-CLIENT["Tailscale client"]
+    subgraph internet["Internet"]
+        subgraph cf["Cloudflare"]
+            subgraph dns["Cloudflare DNS"]
+                a1["A record<br/>(<code>100.xxx.xxx.xxx</code>)"]
+                a2["A record<br/>(<code>5.xxx.xxx.xxx</code>)"]
+            end
+        end
+        subgraph ts["Tailscale"]
+            magicDNS["MagicDNS"]
+        end
+        subgraph vps["VPS<br/>(<code>5.xxx.xxx.xxx)"]
+            caddy["Caddy"]
+        end
+        timeout@{ shape: stop }
 
-  
+        a1 -- "Resolves<br/>(Connected to tailnet)" --> caddy
+        a1 -- "Fails<br/>(Not connected to tailnet)" --> timeout
+        a2 --> caddy
+        caddy -- Reverse-proxies using --> magicDNS
+    end
 
-EXT -- "Public-facing endpoint<br/>(i.e. <code>xxx.arash.codes</code>)" --> DNS
+    subgraph home["Home Lab Node<br/>(e.g. Raspberry Pi, Mac mini, ThinkCentre)"]
+        intClient["Tailscale client"]
+            subgraph docker["Docker"]
+                service["Service<br/>(e.g. Joplin Server, n8n)"]
+            end
+        
+        intClient --> service
+    end
 
-EXT -.- CLIENT
-
-CLIENT -- "Public-facing endpoint<br/>(i.e. <code>xxx.arash.codes</code>)" --> DNS
-
-  
-
-subgraph INTERNET["Internet"]
-
-subgraph CF["Cloudflare"]
-
-subgraph DNS["Cloudflare DNS"]
-
-A1["A record<br/>(<code>100.xxx.xxx.xxx</code>)"]
-
-A2["A record<br/>(<code>5.xxx.xxx.xxx</code>)"]
-
-end
-
-end
-
-  
-
-subgraph TS["Tailscale"]
-
-MDNS["MagicDNS"]
-
-end
-
-  
-
-subgraph VPS["VPS<br/>(<code>5.xxx.xxx.xxx)"]
-
-CADDY["Caddy"]
-
-end
-
-  
-
-TIMEOUT@{ shape: stop }
-
-  
-
-A1 -- "Resolves<br/>(Connected to tailnet)" --> CADDY
-
-A1 -- "Fails<br/>(Not connected to tailnet)" --> TIMEOUT
-
-A2 --> CADDY
-
-CADDY -- Reverse-proxies using --> MDNS
-
-end
-
-INTERNET@{ shape: cloud }
-
-  
-
-subgraph HOME["Home Lab Node<br/>(e.g. Raspberry Pi, Mac mini, ThinkCentre)"]
-
-HOME_TS["Tailscale client"]
-
-subgraph DOCKER["Docker"]
-
-SERVICE["Service<br/>(e.g. Joplin Server, n8n)"]
-
-end
-
-HOME_TS --> SERVICE
-
-end
-
-  
-
-MDNS --> HOME_TS
+    magicDNS --> intClient
 ```
 
 The **service access diagram** (above) shows the way a client (e.g. my phone on the go), can connect to and access the services running in Nusantara through a chain that bridges it to the internet.
@@ -122,8 +76,41 @@ The client has two means of connecting:
 - Via a public-facing domain (e.g. `XXX.arash.codes`), through which the request is routed through Cloudflare DNS. The subdomains are routed via A records to a public-facing VPS that handles routing using Caddy. If the service is meant to be private, the A record points to an internal IP used by Tailscale, meaning only a device connected to the tailnet can resolve and connect to it.
 - Directly using Tailscale's MagicDNS (e.g. `100.XXX.XXX.XXX:PORT` or `DEVICE-NAME:PORT`). New or private services are typically connected to this way, until I find the time to update the Caddy configuration on the VPS to include the appropriate subdomain to enable routing. This connection only works if the client is connected to the tailnet using a Tailscale client. Unfortunately, iOS makes this a headache since the `http://` scheme has to also be typed out entirely.
 
+```mermaid
+graph TD
+    internet["Internet"]@{ shape: cloud }
 
-![[homelab-network.png]]
+    subgraph isp["Internet service provider"]
+        cgnat["Carrier-grade NAT"]@{ shape: cloud }
+    end
+
+    internet ==> isp
+
+    subgraph home["Home network"]
+        ont["Optical Network Terminal"]
+        nhld["Non-home lab device"]@{ shape: console }
+        pi["Raspberry Pi"]@{ shape: console }
+        pc["PC"]@{ shape: console }
+        us["Unmanaged switch"]
+        mac-mini["Mac mini"]@{ shape: console }
+        thinkcentre["ThinkCentre"]@{ shape: console }
+        
+        subgraph router["Router"]
+            wap["Wireless access point<br />(Wi-Fi 6)"]
+            ethernet["Ethernet<br />(x4)"]
+        end
+
+        ont --> router
+        ethernet --> nhld
+        ethernet --> pi
+        ethernet --> pc
+        ethernet --> us
+        us --> mac-mini
+        us --> thinkcentre
+    end
+
+    cgnat ==> ont
+```
 
 The **network diagram** (above) shows a technical overview of how the nodes in Nusantara are connected to the internet. Like most household networks, my ISP provisions broadband access through optical fibre. From there, through a series of networking devices (an ONT, consumer router, and unmanaged switch), internet connectivity is provisioned to each node in the network via Wi-Fi and/or Ethernet.
 

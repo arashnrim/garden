@@ -10,9 +10,77 @@ Currently an exploratory project, Ratchet is a Telegram bot I'm making to help a
 - Full information is never retrieved — even if I wanted to, restricted documents are isolated to specific environments (and for good reason!).
 - Access is only granted on a manual basis — meaning every username allowed to interact with the bot is currently someone I know is also authorised.
 
-Currently, the scope of the project only includes manually-transcribed tips and tricks that I've picked up while working, meaning no information regarding any restricted document is being used.
+The scope of the project has widened significantly, but the goals above are still paramount. So far, Ratchet is now an encompassing system that includes:
+
+- An Obsidian vault that gets updated with day-to-day information that might be helpful to track (e.g. last readings, locations)
+- The main Telegram bot, which is primarily used as a read-only interface for the data in the Obsidian vault
+- An API server that bridges the Obsidian vault with the SQLite server through which the data is stored
 
 # Devlog
+
+**11 December 2026**
+
+I'm actually learning a lot about monorepos! I'm quite impressed at how pnpm approaches it, and it makes the linking between the different subpackages pretty seamless — `apps/bot` can talk to and interact with code in `packages/database` with the import `@ratchet/database`, and I think that's a pretty decent implementation of things.
+
+**10 December 2026**
+
+A lot has happened since the last devlog update, but I'll try to compartmentalise and explain:
+
+- The big idea of the project has shifted — what was once just another Telegram bot powered by grammY is now a (planned) monorepo that has the bot code, API code, Python-based parser, and shared packages all in one repository. I'm still learning the ropes of monorepos and implementing it with pnpm, but it seems to be going well! The current project structure looks a bit like:
+
+```tree
+ratchet/
+│
+├── apps/
+│   ├── bot/
+│   │   ├── src/
+│   │   │   ├── commands/
+│   │   │   ├── handlers/
+│   │   │   ├── services/
+│   │   │   └── index.ts
+│   │   ├── package.json
+│   │   └── tsconfig.json
+│   │
+│   └── api/
+│       ├── src/
+│       │   ├── routes/
+│       │   ├── middleware/
+│       │   ├── services/
+│       │   └── index.ts
+│       ├── package.json
+│       └── tsconfig.json
+│
+├── packages/
+│   ├── database/
+│   │   ├── src/
+│   │   │   ├── schema/
+│   │   │   ├── queries/
+│   │   │   ├── migrations/
+│   │   │   └── index.ts
+│   │   ├── drizzle.config.ts
+│   │   └── package.json
+│   │
+│   └── shared/
+│       ├── src/
+│       │   ├── types/
+│       │   └── constants/
+│       └── package.json
+│
+├── parser/
+│   ├── src/
+│   ├── requirements.txt
+│   └── ...
+│
+├── data/
+│   └── tasks.json
+│
+├── docker-compose.yml
+├── pnpm-workspace.yaml
+├── package.json
+├── pnpm-lock.yaml
+├── tsconfig.base.json
+└── README.md
+```
 
 **13 November 2026**
 
