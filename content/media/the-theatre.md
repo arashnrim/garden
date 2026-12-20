@@ -54,3 +54,9 @@ I'm realising lately that I haven't been remembering all the media I've watched 
 
 - [The Martian](https://www.imdb.com/title/tt3659388/) (2015)
 - [His House](https://www.imdb.com/title/tt8508734/) (2020)
+- [Dune: Part One](https://www.imdb.com/title/tt1160419/) (2021)[^💻]
+- [Dune: Part Two](https://www.imdb.com/title/tt15239678/) (2024)[^💻]
+- [Dune: Part Three](https://www.imdb.com/title/tt31378509/) (2026)[^cine]
+
+[^cine]: Watched in cinemas
+[^💻]: Watched on streaming services or digital

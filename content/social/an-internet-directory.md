@@ -17,6 +17,7 @@ As part of me embracing [[personal-internet|a personal internet]], I've been all
 - [clipart studio](https://clipart.studio/?utm_source=garden.arash.codes&utm_medium=referral&utm_campaign=digital-garden&utm_content=an-internet-directory) — a fun tool that revives the cut-out magazine trend of the '00s digitally
 - [Bored Button](https://boredbutton.com?utm_source=garden.arash.codes&utm_medium=referral&utm_campaign=digital-garden&utm_content=an-internet-directory) — a place that brings you around fun places on the internet
 - [quxnet](https://quxnet.net/login?utm_source=garden.arash.codes&utm_medium=referral&utm_campaign=digital-garden&utm_content=an-internet-directory) — a small community designed after the old web
+- [Composer](https://composer.pablostanley.com/) — a pretty humorous account of what it takes to design an LLM chat box
 
 # People
 
