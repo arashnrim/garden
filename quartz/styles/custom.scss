@@ -78,3 +78,25 @@ article {
     line-height: 1.5;
   }
 }
+
+// Custom styling overrides for irregular list behaviors
+
+// Hide the empty bullet span from obsidian-flavored-markdown; WebKit puts it on its own line
+article ul.has-list-bullet > li > .list-bullet:empty {
+  display: none;
+}
+
+// Restore callout margins zeroed by `.page article li > *`
+article li > .callout {
+  margin: 1rem 0;
+}
+
+// Margins don't collapse in the callout's grid, doubling paragraph gaps
+.callout > .callout-content > * {
+  margin-top: 0;
+}
+
+// Callouts have no bottom padding; ensure spacing even when ending in a list (nested lists get no margin)
+.callout > .callout-content > :last-child {
+  margin-bottom: 1rem;
+}
