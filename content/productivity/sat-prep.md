@@ -4,11 +4,13 @@ created: 2026-04-04
 tags:
   - spark
 ---
+
 I'm currently gearing up for the [dSAT](https://satsuite.collegeboard.org/sat), and this space aims to capture all the knowledge I need to catch up. It's been a while since I did any kind of maths, so I'll need to work towards remembering even basic concepts...
 
 I hope to document how I've been preparing for it over time. Time is a bit tight, especially with [NS](https://www.ns.gov.sg/web/about-us) as a hinderance, but I'll try my best!
 
 See also:
+
 - [[mathematics/sat-prep|Math section prep]]
 
 ---

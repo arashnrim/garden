@@ -5,6 +5,7 @@ tags:
   - spark
   - thoughts
 ---
+
 The all-encompassing unification of Apple's [[operating-system|OSes]] — iOS, macOS, iPadOS, tvOS, watchOS, and visionOS — announced in WWDC 2025. Some initial thoughts:
 
 - Interesting that they chose to unify their OS version numbering back to the pre-iOS 7 days, where the version number indicates the year the version is landing _towards_ (26 for 2026, meaning next year's WWDC will unveil 27)

@@ -9,6 +9,7 @@ tags:
 A conceptual model that provides the common basis for the coordination of standards proposed by the International Organisation for Standardisation for the purpose of systems interconnection. Has a derived version: the [[internet-protocol-suite|TCP/IP protocol suite]].
 
 Has seven layers in total, namely the:
+
 1. physical layer;
 2. data link layer;
 3. network layer;

@@ -6,6 +6,7 @@ tags:
   - reflection
   - thoughts
 ---
+
 To what extent are [[digital-gardening|digital gardens]] a personal wiki?
 
 I'd argue that approaching with the idea that a digital garden can compete with encyclopaedias like [Wikipedia](https://en.wikipedia.org) or [Encyclopædia Britannica](https://britannica.com) defeats the purpose of a digital garden, of which is to be a resource that's tended to and nurtured by you. However, I can't deny that there's some overlap in that digital gardens can be a form of [[personal-knowledge-management|knowledge management]] — holding together ideas and notes that you have in the moment. I'm thinking of an analogy of Post-it notes, where you'd tear out a piece and stick it to a board anytime there's something you're curious to follow pops up.

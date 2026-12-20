@@ -36,4 +36,3 @@ An architecture where all computers are considered equals and the load is distri
 - `[+]` Easy to set up as no specialised software or operating system features are needed
 - `[-]` More effort is needed to access and back up resources as they are distributed across computers
 - `[-]` Reduced security as access rights are not administered by a central server
-

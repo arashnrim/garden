@@ -6,6 +6,7 @@ tags:
   - knowledge
   - thoughts
 ---
+
 The major redesign introduced by Apple for all its [[operating-system|OSes]] — iOS, macOS, iPadOS, tvOS, watchOS, and visionOS — as a form of unification. First announced in WWDC 2025 with the release of [[apple-os-26|OS 26]].
 
 As the name suggests, Liquid Glass attempts to reproduce similar effects to the refraction of light on a glass surface — particularly capturing the way light bends near edges and the behaviour of light through a glass object. Liquid Glass also embraces rounded corners as a form of unifying hardware and software.

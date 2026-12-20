@@ -4,8 +4,9 @@ created: 2026-08-08
 tags:
   - spark
 ---
+
 > The **Canvas API** provides a means for drawing graphics via [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) and the [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) [`<canvas>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/canvas) element. Among other things, it can be used for animation, game graphics, data visualization, photo manipulation, and real-time video processing.
-> 
+>
 > - [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
 
 The things that people create with the `<canvas>` element has always intrigued me, and I've been meaning to explore it and check it out a little more. I wonder if I'm able to even play around and experiment a little bit with it on my own to see what I can come up with!

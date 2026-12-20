@@ -5,6 +5,7 @@ tags:
   - spark
   - knowledge
 ---
+
 Enterprise design thinking is a tailor-made approach of [[design-thinking|design thinking]] for large and distributed teams to help them quickly deliver human-centred outcomes to the market. It has three principles in particular to guide teams:
 
 - Focus on user outcomes — driving business by helping users achieve their goals;

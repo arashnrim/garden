@@ -4,6 +4,7 @@ created: 2025-12-28
 tags:
   - spark
 ---
+
 ![[pip.jpg|480]]
 
 A helpful assistant that runs on a Telegram interface. Started out as a branch from [[homelabbing|my home labbing project]], Pip emerged as a fun experiment for me to see what n8n is capable of with its AI-first workflow capabilities. Currently, I'm experimenting with Hermes Agent to see what agentic systems are capable of — and the risks they play in it as well. This sounds suspiciously close to [another attempt by another dev](https://anselmlong.com/blog/ava?utm_source=garden.arash.codes&utm_medium=referral&utm_campaign=digital-garden&utm_content=projects-pip) I find cool, but that's just a similarity!
@@ -14,7 +15,7 @@ The name Pip sounded cute in my head, and it took me an embarrassingly long time
 
 In its infancy, Pip was essentially an [n8n](https://n8n.io/) workflow that listened for user messages at its bot DM page. n8n is a workflow tool just like any other — it listens for an input, does a process defined by the user, and ends with an output or closure. Pip isn't any different; its input being either webhooks or a Telegram message, the process an [[agentic-systems|agentic AI system]] powered by tools, and the output a response to the webhooks or a reply on Telegram.
 
-What's fun to work on are the tools that supercharge the agent's abilities to do things. All of them are custom-made for the services and things I use, so they seem *somewhat* arbitrary but very personally useful. These tools include:
+What's fun to work on are the tools that supercharge the agent's abilities to do things. All of them are custom-made for the services and things I use, so they seem _somewhat_ arbitrary but very personally useful. These tools include:
 
 - Web search + knowledge gathering with SearXNG + Wikipedia tools
 - Home lab management tools including Tailscale and command execution tools
@@ -41,14 +42,14 @@ Since I currently lack a strong device in my home lab that can sufficiently supp
 Some particular goals that I'm looking to accomplish with this experiment is seeing:
 
 - The capabilities of agentic systems now, especially when paired with different models that have their own subtle "personalities" — ways they approach tasks and how they respond back to me.
-	- Whether agentic systems are capable of handling medium-scale personal challenges that may be approachable with code, through solid reasoning and self-recovery upon encountering issues or errors.
+  - Whether agentic systems are capable of handling medium-scale personal challenges that may be approachable with code, through solid reasoning and self-recovery upon encountering issues or errors.
 - The feasibility of using an agentic system now, both in terms of financial (API tokens cost money!) and temporal (having to learn and be patient in correcting issues) resources.
 
 Currently, Pip can be interacted with through two interfaces:
 
 - Through the official Hermes Desktop app, which also allows the configuration of the agent through its settings page
 - Through Telegram, paired to a bot
-	- While this is my current method of interacting with Pip on the go, I'd like to move away from it where possible; interactions with bot accounts are not end-to-end encrypted, and considering the volume and content that Pip might process — involving things like my home lab — it might be good to scout for more secure platforms.
+  - While this is my current method of interacting with Pip on the go, I'd like to move away from it where possible; interactions with bot accounts are not end-to-end encrypted, and considering the volume and content that Pip might process — involving things like my home lab — it might be good to scout for more secure platforms.
 
 # Devlog
 
@@ -57,21 +58,21 @@ Currently, Pip can be interacted with through two interfaces:
 My mind's getting perpetually blown at how well frontier models are able to seemingly understand the intents beneath a pretty short prompt given and perform things exactly the way they're expected to.
 
 - I made a machine user account for Pip on GitHub and worked with it to establish a connection between Pip and its own account and auth flows for GitHub. Namely, some things done include:
-	- Adding credentials to `hermes vault` so that Pip can, on its own, authenticate into its own account using its headless browser should the need for it arise (e.g. interacting with GitHub's GUI if its APIs don't have a particular action).
-	- Establishing email addresses and GPG keys to use for Pip's GitHub account, and successfully allowing Pip to figure out which keys it owns and which to use. There's a guard here against it accidentally using my key; my key is guarded with a passphrase and it doesn't have a TTY interface to enter, so it will fail should it attempt to use the wrong key.
+  - Adding credentials to `hermes vault` so that Pip can, on its own, authenticate into its own account using its headless browser should the need for it arise (e.g. interacting with GitHub's GUI if its APIs don't have a particular action).
+  - Establishing email addresses and GPG keys to use for Pip's GitHub account, and successfully allowing Pip to figure out which keys it owns and which to use. There's a guard here against it accidentally using my key; my key is guarded with a passphrase and it doesn't have a TTY interface to enter, so it will fail should it attempt to use the wrong key.
 - To test its autonomy, I gave Pip a first instruction that dabbled with GitHub, Git, and even having to interact with GitHub's web UI. Namely, I asked it to:
-	1. Create a working space and a Git repo for its special repository (`justcallpip-bot/justcallpip-bot`).
-	2. Create the repository on GitHub at `justcallpip-bot/justcallpip-bot`.
-	3. Link the local working directory to the GitHub repo, likely by using `git remote`.
-	4. Write the README.
-	5. Go through the `git add` + `git commit` + `git push` flow autonomously.
-	6. Conclude and confirm, then report back.
+  1.  Create a working space and a Git repo for its special repository (`justcallpip-bot/justcallpip-bot`).
+  2.  Create the repository on GitHub at `justcallpip-bot/justcallpip-bot`.
+  3.  Link the local working directory to the GitHub repo, likely by using `git remote`.
+  4.  Write the README.
+  5.  Go through the `git add` + `git commit` + `git push` flow autonomously.
+  6.  Conclude and confirm, then report back.
+  - What surprised me the most was just how well it handled everything without needing much of my input. To be fair, this is a pretty basic task, but to see it done so well autonomously with it thinking naturally is pretty surprising!
 
-	- What surprised me the most was just how well it handled everything without needing much of my input. To be fair, this is a pretty basic task, but to see it done so well autonomously with it thinking naturally is pretty surprising!
 - I then made Pip remember to do the following for all of its GitHub repos moving forward, mostly to see if it'll remember with its long-term Honcho memory now set up:
-	- Disable Issues, Pull requests, and Wikis (I think this is an API-callable setting).
-	- Uncheck Releases and Deployments from the repository's sidebar settings (a UI-only setting, meaning Pip needs to spawn a headless browser and navigate to clear this).
-	- Invite my primary GitHub user account as a collaborator to the repository.
+  - Disable Issues, Pull requests, and Wikis (I think this is an API-callable setting).
+  - Uncheck Releases and Deployments from the repository's sidebar settings (a UI-only setting, meaning Pip needs to spawn a headless browser and navigate to clear this).
+  - Invite my primary GitHub user account as a collaborator to the repository.
 
 **14 November 2026**
 
@@ -83,6 +84,5 @@ My mind's getting perpetually blown at how well frontier models are able to seem
 - Hermes Agent's ability to self-learn skills is pretty remarkable, and I think this is a strong unique selling point to truly making it an agentic system that can run on its own. YMMV though, since Hermes Agent's only as strong as the LLM connected to it; LFM3-1.7B was surprisingly solid, but is still as bad as any sub-30 billion parameter model can do.
 - I've cautiously added connections to the most sensitive of my development tools and its stack, including GitHub, Cloudflare, Vercel, and even Komodo (the web interface for managing Docker containers — the services running on my home lab). Whether by my own paranoia or something the harness cared to remember, Pip also seems to share a similar trait of being overly cautious before performing something. Like father, like son, I guess?
 - I've run an experiment where I got Pip to perform most of the process of adding a new service to my home lab — namely, to create an appropriate Docker Compose file in the home lab repo, create a new Stack on Komodo, then configure it properly to launch and deploy it.
-	- Pip stopped at certain important points which, to me, felt like adequate stopping points for the human in the loop to continue: configuring the Stack in Komodo with environment variables and before pushing the newly-created Compose file to GitHub (granted, this is more of a technical limitation with `pinentry` being GUI-based and interactive), etc.
-	- I'm surprised that Pip learnt my caution to limit exposure of sensitive information to the prompt history itself so that the LLM provider doesn't receive as much; or, honestly, it could just be Pip saying this to me for assurance while sending entire file contents to the provider anyway — the likelihood of entire file contents being leaked through tool uses is pretty high.
-
+  - Pip stopped at certain important points which, to me, felt like adequate stopping points for the human in the loop to continue: configuring the Stack in Komodo with environment variables and before pushing the newly-created Compose file to GitHub (granted, this is more of a technical limitation with `pinentry` being GUI-based and interactive), etc.
+  - I'm surprised that Pip learnt my caution to limit exposure of sensitive information to the prompt history itself so that the LLM provider doesn't receive as much; or, honestly, it could just be Pip saying this to me for assurance while sending entire file contents to the provider anyway — the likelihood of entire file contents being leaked through tool uses is pretty high.

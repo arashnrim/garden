@@ -12,6 +12,7 @@ The method in which data is being transmitted to and from. There are usually two
 - [[wireless-transmission-medium|wireless transmission mediums]].
 
 When considering the medium of choice, there are usually multiple factors that come into play to settle the score. They include the:
+
 - maximum speed (rate of transmission);
 - distance;
 - security;

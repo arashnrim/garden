@@ -13,18 +13,22 @@ A requirement is a function or condition that a system must be able to perform, 
 # Requirement types
 
 There are two types of requirements to be considered when eliciting requirements:
+
 - functional requirements: describes what the system does or is expected to do (e.g., calculations, data manipulation, and processing); and
 - non-functional requirements: describes how well the system provides the functional requirements (e.g., performance, security, supportability, and reliability).
 
 # Techniques
 
 There are three techniques used to investigate the requirements of a system:
+
 - [[#Background reading|background reading]];
 - [[#Interviews|interviews]]; and
 - observation.
 
 ## Background reading
+
 Used to understand the organisation and its business objectives through public sources of information (e.g., company reports, organisational charts, policy manuals, job descriptions, and documentation of existing systems).
 
 ## Interviews
+
 Used to get an in-depth understanding of the organisation's objectives, users' requirements, and people's roles.

@@ -4,6 +4,7 @@ created: 2026-08-03
 tags:
   - spark
 ---
+
 This phrase, attributed to Stafford Beer, describes a heuristic in systems thinking where there is "no point in claiming that the purpose of a system is to do what it constantly fails to do". It highlights that complex systems reflect their underlying incentives, constraints, and structural incentives over human wishes and intention.
 
 Some examples of this phrase in action:

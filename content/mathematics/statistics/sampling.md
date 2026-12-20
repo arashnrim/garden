@@ -5,6 +5,7 @@ tags:
   - spark
   - knowledge
 ---
+
 In statistics, sampling refers to the process of extracting a subset of a population. Done either due to constraints around:
 
 - time consumption;
@@ -18,7 +19,7 @@ Statistics are often used to infer population parameters.
 
 |    Term    | Definition                                                                         |
 | :--------: | :--------------------------------------------------------------------------------- |
-| Population | An entire group of entities of which data can be collected from                     |
+| Population | An entire group of entities of which data can be collected from                    |
 |   Sample   | A subset of a population; a smaller group of entities selected from the population |
 | Parameter  | A numerical measurement collected from a population                                |
 | Statistic  | A numerical measurement computed from a sample                                     |

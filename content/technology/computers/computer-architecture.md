@@ -13,7 +13,7 @@ Describes how a [[computer|computer]] is designed and built to function, includi
 There may be many kinds of computer architecture, but a popular one (that is used in current studies) is the von Neumann computer architecture. The architecture describes a computer with the following components:
 
 - a [[central-processing-unit|central processing unit]] with both an arithmetic logic unit and registers;
-	- control units that include an instruction register and program counter;
+  - control units that include an instruction register and program counter;
 - memory to store data and instructions;
 - external secondary storage; and
 - input and output mechanisms.

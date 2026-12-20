@@ -4,10 +4,11 @@ created: 2026-04-19
 tags:
   - spark
 ---
+
 Cognitive offloading refers to the use of external aids to reduce mental effort and conserve resources for more meaningful activities. We all engage with it to some degree in our daily lives, but the question that always remains is whether doing too much of cognitive offloading plays a strong contributing factor to overall cognitive decline.
 
 > [!todo] Sources to evaluate
-> 
+>
 > - [Cognitive offloading or cognitive overload? How AI alters the mental architecture of coping](https://pmc.ncbi.nlm.nih.gov/articles/PMC12678390/)
 
 The following are examples of cognitive offloading, but are not inherently seen as a bad thing:

@@ -12,10 +12,10 @@ The process of enclosing certain information. In the context of object-oriented 
 
 Many OOP-based languages utilise access specifiers to implement encapsulation in code. The following are some examples of certain access specifiers used:
 
-| Access specifier | Visible to objects of other classes _within the namespace_ | Visible to objects of child classes _within the namespace_ | Visible to objects of other classes _outside the namespace_ | Visible to objects of child classes _outside the namespace_ |
-|:-:|:-:|:-:|:-:|:-:|
-| `public` | **Yes** | **Yes** | **Yes** | **Yes** |
-| `private` | No | No | No | No |
-| `protected` | No | **Yes** | No | **Yes** |
-| `internal` | **Yes** | No | No | No |
-| `protected internal` | **Yes** | **Yes** | No | No |
+|   Access specifier   | Visible to objects of other classes _within the namespace_ | Visible to objects of child classes _within the namespace_ | Visible to objects of other classes _outside the namespace_ | Visible to objects of child classes _outside the namespace_ |
+| :------------------: | :--------------------------------------------------------: | :--------------------------------------------------------: | :---------------------------------------------------------: | :---------------------------------------------------------: |
+|       `public`       |                          **Yes**                           |                          **Yes**                           |                           **Yes**                           |                           **Yes**                           |
+|      `private`       |                             No                             |                             No                             |                             No                              |                             No                              |
+|     `protected`      |                             No                             |                          **Yes**                           |                             No                              |                           **Yes**                           |
+|      `internal`      |                          **Yes**                           |                             No                             |                             No                              |                             No                              |
+| `protected internal` |                          **Yes**                           |                          **Yes**                           |                             No                              |                             No                              |

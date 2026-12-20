@@ -10,12 +10,12 @@ A lightweight markup language for creating formatted text using plain-text edito
 
 ## Syntax
 
-| Symbol | Description |
-|:-------:|:------------|
-| `** **` or `* *`  | Bold        |
-| `* *` or `_ _`   | Italicise   |
-| `~ ~` | Strikethrough |
-| `[title](https://example.com)` | Link |
-| `#` to `######` | Headings (H1 to H6) |
-| `-` | List items (non-ordinal)
-| `1.` to `n.` | List items (ordinal)
+|             Symbol             | Description              |
+| :----------------------------: | :----------------------- |
+|        `** **` or `* *`        | Bold                     |
+|         `* *` or `_ _`         | Italicise                |
+|             `~ ~`              | Strikethrough            |
+| `[title](https://example.com)` | Link                     |
+|        `#` to `######`         | Headings (H1 to H6)      |
+|              `-`               | List items (non-ordinal) |
+|          `1.` to `n.`          | List items (ordinal)     |

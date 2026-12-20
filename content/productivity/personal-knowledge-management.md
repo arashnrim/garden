@@ -5,6 +5,7 @@ tags:
   - spark
   - knowledge
 ---
+
 Personal knowledge management refers to the process of consolidating and collecting information that can be used to gather, classify, store, search, retrieve, and share knowledge in daily activities
 
 ## Methods of PKM

@@ -7,4 +7,3 @@ tags:
 ---
 
 A network device that receives and forwards data between separate networks using [[internet-protocol|internet protocols]].
-

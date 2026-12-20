@@ -5,8 +5,9 @@ tags:
   - spark
   - knowledge
 ---
+
 > [!todo] Sources to evaluate
-> 
+>
 > - [AI 2027](https://ai-2027.com/)
 
 A branch under the artificial intelligence umbrella that focuses on creating models that are ethical and safe to use. Depending on how an organisation depends AI safety, it may also include aligning models to organisational values, as is the case with Anthropic and human-centric values with its Claude family of [[large-language-models|models]].

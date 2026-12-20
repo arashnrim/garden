@@ -8,10 +8,6 @@ tags:
 
 A computing programming model that models a system as a collection of objects, of which each object represents a particular part of the system[^1]. Generally involves the use of [[class|classes]] and objects.
 
-Object-oriented programming has four main concepts:
-	- [[encapsulation|encapsulation]];
-	- [[inheritance|inheritance]];
-	- abstract classes and instances; and
-	- polymorphism
+Object-oriented programming has four main concepts: - [[encapsulation|encapsulation]]; - [[inheritance|inheritance]]; - abstract classes and instances; and - polymorphism
 
 [^1]: [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_programming)

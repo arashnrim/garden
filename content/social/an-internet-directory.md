@@ -4,6 +4,7 @@ created: 2026-03-21
 tags:
   - spark
 ---
+
 As part of me embracing [[personal-internet|a personal internet]], I've been allowing myself to follow through with links and exploring different fascinating places and other people's corners of the internet.
 
 # Places

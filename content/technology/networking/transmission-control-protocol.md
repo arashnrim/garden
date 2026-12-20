@@ -11,6 +11,7 @@ A connection-oriented protocol under the [[transport-layer|transport layer of th
 Provides reliable data transfers using acknowledgements, error detection, and recovery.
 
 Common applications that use the TCP include:
+
 - the Hypertext Transfer Protocol (HTTP);
 - the File Transfer Protocol (FTP);
 - telnets;
@@ -20,6 +21,7 @@ Common applications that use the TCP include:
 # Header
 
 Refers to additional metadata that is required to ensure the proper transmission of the data to the relevant destination. Has 11 fields to it, namely the:
+
 - source port spanning 16 bits;
 - destination port spanning 16 bits;
 - sequence number spanning 32 bits;
@@ -27,12 +29,12 @@ Refers to additional metadata that is required to ensure the proper transmission
 - data offset spanning 4 bits;
 - reserved spanning 3 bits;
 - flags spanning 9 bits and contain specific components:
-	- URG (urgent pointer);
-	- ACK (acknowledgement);
-	- PSH (push);
-	- RST (reset);
-	- SYN (synchronise?);
-	- FIN (finish);
+  - URG (urgent pointer);
+  - ACK (acknowledgement);
+  - PSH (push);
+  - RST (reset);
+  - SYN (synchronise?);
+  - FIN (finish);
 - window spanning 16 bits;
 - checksum spanning 16 bits;
 - urgent pointer spanning 16 bits; and

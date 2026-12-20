@@ -11,6 +11,7 @@ A protocol typically employed in the provision and assignment of [[internet-prot
 # Process
 
 The entire process for address assignment can be abbreviated to DORA, which stands for:
+
 1. discovery, where as hosts come online, they contact the DHCP server and make themselves known;
 2. offer, where the DHCP selects an available address and offers the address to the host;
 3. request, where the host confirms and requests the lease of the address; and

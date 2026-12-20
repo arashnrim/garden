@@ -4,6 +4,7 @@ tags:
   - spark
 title: The JavaScript ecosystem
 ---
+
 While [JavaScript](https://ecma-international.org/publications-and-standards/standards/ecma-262/) is renowned for being a language most beginner developers rage at coming from relatively easier languages (i.e., [Python](https://www.python.org/)), it's ubiquitous in modern development and has applicability across a wide range of uses and stacks.
 
 It's pretty interesting to learn more about how a language created exclusively for injecting interactivity in the web became much bigger in the decades that followed. Today, it exists as an ecosystem with many tools and millions of projects created using it.

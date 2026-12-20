@@ -5,6 +5,7 @@ tags:
   - spark
   - knowledge
 ---
+
 Allan variance is a measure of frequency stability in clocks, oscillators, and amplifiers, expressed mathematically as $\sigma^2_y(\tau)$ and abbreviated as AVAR. It can be expressed like so:
 
 $$

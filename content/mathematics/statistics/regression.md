@@ -5,6 +5,7 @@ tags:
   - spark
   - knowledge
 ---
+
 In statistics, regression is a process to analyse two sets of data and work backwards (hence the name) to deduce the relationship between the two sets of data. Should a relationship be found between the two sets, prediction of the value of one set of data given the value of the other can be made.
 
 Often used in statistics as it helps to detect trends that are crucial in real life as they can lead to better decisions in planning; for example, in natural disaster proactiveness and weather forecasts, regression can serve to predict occurrences before they happen.
@@ -32,7 +33,7 @@ There are two notable methods to perform regression on sets of data with a linea
 - line-fitting by eye; and
 - calculating the least squares.
 
-If an equation is given by $y$ in terms of $x$ (i.e., $y = ax + b$), the line fit is known as the regression line of $y$ on $x$. Inversely (i.e., $x  = ay + b$), it is called the regression line of $x$ on $y$
+If an equation is given by $y$ in terms of $x$ (i.e., $y = ax + b$), the line fit is known as the regression line of $y$ on $x$. Inversely (i.e., $x = ay + b$), it is called the regression line of $x$ on $y$
 
 ### Line-fitting by eye
 

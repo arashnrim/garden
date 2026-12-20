@@ -5,6 +5,7 @@ tags:
   - spark
   - knowledge
 ---
+
 Cloud computing refers to the delivery of services over the internet. Also defined as a model for enabling ubiquitous, convenient, on-demand network access to a shared pool of configurable computing resources that can be rapidly provisioned and released with minimal management effort or service provider interaction. Usually includes several common infrastructure used in information technology, including but not limited to:
 
 - virtual machines (compute power);
@@ -14,16 +15,17 @@ Cloud computing refers to the delivery of services over the internet. Also defin
 
 # Terminologies
 
-| Term | Definition |
-|:-:|:-|
-| Availability | Accessible when needed |
-| Tolerance | Ability to withstand a certain amount of failure and remain functional |
-| Scalability | Ability to easily grow in size, capacity, or scope when required, usually based on demand |
-| Elasticity | Ability to scale when required and to reduce when resources are no longer required |
+|     Term     | Definition                                                                                |
+| :----------: | :---------------------------------------------------------------------------------------- |
+| Availability | Accessible when needed                                                                    |
+|  Tolerance   | Ability to withstand a certain amount of failure and remain functional                    |
+| Scalability  | Ability to easily grow in size, capacity, or scope when required, usually based on demand |
+|  Elasticity  | Ability to scale when required and to reduce when resources are no longer required        |
 
 # Characteristics
 
 Cloud computing has several notable characteristics compared to on-premises computing, including:
+
 - on-demand usage (self-service on demand);
 - ubiquitous access (broad network access);
 - multitenancy (resource pooling);

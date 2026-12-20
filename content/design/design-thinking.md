@@ -6,6 +6,7 @@ tags:
   - knowledge
   - thoughts
 ---
+
 Design thinking is a process to help with generating and executing a solution for problems. Often utilising [[human-centred-design|human-centred design]] to come up with humane and usable solutions, design thinking requires innovators to consider people's experiences, to focus on their human needs. It has five distinct steps to the process:
 
 1. [[empathy|Empathise]]
@@ -25,7 +26,7 @@ At this stage, asking questions and interviewing the right audience is crucial t
 Identifying opportunities is important, as it provides a basis that we can use to think of opportunity statements (i.e., sentences that prompt for idea generation using the structure "how might we...?").
 
 - Opportunity statements tend to have the structure of "how might we \<problem with user\> so as to \<impact\>?"
-	- Must clearly include the target audience in the definition
+  - Must clearly include the target audience in the definition
 
 # Target audiences
 

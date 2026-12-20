@@ -9,6 +9,7 @@ tags:
 A set of activities, methodologies, best practices, deliverables, and automated tools stakeholders use to develop and maintain information systems and software. Often related to in different [[software-development-methodology|methodologies]].
 
 Important and frequently used as it ensures:
+
 - consistent process;
 - efficiencies allowing the sharing of resources between projects;
 - the production of consistent documentation that reduces lifetime costs to maintain the systems; and

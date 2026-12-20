@@ -9,12 +9,13 @@ tags:
 A network device that provides a connection between wireless devices up to 100 metres away. Usually connects to wired networks and supplies a wireless network. Most wireless access points create wireless networks conforming to the Wi-Fi standard.
 
 Usually are fitten with several components, including:
+
 - antennae;
 - radio frequency transmitters;
 - radio frequency receivers;
-- RJ45 wired network interface (typically using [[ethernet|Ethernet]]); and a 
+- RJ45 wired network interface (typically using [[ethernet|Ethernet]]); and a
 - power supply.
-	- Most modern APs support Power over Ethernet, a standard or ad hoc system that passes electric power along with data in the Ethernet cabling
+  - Most modern APs support Power over Ethernet, a standard or ad hoc system that passes electric power along with data in the Ethernet cabling
 
 # Multiple-input and multiple-output
 
@@ -28,6 +29,3 @@ where:
 - O refers to the number of output antennae;
 - I refers to the number of input antennae; and
 - S refers to the number of concurrent separate data streams.
-
-
-

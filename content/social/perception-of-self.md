@@ -5,6 +5,7 @@ tags:
   - spark
   - knowledge
 ---
+
 The perception of the self is the subjective awareness of one's identity of experience.
 
 ## What does the self consist of?
