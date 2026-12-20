@@ -22,7 +22,8 @@
     "install-plugins": "pnpm exec tsx ./quartz/plugins/loader/install-plugins.ts",
     "prebuild": "pnpm run install-plugins",
     "changeset": "changeset",
-    "version-packages": "changeset version && npm install --package-lock-only --ignore-scripts --no-audit --no-fund"
+    "version-packages": "changeset version && npm install --package-lock-only --ignore-scripts --no-audit --no-fund",
+    "prepare": "husky"
   },
   "engines": {
     "npm": ">=10.9.2",
@@ -136,8 +137,13 @@
     "@types/ws": "^8.18.1",
     "@types/yargs": "^17.0.35",
     "esbuild": "^0.28.2",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0",
     "prettier": "^3.8.1",
     "tsx": "^4.21.0",
     "typescript": "^7.0.2"
+  },
+  "lint-staged": {
+    "*": "prettier --write --ignore-unknown"
   }
 }
