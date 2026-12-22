@@ -66,11 +66,16 @@ html {
 }
 
 article {
-  a.external {
+  // Links to notes and other sites; heading anchors, tags and footnotes keep Quartz's styles
+  a.external,
+  a.internal-link:not([role="anchor"], :has(> img)) {
     text-decoration: none;
     border: 1px solid var(--color-text);
+    border-radius: 0;
+    background-color: transparent;
     padding: 0 2.5px;
     font-weight: 600;
+    line-height: inherit;
   }
 
   h1,
