@@ -42,6 +42,7 @@
   },
   "packageManager": "pnpm@12.26.0",
   "dependencies": {
+    "@arashnrim/design": "github:arashnrim/design#v0.1.1",
     "@clack/prompts": "^1.8.0",
     "@floating-ui/dom": "^1.7.4",
     "@myriaddreamin/rehype-typst": "^0.7.0",

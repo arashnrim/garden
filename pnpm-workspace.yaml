@@ -14,3 +14,9 @@ minimumReleaseAgeExclude:
   - "@quartz-community/og-image@1.3.0"
   - "@quartz-community/short-permalinks@1.2.0"
   - "@quartz-community/tag-page@1.1.0"
+packageExtensions:
+  # Only the design package's stylesheets are used here, so don't install Astro alongside it
+  "@arashnrim/design":
+    peerDependenciesMeta:
+      astro:
+        optional: true

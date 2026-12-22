@@ -1,4 +1,6 @@
 @use "./variables.scss" as *;
+// Shared tokens with arash.codes and blog.arash.codes (github.com/arashnrim/design)
+@use "../../node_modules/@arashnrim/design/styles/tokens.css";
 
 // put your custom CSS here!
 
@@ -46,8 +48,17 @@ html {
   font-size: $body;
 }
 
+// Quartz's palette, mapped to the design tokens; takes precedence over `theme.colors` in the config
+:root {
+  --light: var(--color-bg);
+  --lightgray: var(--color-surface-strong);
+  --gray: var(--color-text-muted);
+  --darkgray: var(--color-text);
+  --dark: var(--color-text);
+}
+
 *::selection {
-  background-color: #333;
+  background-color: var(--color-selection);
 }
 
 .article-title {
@@ -57,7 +68,7 @@ html {
 article {
   a.external {
     text-decoration: none;
-    border: 1px solid #ffffff;
+    border: 1px solid var(--color-text);
     padding: 0 2.5px;
     font-weight: 600;
   }
@@ -99,4 +110,45 @@ article li > .callout {
 // Callouts have no bottom padding; ensure spacing even when ending in a list (nested lists get no margin)
 .callout > .callout-content > :last-child {
   margin-bottom: 1rem;
+}
+
+// Callouts and quotes, styled after the blog's
+
+.callout {
+  border-width: 3px;
+  border-radius: var(--radius);
+
+  &:is(
+    [data-callout="note"],
+    [data-callout="info"],
+    [data-callout="abstract"],
+    [data-callout="todo"]
+  ) {
+    --color: var(--color-info);
+  }
+
+  &:is([data-callout="question"], [data-callout="warning"]) {
+    --color: var(--color-warning);
+  }
+
+  &:is([data-callout="danger"], [data-callout="failure"], [data-callout="bug"]) {
+    --color: var(--color-danger);
+  }
+
+  &:not([data-callout="quote"]) {
+    --border: color-mix(in srgb, var(--color) 40%, transparent);
+    --bg: color-mix(in srgb, var(--color) 4%, transparent);
+  }
+}
+
+article blockquote {
+  padding: 0.1em 1rem;
+  border: 3px solid var(--color-surface-strong);
+  border-left-width: 5px;
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+article pre,
+article img {
+  border-radius: var(--radius-sm);
 }

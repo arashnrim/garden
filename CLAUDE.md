@@ -24,7 +24,7 @@
 | `quartz.config.yaml`         | **The site config**: title, baseUrl, analytics, theme, colours, fonts, plugin layout |
 | `quartz.config.default.yaml` | Upstream's default config — reference only; diff against it to see customisations    |
 | `quartz/`                    | Upstream engine (build pipeline, CLI, components, styles)                            |
-| `quartz/static/fonts/`       | Self-hosted fonts (General Sans, JetBrains Mono) — `fontOrigin: local`               |
+| `quartz/static/fonts/`       | General Sans and JetBrains Mono, symlinked from `@arashnrim/design`                  |
 | `public/`                    | Build output (gitignored)                                                            |
 | `.quartz/plugins/`           | Installed community plugins cache (gitignored)                                       |
 
@@ -92,8 +92,12 @@ Formatting:
 
 ## Site config notes
 
-- Theme is a near-monochrome dark palette (light and dark modes are nearly identical, both
-  `#0a0a0a` backgrounds); code blocks use `rose-pine`.
+- Theme is a near-monochrome dark palette (light and dark modes are identical, both `#0a0a0a`
+  backgrounds); code blocks use `rose-pine`.
+- Design tokens come from `@arashnrim/design` (shared with arash.codes and blog.arash.codes, pinned
+  to a release tag). `quartz/styles/custom.scss` maps them onto Quartz's variables, so the mapped
+  colours **override** `theme.colors` in `quartz.config.yaml`. Only `tokens.css` is used;
+  `pnpm-workspace.yaml` marks its Astro peer as optional so Astro isn't installed.
 - Analytics: self-hosted Umami at `analytics.arash.codes`.
 - Many components are duplicated with `display: desktop-only` / `mobile-only` variants (ToC,
   graph, recent notes) — when changing one, check its twin.
