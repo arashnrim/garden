@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 ## What this repo is
 
@@ -87,8 +87,9 @@ Formatting:
 
 - Work on `main`. Content updates are committed as `feat: update content`; deps as
   `chore(deps): …`; breaking engine/structure changes with `!build: …` (conventional commits).
-- Upstream merges come in via the `upstream` remote; expect conflicts in `quartz.config.yaml`,
-  `package.json`, and lockfiles.
+- Upgrade Quartz to upstream **release tags only** (e.g. `v5.6.0`), never the tip of `upstream/v5`; no
+  new release means nothing to do. **Follow `UPGRADING.md`, and never run
+  `quartz upgrade` or `quartz restore` here**: they can empty `content/`. Add each upgrade to its log.
 
 ## Site config notes
 

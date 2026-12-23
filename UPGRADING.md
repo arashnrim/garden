@@ -1,0 +1,145 @@
+# Upgrading Quartz in Delta
+
+How to pull a new upstream Quartz release (`jackyzha0/quartz`) into this fork.
+
+**Only upgrade to release tags** (`v5.5.0`, `v5.6.0`, …), never to the tip of upstream's `v5` branch,
+which carries unreleased work. No new release means nothing to do.
+
+**Don't run `quartz upgrade` here.** It's the path Quartz recommends, but it can't finish on Delta,
+and it leaves `content/` in a risky state when it fails. Do the same merge with plain Git instead
+(below), which never touches the notes.
+
+## Why `quartz upgrade` doesn't work here
+
+It also follows the `v5` branch rather than releases, which breaks the rule above.
+
+The command moves `content/` away, runs `git pull --autostash upstream v5`, puts `content/` back,
+runs `npm i`, then checks the config and plugins. On Delta:
+
+- **It always conflicts when upstream has touched `package-lock.json`.** We deleted that file for
+  pnpm, so Git asks what to do with it. `package.json` usually conflicts too.
+- **It installs with npm.** Delta uses pnpm, and npm may not be installed at all.
+- **A conflict sets a trap for `content/`.** The autostash records every note as deleted. Finishing
+  _or_ aborting the merge then applies that, and the notes vanish from disk.
+
+If you've already run it and hit the conflict:
+
+- **Don't run `quartz restore`.** The backup is already gone by then, so it deletes `content/` and
+  exits with an error.
+- **Don't run `quartz sync --no-pull`**, which the error message suggests. It commits everything and
+  force-pushes to `origin`, which publishes the site.
+- Run `git merge --abort`, then `git restore content`. This brings back **committed** notes only: in
+  testing it wiped an uncommitted edit, so copy any edited notes elsewhere first.
+- Look at `git stash list` before popping or dropping anything. An older stash may be in there.
+
+## The process
+
+### 1. Prepare
+
+Commit or set aside all changes, and stop any running dev server. `git status` must be clean.
+
+Then see whether there's a newer release than the last one in the [log](#log):
+
+```bash
+git fetch upstream --tags
+```
+
+```bash
+git tag -l 'v5*' --sort=-v:refname | head -5
+```
+
+The commands below use `v5.6.0` as the new release and `v5.5.0` as the current one; swap in the real
+ones. Read "Upgrading from …" for the versions involved:
+
+```bash
+git show v5.6.0:docs/getting-started/upgrading.md
+```
+
+For a big jump, rehearse in a fresh clone first.
+
+### 2. Merge
+
+```bash
+git merge --no-commit --no-ff v5.6.0
+```
+
+Resolve the usual conflicts:
+
+- `package-lock.json`: keep it deleted, with `git rm package-lock.json`.
+- `package.json`: take upstream's dependency versions, unless ours is newer. Keep our pnpm scripts,
+  `prepare`, `packageManager`, `lint-staged`, `husky` and `@arashnrim/design`. Leave
+  `@capsizecss/metrics` and `generate-font-metrics` out (see [Gotchas](#gotchas)).
+- `pnpm-lock.yaml`: never edit it by hand. Regenerate it:
+
+```bash
+pnpm install --no-frozen-lockfile
+```
+
+If pnpm refuses a version for being too new, see `minimumReleaseAgeExclude` in `pnpm-workspace.yaml`.
+
+### 3. Update the config
+
+`quartz.config.yaml` doesn't use `extends`, so upstream's new defaults never arrive by themselves and
+Git won't flag them. See what changed and decide what to copy:
+
+```bash
+git diff v5.5.0 v5.6.0 -- quartz.config.default.yaml
+```
+
+### 4. Check
+
+- `pnpm quartz build` finishes.
+- `pnpm start` **stays up for at least 15 seconds** and rebuilds when a note changes. A passing build
+  doesn't prove this.
+- `pnpm quartz plugin doctor` shows nothing beyond the three known errors below.
+- `pnpm test` shows no failures beyond the known ones below.
+- `custom.scss` still works, since it relies on upstream's markup. Look at `/media/the-theatre`
+  (callouts in lists), `/technology/programming/class` (code blocks) and the homepage on a phone-sized
+  screen (boxed links). Check Safari too: it has had bugs that Chromium didn't show.
+
+### 5. Commit and publish
+
+```bash
+git commit -m "build: upgrade quartz to v5.6.0"
+```
+
+Pushing `main` publishes the site. To undo a pushed upgrade, use `git revert -m 1 <merge>`. Before the
+next upgrade, revert that revert, or Git will treat the old changes as already merged.
+
+## Gotchas
+
+- **`@capsizecss/metrics` crashes the dev server.** It isn't in 5.5.0, but is on `v5` and so likely in
+  the next release. `quartz build --serve` watches `**/*.ts`,
+  including in `node_modules`, and this package has about 10,000 of those files. The server dies with
+  `EMFILE: too many open files, watch`. Only an upstream maintenance script and its tests use it. If
+  the error returns, look for another new dependency with lots of `.ts` files.
+- **`plugin doctor` reports three "configured twice" errors**, for table-of-contents, graph and
+  recent-notes. They're our desktop and mobile variants, so don't "fix" them.
+- **`tsc --noEmit` fails on `mdast`.** That predates the upgrade.
+- **Some engine tests fail here anyway.** In December 2026 it was 7 of 686 on 5.5.0, and 10 of 778
+  in the trial below. Compare names, not totals:
+  - `installPlugin`, `buildPluginAsync` and `plugin install --latest …`
+  - `componentResources.emit`, `config-loader.extends`, `dispatcher.emit` and (trial only) `parallelRender`
+  - `metric-adjusted fallback fonts` (trial only), because we leave out `@capsizecss/metrics`
+
+## Log
+
+### Current: 5.5.0
+
+Delta has v5.5.0 plus the three upstream commits that followed it (two docs changes and a layout
+breakpoint fix), up to `304d5e1f`.
+
+### 2026-12-22: trial of unreleased 5.6 work, rolled back
+
+Merged `749e5d0f` (55 commits past `304d5e1f`) locally, then undid it before pushing, because it wasn't
+a release. What it showed, for when 5.6 comes out:
+
+- `quartz upgrade` failed in a throwaway clone as described above. The plain Git merge worked.
+- Syntax highlighting 2.x switches to a new engine, Opal. To keep rose-pine, set `engine: shiki` in the
+  plugin's options. Upstream also advises moving it from `order: 20` to `order: 60`.
+- With those changes, all 193 pages had the same text and links as before. Callouts, code blocks, fonts
+  and the mobile homepage looked right in Chromium. Safari wasn't checked.
+- The `parallelRender` test file newly failed, with the same module-loading error as `dispatcher.emit`.
+  It covers rendering in worker threads, which upstream uses from about 300 pages; Delta has about 190.
+- Optional: a table of contents on folder and tag pages. Replace `positions: right: []` under
+  `layout.byPageType` for `folder` and `tag` with `graph` and `backlinks` in `exclude`.
