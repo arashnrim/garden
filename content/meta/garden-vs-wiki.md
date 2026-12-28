@@ -2,9 +2,9 @@
 title: Digital garden vs wikis
 created: 2026-01-19
 tags:
-  - spark
   - reflection
   - thoughts
+  - ember
 ---
 
 To what extent are [[digital-gardening|digital gardens]] a personal wiki?

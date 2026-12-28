@@ -1,7 +1,7 @@
 ---
 created: 2026-11-07
 tags:
-  - spark
+  - ember
 title: The JavaScript ecosystem
 ---
 

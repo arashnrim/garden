@@ -2,8 +2,8 @@
 title: A personal internet
 date: 2025-06-08
 tags:
-  - spark
   - thoughts
+  - ember
 ---
 
 > [!question] Leading question

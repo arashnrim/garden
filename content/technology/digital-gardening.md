@@ -2,8 +2,8 @@
 title: Digital gardening
 date: 2025-06-08
 tags:
-  - spark
   - knowledge
+  - ember
 ---
 
 A digital garden is a [[personal-internet|personal space]] in which one cultivates their knowledge online. It resembles a form that rejects the rigidity of the internet today and embraces imperfection and [[learning-in-public|learning in public]]. Where traditional forms — especially blogs — prioritise writing at intervals of time, digital gardens encourage regular cultivation; ergo, it means that it needs to be updated regularly in a low-effort manner.

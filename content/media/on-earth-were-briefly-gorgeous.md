@@ -2,7 +2,7 @@
 title: On Earth We're Briefly Gorgeous
 created: 2026-02-17
 tags:
-  - spark
+  - ember
 author: Ocean Vuong
 ---
 
