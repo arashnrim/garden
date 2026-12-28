@@ -100,6 +100,8 @@ Formatting:
   backgrounds); code blocks use `rose-pine`.
 - Link previews come from `plugins/link-preview/` instead of the og-image plugin, which can only use
   Google's fonts. It takes the name `CustomOgImages` so that Quartz leaves its default tags out.
+  It's plain JavaScript kept in `dist/`, because Vercel runs `quartz plugin install`, which tries to
+  compile any plugin without that folder.
 - Design tokens come from `@arashnrim/design` (shared with arash.codes and blog.arash.codes, pinned
   to a release tag). `quartz/styles/custom.scss` maps them onto Quartz's variables, so the mapped
   colours **override** `theme.colors` in `quartz.config.yaml`. Only `tokens.css` is used;
