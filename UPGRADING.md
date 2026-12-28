@@ -6,8 +6,33 @@ How to pull a new upstream Quartz release (`jackyzha0/quartz`) into this fork.
 which carries unreleased work. No new release means nothing to do.
 
 **Don't run `quartz upgrade` here.** It's the path Quartz recommends, but it can't finish on Delta,
-and it leaves `content/` in a risky state when it fails. Do the same merge with plain Git instead
-(below), which never touches the notes.
+and it leaves `content/` in a risky state when it fails. Use our own command instead:
+
+```bash
+pnpm upgrade-quartz
+```
+
+## Using `pnpm upgrade-quartz`
+
+[`scripts/upgrade-quartz.mjs`](scripts/upgrade-quartz.mjs) finds the newest release and merges it in a
+temporary checkout. It builds the site, runs the tests and `plugin doctor`, and tries the dev server,
+then compares the results with the current version. Only if nothing got worse does it bring the upgrade
+into this folder, as one merge commit with a [log](#log) entry. It takes about a minute, and never
+pushes. Unfinished notes in `content/` are left alone; other changes must be committed first.
+
+| Command                           | What it does                                                     |
+| --------------------------------- | ---------------------------------------------------------------- |
+| `pnpm upgrade-quartz --check`     | Only says whether there's a new release, and what to look at     |
+| `pnpm upgrade-quartz --to v5.6.0` | Picks a release, which is the only way to get a new major one    |
+| `pnpm upgrade-quartz --continue`  | Carries on after you've fixed something it stopped for           |
+| `pnpm upgrade-quartz --accept`    | Carries on and finishes despite problems, noting them in the log |
+| `pnpm upgrade-quartz --abort`     | Throws the attempt away                                          |
+
+To commit with another Git identity, put it in `GIT`, as in `GIT=pip-git pnpm upgrade-quartz`.
+
+It stops for conflicts it has no rule for, and for new problems. It **can't** choose which new default
+settings to copy, or tell whether the site still looks right. It lists what to look at when it
+finishes, so do that before pushing (steps [3](#3-update-the-config) and [4](#4-check) below).
 
 ## Why `quartz upgrade` doesn't work here
 
@@ -32,7 +57,9 @@ If you've already run it and hit the conflict:
   testing it wiped an uncommitted edit, so copy any edited notes elsewhere first.
 - Look at `git stash list` before popping or dropping anything. An older stash may be in there.
 
-## The process
+## Doing it by hand
+
+The script follows these steps. Use them if it breaks, or to understand what it did.
 
 ### 1. Prepare
 
@@ -108,8 +135,8 @@ next upgrade, revert that revert, or Git will treat the old changes as already m
 
 ## Gotchas
 
-- **`@capsizecss/metrics` crashes the dev server.** It isn't in 5.5.0, but is on `v5` and so likely in
-  the next release. `quartz build --serve` watches `**/*.ts`,
+- **`@capsizecss/metrics` crashes the dev server.** It arrived in 5.6.0, and the script
+  leaves it out. `quartz build --serve` watches `**/*.ts`,
   including in `node_modules`, and this package has about 10,000 of those files. The server dies with
   `EMFILE: too many open files, watch`. Only an upstream maintenance script and its tests use it. If
   the error returns, look for another new dependency with lots of `.ts` files.
@@ -120,13 +147,16 @@ next upgrade, revert that revert, or Git will treat the old changes as already m
   in the trial below. Compare names, not totals:
   - `installPlugin`, `buildPluginAsync` and `plugin install --latest …`
   - `componentResources.emit`, `config-loader.extends`, `dispatcher.emit` and (trial only) `parallelRender`
-  - `metric-adjusted fallback fonts` (trial only), because we leave out `@capsizecss/metrics`
+  - `metric-adjusted fallback fonts` and the two tests in it (5.6 on), because we leave out
+    `@capsizecss/metrics`. The script already ignores these
 
 ## Log
 
-### Current: 5.5.0
+The newest entry is the current version. The script adds its own.
 
-Delta has v5.5.0 plus the three upstream commits that followed it (two docs changes and a layout
+### Before the script: v5.5.0
+
+Delta had v5.5.0 plus the three upstream commits that followed it (two docs changes and a layout
 breakpoint fix), up to `304d5e1f`.
 
 ### 2026-12-22: trial of unreleased 5.6 work, rolled back

@@ -24,6 +24,7 @@
 | `quartz.config.yaml`         | **The site config**: title, baseUrl, analytics, theme, colours, fonts, plugin layout |
 | `quartz.config.default.yaml` | Upstream's default config — reference only; diff against it to see customisations    |
 | `quartz/`                    | Upstream engine (build pipeline, CLI, components, styles)                            |
+| `scripts/`                   | Our own scripts, e.g. `upgrade-quartz.mjs`                                           |
 | `quartz/static/fonts/`       | Symlinks to JetBrains Mono (in `@arashnrim/design`) and General Sans (see below)     |
 | `public/`                    | Build output (gitignored)                                                            |
 | `.quartz/plugins/`           | Installed community plugins cache (gitignored)                                       |
@@ -90,8 +91,8 @@ Formatting:
 - Work on `main`. Content updates are committed as `feat: update content`; deps as
   `chore(deps): …`; breaking engine/structure changes with `!build: …` (conventional commits).
 - Upgrade Quartz to upstream **release tags only** (e.g. `v5.6.0`), never the tip of `upstream/v5`; no
-  new release means nothing to do. **Follow `UPGRADING.md`, and never run
-  `quartz upgrade` or `quartz restore` here**: they can empty `content/`. Add each upgrade to its log.
+  new release means nothing to do. **Use `pnpm upgrade-quartz` (see `UPGRADING.md`), and never run
+  `quartz upgrade` or `quartz restore` here**: they can empty `content/`.
 
 ## Site config notes
 

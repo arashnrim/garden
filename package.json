@@ -23,7 +23,8 @@
     "prebuild": "pnpm run install-plugins",
     "changeset": "changeset",
     "version-packages": "changeset version && npm install --package-lock-only --ignore-scripts --no-audit --no-fund",
-    "prepare": "husky && design-fonts node_modules/.cache/general-sans"
+    "prepare": "husky && design-fonts node_modules/.cache/general-sans",
+    "upgrade-quartz": "node scripts/upgrade-quartz.mjs"
   },
   "engines": {
     "npm": ">=10.9.2",
