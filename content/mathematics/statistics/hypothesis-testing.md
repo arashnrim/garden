@@ -17,8 +17,8 @@ In hypothesis testing, there are two hypotheses that are formulated in a particu
 
 In a hypothesis test, there are two possible errors that can occur:
 
-- A Type I error rejects the null hypothesis when it is true (i.e., false negative).
-- A Type II error accepts the null hypothesis when it is false (i.e., false positive).
+- A Type I error rejects the null hypothesis when it is true (i.e., false positive).
+- A Type II error accepts the null hypothesis when it is false (i.e., false negative).
 
 The probability of committing a Type I error is denoted by $\alpha$, and that of committing a Type II error is denoted by $\beta$.
 
@@ -51,7 +51,7 @@ Where a null hypothesis exists such that $H_0 : \mu = \mu_0$, if the alternative
 
 ## Setting the level of significance
 
-The level of significance is usually denoted by $\alpha$%. The level of significance is also the probability of wrongly rejecting $H_0$ when $H_0$ is true (i.e., a false negative or a Type I error). Commonly-used values of the significance levels are 1%, 5%, and 10%.
+The level of significance is usually denoted by $\alpha$%. The level of significance is also the probability of wrongly rejecting $H_0$ when $H_0$ is true (i.e., a false positive or a Type I error). Commonly-used values of the significance levels are 1%, 5%, and 10%.
 
 ## Obtaining the critical values and rejection region
 
