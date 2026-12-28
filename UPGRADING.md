@@ -152,6 +152,8 @@ next upgrade, revert that revert, or Git will treat the old changes as already m
 
 ## Log
 
+The newest entry is the current version. The script adds its own.
+
 ### 2026-12-29: v5.6.0
 
 Upgraded from v5.5.0 with `pnpm upgrade-quartz`. Accepted with these problems:
@@ -159,7 +161,17 @@ Upgraded from v5.5.0 with `pnpm upgrade-quartz`. Accepted with these problems:
 - Tests that didn't fail before:
   - quartz/plugins/pageTypes/parallelRender.test.ts
 
-The newest entry is the current version. The script adds its own.
+That test fails to load with `ERR_INVALID_RETURN_PROPERTY_VALUE`, like `dispatcher.emit`, so it says
+nothing about the site. It covers rendering in worker threads, which starts at about 300 pages.
+
+The only visible change found was in code blocks: comments and some variables are now italic. The
+colours are the same.
+
+New default settings that weren't copied over:
+
+- `order: 60` for syntax highlighting (ours is 20), which only makes builds faster.
+- Tables of contents on folder and tag pages, by excluding `graph` and `backlinks` there instead of
+  clearing the right sidebar.
 
 ### Before the script: v5.5.0
 

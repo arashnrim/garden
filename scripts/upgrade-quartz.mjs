@@ -362,11 +362,12 @@ function addLogEntry({ current, target }, problems) {
           .map((problem) => `- ${problem.split("\n").slice(0, 12).join("\n").trim()}`)
           .join("\n")}`
   const entry = `### ${date}: ${target}\n\nUpgraded from ${current} with \`pnpm upgrade-quartz\`. ${outcome}\n`
-  if (!/^## Log$/m.test(text)) throw new Stop("UPGRADING.md has no `## Log` heading to add to.")
-  fs.writeFileSync(
-    file,
-    text.replace(/^## Log\n/m, () => `## Log\n\n${entry}`),
-  )
+  // Above the newest entry, but below the introduction
+  const newest = text.indexOf("\n### ", text.search(/^## Log$/m)) + 1
+  if (!/^## Log$/m.test(text) || newest === 0) {
+    throw new Stop("UPGRADING.md has no `## Log` heading with entries to add to.")
+  }
+  fs.writeFileSync(file, `${text.slice(0, newest)}${entry}\n${text.slice(newest)}`)
 }
 
 function removeWork() {
