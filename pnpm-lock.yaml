@@ -237,7 +237,7 @@ importers:
     dependencies:
       '@arashnrim/design':
         specifier: github:arashnrim/design#v0.3.0
-        version: https://codeload.github.com/arashnrim/design/tar.gz/e7dff18039cf3af7b7336e994fde7e2dbeb639f2(@takumi-rs/core@2.24.1(preact@10.29.8))
+        version: https://codeload.github.com/arashnrim/design/tar.gz/e7dff18039cf3af7b7336e994fde7e2dbeb639f2(preact@10.29.8)
       '@clack/prompts':
         specifier: ^1.8.0
         version: 1.9.0
@@ -254,20 +254,20 @@ importers:
         specifier: ^1.0.7
         version: 1.0.7(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/article-title':
-        specifier: ^1.0.2
+        specifier: ^1.1.0
         version: 1.1.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/backlinks':
         specifier: ^1.0.4
         version: 1.0.4(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/bases-page':
-        specifier: ^1.5.6
-        version: 1.5.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^1.5.11
+        version: 1.5.11(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/breadcrumbs':
-        specifier: ^1.0.6
-        version: 1.0.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^1.0.7
+        version: 1.0.7(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/canvas-page':
-        specifier: ^1.2.0
-        version: 1.2.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^1.2.4
+        version: 1.2.4(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/citations':
         specifier: ^1.0.1
         version: 1.0.1(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
@@ -284,29 +284,29 @@ importers:
         specifier: ^1.0.3
         version: 1.0.3(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/created-modified-date':
-        specifier: ^1.0.5
-        version: 1.0.5(@napi-rs/simple-git@1.2.0)(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^1.0.6
+        version: 1.0.6(@napi-rs/simple-git@1.2.0)(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/darkmode':
-        specifier: ^1.0.3
-        version: 1.0.3(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^1.1.0
+        version: 1.1.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/description':
         specifier: ^1.0.4
         version: 1.0.4(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/encrypted-pages':
-        specifier: ^1.3.1
-        version: 1.3.1(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^1.3.2
+        version: 1.3.2(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/explicit-publish':
         specifier: ^1.2.0
         version: 1.2.0(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/explorer':
-        specifier: ^1.2.6
-        version: 1.2.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^1.2.8
+        version: 1.2.8(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/favicon':
         specifier: ^1.0.1
-        version: 1.0.1(sharp@0.35.6(@types/node@26.6.11))(unified@11.0.5)(vfile@6.0.3)
+        version: 1.0.1(sharp@0.35.6(@types/node@26.6.12))(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/folder-page':
-        specifier: ^1.1.6
-        version: 1.1.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^1.1.7
+        version: 1.1.7(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/footer':
         specifier: ^1.1.2
         version: 1.1.2(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
@@ -314,23 +314,23 @@ importers:
         specifier: ^2.2.2
         version: 2.2.2(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/graph':
-        specifier: ^1.0.11
-        version: 1.0.11(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^1.1.2
+        version: 1.1.2(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/hard-line-breaks':
         specifier: ^1.1.0
         version: 1.1.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/latex':
-        specifier: ^1.1.3
-        version: 1.1.3(@myriaddreamin/rehype-typst@0.7.0(supports-color@8.1.1))(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^1.1.4
+        version: 1.1.4(@myriaddreamin/rehype-typst@0.7.0(supports-color@8.1.1))(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/note-properties':
-        specifier: ^1.3.0
-        version: 1.3.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^1.3.2
+        version: 1.3.2(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/obsidian-flavored-markdown':
-        specifier: ^2.5.6
-        version: 2.5.6(mdast-util-to-markdown@2.2.6)(preact@10.29.8)(supports-color@8.1.1)(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^2.6.2
+        version: 2.6.3(mdast-util-to-markdown@2.2.6)(preact@10.29.8)(supports-color@8.1.1)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/og-image':
-        specifier: ^1.3.0
-        version: 1.3.0(preact@10.29.8)(sharp@0.35.6(@types/node@26.6.11))(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^1.4.1
+        version: 1.4.1(preact@10.29.8)(sharp@0.35.6(@types/node@26.6.12))(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/ox-hugo':
         specifier: ^1.0.4
         version: 1.0.4(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
@@ -338,8 +338,8 @@ importers:
         specifier: ^1.0.2
         version: 1.0.2(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/reader-mode':
-        specifier: ^1.0.3
-        version: 1.0.3(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^1.1.0
+        version: 1.1.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/recent-notes':
         specifier: ^1.0.3
         version: 1.0.3(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
@@ -350,8 +350,8 @@ importers:
         specifier: ^1.1.6
         version: 1.1.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/short-permalinks':
-        specifier: ^1.2.0
-        version: 1.2.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^1.2.1
+        version: 1.2.1(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/spacer':
         specifier: ^1.0.2
         version: 1.0.2(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
@@ -359,8 +359,8 @@ importers:
         specifier: ^1.0.5
         version: 1.0.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/syntax-highlighting':
-        specifier: ^1.0.5
-        version: 1.0.5(preact@10.29.8)(shiki@4.6.0)(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^3.0.0
+        version: 3.0.1(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/table-of-contents':
         specifier: ^1.0.6
         version: 1.0.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
@@ -368,14 +368,14 @@ importers:
         specifier: ^1.0.3
         version: 1.0.3(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/tag-page':
-        specifier: ^1.1.0
-        version: 1.1.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^1.1.1
+        version: 1.1.1(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/unlisted-pages':
         specifier: ^1.2.0
         version: 1.2.0(unified@11.0.5)(vfile@6.0.3)
       '@quartz-themes/core':
-        specifier: ^3.2.1
-        version: 3.3.0(lightningcss@1.33.0)(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^3.4.0
+        version: 3.4.0(lightningcss@1.33.0)(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@takumi-rs/core':
         specifier: ^2.24.1
         version: 2.24.1(preact@10.29.8)
@@ -386,14 +386,14 @@ importers:
         specifier: ^0.5.0
         version: 0.5.0
       chokidar:
-        specifier: ^6.0.0
-        version: 6.0.0
+        specifier: ^6.0.1
+        version: 6.0.1
       esbuild-sass-plugin:
         specifier: ^3.6.0
         version: 3.7.0(esbuild@0.28.2)(sass-embedded@1.108.2)
       globby:
-        specifier: ^16.1.0
-        version: 16.2.4
+        specifier: ^17.0.0
+        version: 17.0.0
       gray-matter:
         specifier: ^4.0.3
         version: 4.0.3
@@ -410,11 +410,11 @@ importers:
         specifier: ^5.0.0
         version: 5.0.0
       isomorphic-git:
-        specifier: ^1.45.3
-        version: 1.45.3
+        specifier: ^1.45.7
+        version: 1.46.0
       js-yaml:
-        specifier: ^5.5.1
-        version: 5.5.1
+        specifier: ^5.6.0
+        version: 5.6.1
       lightningcss:
         specifier: ^1.31.1
         version: 1.33.0
@@ -422,14 +422,14 @@ importers:
         specifier: ^0.4.5
         version: 0.4.5
       minimatch:
-        specifier: ^11.0.5
-        version: 11.0.10
+        specifier: ^11.0.12
+        version: 11.0.28
       preact:
         specifier: ^10.28.2
-        version: 10.29.8(preact-render-to-string@6.8.3)
+        version: 10.29.8(preact-render-to-string@6.8.4)
       preact-render-to-string:
-        specifier: ^6.6.5
-        version: 6.8.3(preact@10.29.8)
+        specifier: ^6.8.4
+        version: 6.8.4(preact@10.29.8)
       pretty-bytes:
         specifier: ^7.1.0
         version: 7.2.0
@@ -455,8 +455,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.8
       sharp:
-        specifier: ^0.35.4
-        version: 0.35.6(@types/node@26.6.11)
+        specifier: ^0.35.6
+        version: 0.35.6(@types/node@26.6.12)
       source-map-support:
         specifier: ^0.5.21
         version: 0.5.21
@@ -479,30 +479,30 @@ importers:
         specifier: ^10.0.1
         version: 10.0.3
       ws:
-        specifier: ^8.23.0
-        version: 8.23.1
+        specifier: ^8.23.2
+        version: 8.23.4
       yaml:
         specifier: ^2.8.2
         version: 2.9.1
       yargs:
-        specifier: ^18.0.0
-        version: 18.2.0
+        specifier: ^18.2.1
+        version: 18.2.1
     devDependencies:
       '@changesets/cli':
-        specifier: ^3.0.3
+        specifier: ^3.1.0
         version: 3.1.0
       '@quartz-community/types':
-        specifier: ^1.3.1
-        version: 1.5.0(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^1.8.0
+        version: 1.8.0(unified@11.0.5)(vfile@6.0.3)
       '@quartz-community/utils':
-        specifier: ^1.3.5
-        version: 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+        specifier: ^1.3.6
+        version: 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       '@types/hast':
         specifier: ^3.0.4
         version: 3.0.5
       '@types/node':
-        specifier: ^26.6.11
-        version: 26.6.11
+        specifier: ^26.6.12
+        version: 26.6.12
       '@types/pretty-time':
         specifier: ^1.1.5
         version: 1.1.5
@@ -528,7 +528,7 @@ importers:
         specifier: ^17.7.0
         version: 17.7.0
       prettier:
-        specifier: ^3.8.1
+        specifier: ^3.10.2
         version: 3.10.2
       tsx:
         specifier: ^4.21.0
@@ -544,11 +544,8 @@ packages:
     version: 0.3.0
     hasBin: true
     peerDependencies:
-      '@takumi-rs/core': ^2.23.0
       astro: ^7.0.0
     peerDependenciesMeta:
-      '@takumi-rs/core':
-        optional: true
       astro:
         optional: true
 
@@ -954,8 +951,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@isaacs/nonrecursive-glob-match@1.1.0':
-    resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
+  '@isaacs/nonrecursive-glob-match@1.1.13':
+    resolution: {integrity: sha512-ap2HdFYRGVOtvlEWco4U6rroKG8eFIjVCZPggbCBzctGQ/b/U6AFpfYiQazEkpo7aHxf6e7rJjjuRttbcgCylQ==}
 
   '@lucide/icons@1.88.0':
     resolution: {integrity: sha512-IWSol3T9cg+9niDc0LWj0uL0cDONf9mo/uoElSPtwYVYIqv4mPAQ9Qb3B8Qwq7jZY1bmP06WxS0icvxQzB9R8w==}
@@ -1268,8 +1265,8 @@ packages:
     peerDependencies:
       preact: ^10.0.0
 
-  '@quartz-community/bases-page@1.5.6':
-    resolution: {integrity: sha512-ohlqctMKbxneePgYKMOImCHhmo798OCyD3WuNw7QyXyIY6t3HhodvTVrtpxinlWmI6ug/kELsTyEbgrgtzAZVA==}
+  '@quartz-community/bases-page@1.5.11':
+    resolution: {integrity: sha512-sJkez/SKi1DElXhn+jy6flwhKT/N5nZCLiIMhnFkhnmrEwX+u3fBcwYWHA+3w8+z1LZ209LC4EVbe2ObEm+1+Q==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       '@jackyzha0/quartz': ^5.0.0
@@ -1281,14 +1278,14 @@ packages:
       vfile:
         optional: true
 
-  '@quartz-community/breadcrumbs@1.0.6':
-    resolution: {integrity: sha512-YkEdGAtoeO4NupgwbTLBh2ownp4ALjGCMAlDkPocY3v8k2E+VDRXKRlnuqALv/wvR++nAz64U3zBGoD686sW5g==}
+  '@quartz-community/breadcrumbs@1.0.7':
+    resolution: {integrity: sha512-8cD61DQ0kOJ2DMHJ2Fht7YlUGyVH6yyvX5uvmHfh4wNdOhDBITSHW1gXT2WUj02EFdEt1PsSEywjCu129pjftQ==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       preact: ^10.0.0
 
-  '@quartz-community/canvas-page@1.2.0':
-    resolution: {integrity: sha512-aC1v2f0x460LNyPgJSPGKvSbnTYGizzwPn0w8SMclb2mC2JOmLEIcsty6OFJSwD+S21yW9gZcHusxodEL+vF7w==}
+  '@quartz-community/canvas-page@1.2.4':
+    resolution: {integrity: sha512-nMhPA9dxMwD3JkeIQauLWj39ONm5SV47QZAi9b73bHHYM2wZz8x5dMEIhOj8fvCl8O9Y0awkb+kNmMuFXH5yKg==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       '@jackyzha0/quartz': ^5.0.0
@@ -1329,8 +1326,8 @@ packages:
       vfile:
         optional: true
 
-  '@quartz-community/created-modified-date@1.0.5':
-    resolution: {integrity: sha512-fey7GLifzrjf29D1mY0XVIPZRJoLH2ktkFXckhP9OmtWPlHn73vPeBdxmGtZUgH2txGpoZYY0/XvpmzREsWxCQ==}
+  '@quartz-community/created-modified-date@1.0.6':
+    resolution: {integrity: sha512-ttZGwxV8GO+Rq2GWHtgEyjBLyUMZoshmnT6jInpn2KRPBnflwnYVtbKhqIrnd1ouC/95pUwPTTxnPZsvnZdT0w==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       '@napi-rs/simple-git': ^0.1.19 || ^1.0.0
@@ -1339,8 +1336,8 @@ packages:
       '@napi-rs/simple-git':
         optional: true
 
-  '@quartz-community/darkmode@1.0.3':
-    resolution: {integrity: sha512-KbhU+TInNMAr+eV8x/yR56piDWQbRjhX6YhWxx0BgFBcvS84LGLsgz+5EHpB34ybsTJvUjjoj9rPTGVlFIR/ww==}
+  '@quartz-community/darkmode@1.1.0':
+    resolution: {integrity: sha512-MeZxCkgQc2Zj9pMEfovUwr5nU+Yfnk32IBRG7HH3mT8kj+jv2d/Z3MW1NTMAoqUxK1uW0yU8GElAsvS0J8GTRw==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       preact: ^10.0.0
@@ -1351,8 +1348,8 @@ packages:
     peerDependencies:
       preact: ^10.0.0
 
-  '@quartz-community/encrypted-pages@1.3.1':
-    resolution: {integrity: sha512-BWgChS+Ni+VdGAENhTu7EDWoDRrj3/k/hMynEdIf5YpCE0cB0RvkNtYskys73BxMfO+TwmT9vpMBbpHenXa4iw==}
+  '@quartz-community/encrypted-pages@1.3.2':
+    resolution: {integrity: sha512-z6wlEnv0lu8L1/JIhMgEN/sKvHjtCWqrPKFUquVKuzfNZw0fEKdLxZlc3tUb4+JwzBzBYT2Cl9DTqkMKD2/N4w==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       preact: ^10.0.0
@@ -1365,8 +1362,8 @@ packages:
     resolution: {integrity: sha512-L9Cb7YtBLMdByBVKSz18ontTir2fx70GRXTLpBeu7+d+pjO7Rp3OlW/KYefuDAZvpPX7qKHKpT4j9ThjKyfT3w==}
     engines: {node: '>=22', npm: '>=10.9.2'}
 
-  '@quartz-community/explorer@1.2.6':
-    resolution: {integrity: sha512-JeKq5fSeJe0FgWpX4xobN616APygnCYs8wnlPbEKORa6qyxdactSPRVl8l1JtLUnY3h6jbqXNmEyiv1y/NJ97Q==}
+  '@quartz-community/explorer@1.2.8':
+    resolution: {integrity: sha512-M4FGqbWwNlqX4WJa32uwBlsoihmO1v3MgTpxQ/wC8vRcDZ/yCQy0Oosp2hT4LY8+GDPMTWIznaYw4QptMLiw3g==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       preact: ^10.0.0
@@ -1380,8 +1377,8 @@ packages:
       sharp:
         optional: true
 
-  '@quartz-community/folder-page@1.1.6':
-    resolution: {integrity: sha512-wO7aYGFHij95TOAJ4wYpL1Ngm8ThEIp3RNuwYovDAenwpEum1DA8jFt2x+QzmTAzAmJonPNt/HFY23UuSOwGlg==}
+  '@quartz-community/folder-page@1.1.7':
+    resolution: {integrity: sha512-k7zQF8fYSFbufz18VxfSYa8axqyCpw+WNJmIUdonKqrLRGs7fc7fR8BvX9yWCWClPGjba4nsGQ+UQsLa6XQxJg==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       preact: ^10.0.0
@@ -1402,8 +1399,8 @@ packages:
     peerDependencies:
       preact: ^10.0.0
 
-  '@quartz-community/graph@1.0.11':
-    resolution: {integrity: sha512-ufWCeYWbp2lv6zupbuKXCpkFBhjgYhK5QskwMeeNgJPkgPYbMAPvk/PLVStpQO/ROKhUZMALEef9g2r5YjpSXw==}
+  '@quartz-community/graph@1.1.2':
+    resolution: {integrity: sha512-l7YfYv4CFwr07QGDXTsTGucPgPsg+CEUX1THdyia+TH0FcXYjyJdxQoo5s/3d/GmjZBsf4O1c4lSi+tXPRUtzA==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       preact: ^10.0.0
@@ -1414,8 +1411,8 @@ packages:
     peerDependencies:
       preact: ^10.0.0
 
-  '@quartz-community/latex@1.1.3':
-    resolution: {integrity: sha512-7692k+HBHmWwYhONTA5BMZOOCsVxubuirsBTk9ySh+0SgTcUxpYX9lXaaX32wO6Kxs0NX4XBsHdVLPdYjHt2Mw==}
+  '@quartz-community/latex@1.1.4':
+    resolution: {integrity: sha512-efuhvNbtk+YrjIfBJb2J25hbLVUlbv3FCmbPQU5+dw0fu812B43bO4wRvBaG2lXSurI9XcIk6APJexW1sU3IjA==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       '@myriaddreamin/rehype-typst': ^0.5.0 || ^0.6.0 || ^0.7.0
@@ -1424,8 +1421,8 @@ packages:
       '@myriaddreamin/rehype-typst':
         optional: true
 
-  '@quartz-community/note-properties@1.3.0':
-    resolution: {integrity: sha512-MGhexdNdiq2niCtSxXwAUvJcvjBxkejptbx2OYebklo5ijHpQ+jmNf1oBe1EUyoElj8WxHZNhWZwUWMohrT4Rw==}
+  '@quartz-community/note-properties@1.3.2':
+    resolution: {integrity: sha512-ZDwfkBwi6v8gQMngT4JUuMiVPANxtmib9qCZ3dAcxTIGs68c04eNM1RVE4lp9Qi27D3hXoSMopDJYE8Rc1LWnw==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       preact: ^10.0.0
@@ -1434,14 +1431,14 @@ packages:
       vfile:
         optional: true
 
-  '@quartz-community/obsidian-flavored-markdown@2.5.6':
-    resolution: {integrity: sha512-BanoxxPQQIPTpLE29+I8XuXdDNhvbeecWtmWyU9bo2KNK+WQA1zhINMXXn53LXQCI+YKMFHHMUzUdlio49Tupg==}
+  '@quartz-community/obsidian-flavored-markdown@2.6.3':
+    resolution: {integrity: sha512-fbbeSHKED3yvh0m2jb3sOrHkAo9H4PymA5A75jq/N+nd4tSgbuddcIDQshjFHTNIFdVj5yf7JBKybHSaM5tIjA==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       preact: ^10.0.0
 
-  '@quartz-community/og-image@1.3.0':
-    resolution: {integrity: sha512-D9LJyi/zgerhWmIY057UA+5lDJshU7o9qGsXyf+xYVGfyicpbJWMsCocO9DfByoJHcoCMxi54YA34aoWH8m+eQ==}
+  '@quartz-community/og-image@1.4.1':
+    resolution: {integrity: sha512-aNASdvL6Omz7G/pl3UUNjB7/QznVvwIBhtN9jsxXfHwWfYEaNUc7Ol47unsyqZfYLbIwU0G26q/Kbz5oOi7R1g==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       preact: ^10.0.0
@@ -1465,8 +1462,8 @@ packages:
     peerDependencies:
       preact: ^10.0.0
 
-  '@quartz-community/reader-mode@1.0.3':
-    resolution: {integrity: sha512-rlLFcmyIp6iYLIMajQtO11OpkRj7RofrQD3DBLRn2rNzl3ySe8pfU0WpvoyRRK/clD2/lGtwrTNJa76WG6K0Vg==}
+  '@quartz-community/reader-mode@1.1.0':
+    resolution: {integrity: sha512-pw5ZxDhvqKh2MW0xLBTOztLt0f8tLm46O6TXCYU6FFaXjHmiiGeoJ8oOpN2iqObQiMYqSXhpIgRJSzfbiMA08A==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       preact: ^10.0.0
@@ -1477,12 +1474,12 @@ packages:
     peerDependencies:
       preact: ^10.0.0
 
-  '@quartz-community/rehype-obsidian@1.6.1':
-    resolution: {integrity: sha512-+YlDMPBjCUbuIvbxrDvipXXTuRjrFaL9QYrwkxRgong7HsAzTqu0XSl43ih3/GgxR8xKNECThVxJiMlmdvUXUw==}
+  '@quartz-community/rehype-obsidian@1.6.3':
+    resolution: {integrity: sha512-kC51/kui18RV3+3gfGabfwASk/2thXB7tjuP86XGMPTSEOrO7WSfUFJ8KgIwRYNP3FEcmOGge7JMvsZpvaGoEg==}
     engines: {node: '>=22'}
 
-  '@quartz-community/remark-obsidian@2.2.6':
-    resolution: {integrity: sha512-hDxyFiA5SYIcsO1i3vnlMQEryoev2RtFy9UZ9MGNfANxiWypxCG/uWUjA+uiISMJgHSRk/CpWcn7lTGGvMVT3A==}
+  '@quartz-community/remark-obsidian@2.3.0':
+    resolution: {integrity: sha512-wmp30TDQNy+/B69E90M2Eg1Ub01e4E0CsJd5oHx0wNzgwMqkM+EpO0xhPOK3l8r9mRH3nt+HJE02vYVKPlZ4PA==}
     engines: {node: '>=22'}
     peerDependencies:
       mdast-util-to-markdown: ^2.2.0
@@ -1499,8 +1496,8 @@ packages:
     peerDependencies:
       preact: ^10.0.0
 
-  '@quartz-community/short-permalinks@1.2.0':
-    resolution: {integrity: sha512-DTRBkF07KRhqJwB1JlLCDP3/S0IV5mjMN6e/7C+rVUP1IhoUu92oR9E0Yn8E3J4xoeHzN7IEmKph3EzMVYZZYQ==}
+  '@quartz-community/short-permalinks@1.2.1':
+    resolution: {integrity: sha512-s7GK3iJ/8xCJosG3x5heG0iZR4KTCTvCVx0+iwGi1dOTxTcpwt3VWCZoinFmo6Gj42sakFaiQjbh1py0BGJVeA==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       preact: ^10.0.0
@@ -1525,12 +1522,11 @@ packages:
       vfile:
         optional: true
 
-  '@quartz-community/syntax-highlighting@1.0.5':
-    resolution: {integrity: sha512-u9yzkNK5NefFaFMp+tOOEaVs/NxmfR2HLXbmkXt4HHwztfGPue1gi8ZUixeY6NSjGWBFx/i+RofpCcrhDycFjg==}
+  '@quartz-community/syntax-highlighting@3.0.1':
+    resolution: {integrity: sha512-d8kD1EpWtTm4WwAA2N7kgeUAqM+3wpocpYZZxljQSTwCOspVqOvzm/Mt1S97wn1S3fClPbB+Yrot8kBmfbIq3A==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       preact: ^10.0.0
-      shiki: ^1.0.0 || ^2.0.0 || ^3.0.0 || ^4.0.0
 
   '@quartz-community/table-of-contents@1.0.6':
     resolution: {integrity: sha512-8pc8lpOY4Awqiso16cSqqIrXy9kXy+n56uajFbtm7IHzZvXNsdh5JnXsowVUaJBONMnAu20ASFDGwVub5PUQGQ==}
@@ -1544,8 +1540,8 @@ packages:
     peerDependencies:
       preact: ^10.0.0
 
-  '@quartz-community/tag-page@1.1.0':
-    resolution: {integrity: sha512-A5lED0U0PNK4O2apDS92LDrPqyuK/6CqT1n1ny1qSPvogkmolFDGM3fp6UmnPiaFlsdg/BgkrRCICwb+17u8PQ==}
+  '@quartz-community/tag-page@1.1.1':
+    resolution: {integrity: sha512-OGc98dwjSWACU3vVJYU36yeSG1tqPX5vUFfafjS8bptoHQaaxAHFWLOkPOWbEMeKKq1dW7Oc2YwSn90NKNN+bA==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       preact: ^10.0.0
@@ -1554,8 +1550,8 @@ packages:
       vfile:
         optional: true
 
-  '@quartz-community/types@1.5.0':
-    resolution: {integrity: sha512-gOP+EgjEy687/pHtJenLdPHomstlDQ8mUsP3a62CDyMLH02uPaxw0zmZLLzOx9+VE47TOlMc05cUsIxq5f7U5A==}
+  '@quartz-community/types@1.8.0':
+    resolution: {integrity: sha512-l04nQ71b3aY8lOuyjnXphscHJSD7kT++EVdkhoGF2bOmYcNZtQfIPGkOzA8FZPr5GY7fbNIHBD3MqGtj50LF+g==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       unified: ^11.0.5
@@ -1575,49 +1571,18 @@ packages:
       vfile:
         optional: true
 
-  '@quartz-community/utils@1.3.5':
-    resolution: {integrity: sha512-ZN8nlrjrwnrGlOfCArOPqOhAJNiKqhpPp6sqsN31ZoOjCQkExqd5f1+vMpy48SezjFup+k9XJ+yPHRkaGjtPIg==}
+  '@quartz-community/utils@1.3.6':
+    resolution: {integrity: sha512-3Xb/WOL+WmlMLNGIEqRj1qfU4ioncNS8ycqALPQ2YuTztyNdp7dspK4ma6XuW1YPtjEmfgSnTSfMrOp1Yi7Weg==}
     engines: {node: '>=22', npm: '>=10.9.2'}
     peerDependencies:
       preact: ^10.0.0
 
-  '@quartz-themes/core@3.3.0':
-    resolution: {integrity: sha512-l/Ep6pDGpUTssxIGxSm1g2dW0zk394vnypvwWaciWWDn9FVQ45y97SqAHT9P/axx3o2mRXuVAaM0WEkPSdi4zQ==}
+  '@quartz-themes/core@3.4.0':
+    resolution: {integrity: sha512-ClZc7dgybzou0/8WfUwZNjFtO1/ZZyMDIlk6BvhEEMtABorMnhrryM7itXVtirDsP92gRo0WQNC22A9Ccb8U/w==}
     engines: {node: '>=22'}
     peerDependencies:
       lightningcss: ^1.31.1
       preact: ^10.0.0
-
-  '@shikijs/core@4.6.0':
-    resolution: {integrity: sha512-bfd4OKgvoyXYiYmMRuleA656P4V7M/Du9lcTl38Ngm6KszMj7bq4J1IGZwSYR4c95Tv5UQALtYNWUwaI9UT3xw==}
-    engines: {node: '>=20'}
-
-  '@shikijs/engine-javascript@4.6.0':
-    resolution: {integrity: sha512-K0oqxFoL+kEMdz89mHLFO15Tsbv3kFZ6WR1cXZKMvLSc+oqaM00A6pyga1qSeXB22dP0tTiSApRcGBaKWsEccg==}
-    engines: {node: '>=20'}
-
-  '@shikijs/engine-oniguruma@4.6.0':
-    resolution: {integrity: sha512-aggd6Q7SuJOXNnsUbfG2XesxBJKBMAw/PDTUo9PyRjMaaJJ2dNrI+q0C+25ARXAK9yLHAlwxc9oRT2u68YKZ7w==}
-    engines: {node: '>=20'}
-
-  '@shikijs/langs@4.6.0':
-    resolution: {integrity: sha512-1yMEX3oCVV54LUq/ovfpRkDQoYDkcvjSWFFa/YLUDMiSoRzMi2uxLJYbv41ahT8Lu9lFMaa7hecd3Q39trqUyg==}
-    engines: {node: '>=20'}
-
-  '@shikijs/primitive@4.6.0':
-    resolution: {integrity: sha512-c54+TQEo9ToqgfL/AU8FpjnV09+GA9Oa7M5ROkkXteZfp5XzpAJGXjjvZQFQioJOwm/w/6Z3lIzQstAkl8coag==}
-    engines: {node: '>=20'}
-
-  '@shikijs/themes@4.6.0':
-    resolution: {integrity: sha512-qHAVAs80RiGD+IRuH9G+JPDOEc9A/kHsng4EzCUCwB9bLzW6Z0y9WETh2YyCcADJBmfrIaJ1Jp7KBNP6FHkgtQ==}
-    engines: {node: '>=20'}
-
-  '@shikijs/types@4.6.0':
-    resolution: {integrity: sha512-+ENG1adsKt/X7cRYw1Nl7BEpBmPOjmQ7bR/eGmHuMlT8gtOFf3KEi5l31DJYyAWhW6Y6bjP1plU7FmaxWGENFw==}
-    engines: {node: '>=20'}
-
-  '@shikijs/vscode-textmate@10.1.0':
-    resolution: {integrity: sha512-cVBuhDQjBZaNMTwBquYfPydrUP+E3hE6oYGasx8h6ZrODIM7/r+gxLDXdd66oszbrggZHEntdE6j+5gYIVyMWQ==}
 
   '@sindresorhus/merge-streams@4.0.0':
     resolution: {integrity: sha512-tlqY9xq5ukxTUZBmoOp+m61cqwQD5pHJtFY3Mn8CA8ps6yghLH/Hw8UPdqg4OLmFW3IFlcXnQNmo/dh8HzXYIQ==}
@@ -1717,8 +1682,8 @@ packages:
   '@types/ms@2.1.0':
     resolution: {integrity: sha512-GsCCIZDE/p3i96vtEqx+7dBUGXrc7zeSK3wwPHIaRThS+9OhWIXRqzs4d6k1SVU8g91DrNRWxWUGhp5KXQb2VA==}
 
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/pretty-time@1.1.5':
     resolution: {integrity: sha512-5yl+BYwmnRWZb783W8YYoHXvPY8q/rp7ctHBVaGBB9RxlzGpHNJ72tGQMK7TrUSnxzl1dbDcBDuBCSbtfnSQGg==}
@@ -1894,10 +1859,6 @@ packages:
   async-mutex@0.5.0:
     resolution: {integrity: sha512-1A94B18jkJ3DYq284ohPxoXbfTA5HsQ7/Mf4DEhcyLx3Bz27Rh59iScbB6EPiP+B+joue6YCxcMXSbFC1tZKwA==}
 
-  available-typed-arrays@1.0.7:
-    resolution: {integrity: sha512-wvUjBtSGN7+7SjNpq/9M2Tg350UZD3q62IFZLbRAR1bSMlCo1ZaeW+BJ+D090e4hIIZLBcTDWe4Mh4jvUDajzQ==}
-    engines: {node: '>= 0.4'}
-
   bail@2.0.2:
     resolution: {integrity: sha512-0xO6mYd7JB2YesxDKplafRpsiOzPt9V02ddPCLbY1xYGPOX24NTyN50qnUxgCPcSoYMhKpAuBTjQoRZCAkUDRw==}
 
@@ -1911,8 +1872,8 @@ packages:
   brace-expansion@1.1.22:
     resolution: {integrity: sha512-CKLDTuSsN0+r1ThM0WkzzBI7dnPI6xEGfa/JnVYIK9JNBA1N1NyPwXVHor//NKD/y3sDxp764sZdLhFK7pH8XQ==}
 
-  brace-expansion@5.1.2:
-    resolution: {integrity: sha512-ELhY3JEerIBbhgW+rh0/8glkZAaMqn1x3BAvp3yTULSEGozMK/5PT6WTdBgsdvJqwwmv7MAQNOydfYbvK1Vgfw==}
+  brace-expansion@5.1.6:
+    resolution: {integrity: sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==}
     engines: {node: 20 || >=22}
 
   braces@3.0.3:
@@ -1929,18 +1890,6 @@ packages:
   cac@7.1.1:
     resolution: {integrity: sha512-8zc+h51HxpodKsA7L4PpBNd+9qlrfuUcyUDE5a793BJfN4NZgwk7v9NmrY3ptZ+Sk0+ToigxSzkb47AsEgyizw==}
     engines: {node: '>=20.19.0'}
-
-  call-bind-apply-helpers@1.0.2:
-    resolution: {integrity: sha512-Sp1ablJ0ivDkSzjcaJdxEunN5/XvksFJ2sMBFfq6x0ryhQV/2b/KwFe21cMpmHtPOSij8K99/wSfoEuTObmuMQ==}
-    engines: {node: '>= 0.4'}
-
-  call-bind@1.0.9:
-    resolution: {integrity: sha512-a/hy+pNsFUTR+Iz8TCJvXudKVLAnz/DyeSUo10I5yvFDQJBFU2s9uqQpoSrJlroHUKoKqzg+epxyP9lqFdzfBQ==}
-    engines: {node: '>= 0.4'}
-
-  call-bound@1.0.4:
-    resolution: {integrity: sha512-+ys997U96po4Kx/ABpBCqhA9EuxJaQWDQg7295H4hBphv3IZg0boBKuwYpt4YXp6MZ5AmZQnU/tyMTlRpaSejg==}
-    engines: {node: '>= 0.4'}
 
   ccount@2.0.1:
     resolution: {integrity: sha512-eyrF0jiFpY+3drT6383f1qhkbGsLSifNAjA61IUjZjmLCWjItY6LB9ft9YhoDgwfmclB2zhu51Lc7+95b8NRAg==}
@@ -1961,9 +1910,9 @@ packages:
     resolution: {integrity: sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw==}
     engines: {node: '>= 20.19.0'}
 
-  chokidar@6.0.0:
-    resolution: {integrity: sha512-Ec2Z7wpcKBiMpR7DxteoqS/sq5G5d2A4fpxzPv6+fD7xNNdrTghn7L11YwV5EN1B3i72Erc3XVT5FkWIDx90+A==}
-    engines: {node: '>= 22.22'}
+  chokidar@6.0.1:
+    resolution: {integrity: sha512-DdCUGv60+pqzfkIoaZhg1n+tbyRB7BpSoBgcTX0d+rIVjrOqOC0VjBjkqMN207DzuCyzSpKOS4rqNCTS7VMCpA==}
+    engines: {node: '>= 20.19.0'}
 
   clean-git-ref@2.0.1:
     resolution: {integrity: sha512-bLSptAy2P0s6hU4PzuIMKmMJJSE6gLXGH1cntDu7bWJUksvuM+7ReOK61mozULErYvP6a15rnYl0zFDef+pyPw==}
@@ -2006,10 +1955,6 @@ packages:
     resolution: {integrity: sha512-aW35yZM6Bb/4oJlZncMH2LCoZtJXTRxES17vE3hoRiowU2kWHaJKFkSBDnDR+cm9J+9QhXmREyIfv0pji9ejCQ==}
     engines: {node: '>=10'}
 
-  define-data-property@1.1.4:
-    resolution: {integrity: sha512-rBMvIzlpA8v6E+SJZoo++HAYqsLrkg7MSfIinMPFhmkorw7X+dOXVJQs+QT69zGkzMyfDnIMN2Wid1+NbL3T+A==}
-    engines: {node: '>= 0.4'}
-
   dequal@2.0.3:
     resolution: {integrity: sha512-0je+qPKHEMohvfRTCEo3CrPG6cAzAYgmzKyxRiYSSDkS6eGJdyVJm7WaYA5ECaAD9wLB2T4EEeymA5aFVcYXCA==}
     engines: {node: '>=6'}
@@ -2024,10 +1969,6 @@ packages:
   diff3@0.0.3:
     resolution: {integrity: sha512-iSq8ngPOt0K53A6eVr4d5Kn6GNrM2nQZtC740pzIriHtn4pOQ2lyzEXQMBeVcWERN0ye7fhBsk9PbLLQOnUx/g==}
 
-  dunder-proto@1.0.1:
-    resolution: {integrity: sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A==}
-    engines: {node: '>= 0.4'}
-
   emoji-regex@10.6.0:
     resolution: {integrity: sha512-toUI84YS5YmxW219erniWD0CIVOo46xGKColeNQRgOzDorgBi1v4D71/OFzgD9GO2UGKIv1C3Sp8DAn0+j5w7A==}
 
@@ -2035,16 +1976,8 @@ packages:
     resolution: {integrity: sha512-oJFNDJg3kTPwAD1cNn2+WmUq4wFoo09npc3Ydf1D7ED4smRiWrsKnaLxykrTWgyGEcusc87P5dxlAleol9kpkg==}
     engines: {node: '>=20.19.0'}
 
-  es-define-property@1.0.1:
-    resolution: {integrity: sha512-e3nRfgfUZ4rNGL232gUgX06QNyyez04KdjFrF+LTRoOXmrOgFKDg4BCdsjW8EnT69eqdYGmRpJwiPVYNrCaW3g==}
-    engines: {node: '>= 0.4'}
-
   es-errors@1.3.0:
     resolution: {integrity: sha512-Zf5H2Kxt2xjTvbJvP2ZWLEICxA6j+hAmMzIlypy4xcBg1vKVnx89Wy0GbS+kf5cwCVFFzdCFh2XSCFNULS6csw==}
-    engines: {node: '>= 0.4'}
-
-  es-object-atoms@1.1.2:
-    resolution: {integrity: sha512-HWcBoN6NileqtSydK2FqHbS/LoDd2pqrnQHLyJzBj4kOp/ky2MWMN694xOfkK8/SnUsW2DH7EfyVlydKCsm1Zw==}
     engines: {node: '>= 0.4'}
 
   esbuild-sass-plugin@3.7.0:
@@ -2113,9 +2046,18 @@ packages:
     resolution: {integrity: sha512-YsGpe3WHLK8ZYi4tWDg2Jy3ebRz2rXowDxnld4bkQB00cc/1Zw9AWnC0i9ztDJitivtQvaI9KaLyKrc+hBW0yg==}
     engines: {node: '>=8'}
 
-  for-each@0.3.5:
-    resolution: {integrity: sha512-dKx12eRCVIzqCxFGplyFKJMPvLEWgmNtUrpTiJIR5u97zEhRG8ySrtboPHZXx7daLxQVrl643cTzbab2tkQjxg==}
-    engines: {node: '>= 0.4'}
+  fire-opal@2.2.0:
+    resolution: {integrity: sha512-+C6cszE4du3lzPBxLj4QYyBqMvc8Q4my9UMAaT0dukJXsSxaMWnb13mccZLT9nhQKeJkQYCl9gyifLoQh2nmjw==}
+    engines: {node: '>=22'}
+    hasBin: true
+    peerDependencies:
+      markdown-it: '>=14'
+      shiki: '>=4'
+    peerDependenciesMeta:
+      markdown-it:
+        optional: true
+      shiki:
+        optional: true
 
   format@0.2.2:
     resolution: {integrity: sha512-wzsgA6WOq+09wrU1tsJ09udeR/YZRaeArL9e1wPbFg3GG2yDnC2ldKpxs4xunpFF9DgqCqOIra3bc1HWrJ37Ww==}
@@ -2137,25 +2079,13 @@ packages:
     resolution: {integrity: sha512-XjH1AECxf0giL2V1aU8vKyRR2ppRUb5c0EvT7zuJTokQ74bNo52zOtghqdWIqrhUD79fo3x0WfKZdOqxF6LG1Q==}
     engines: {node: '>=18'}
 
-  get-intrinsic@1.3.0:
-    resolution: {integrity: sha512-9fSjSaos/fRIVIp+xSJlE6lfwhES7LNtKaCBIamHsjr2na1BiABJPo0mOjjz8GJDURarmCPGqaiVg5mfjb98CQ==}
-    engines: {node: '>= 0.4'}
-
-  get-proto@1.0.1:
-    resolution: {integrity: sha512-sTSfBjoXBp89JvIKIefqw7U2CCebsc74kiY6awiGogKtoSGbgjYE/G/+l9sF3MWFPNc9IcoOC4ODfKHfxFmp0g==}
-    engines: {node: '>= 0.4'}
-
   glob-parent@5.1.2:
     resolution: {integrity: sha512-AOIgSQCepiJYwP3ARnGx+5VnTu2HBYdzbGP45eLw1vr3zB3vZLeyed1sC9hnbcOc9/SrMyM5RPQrkGz4aS9Zow==}
     engines: {node: '>= 6'}
 
-  globby@16.2.4:
-    resolution: {integrity: sha512-c8B/VNLmxRcmqqenRA9t+9IyOjf9+V6lTxPaUJLqOCONdQkWZ0ETYgX0qbtJqPsgCNusT9MZ5Jeidw8Eb9tn2g==}
-    engines: {node: '>=20'}
-
-  gopd@1.2.0:
-    resolution: {integrity: sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==}
-    engines: {node: '>= 0.4'}
+  globby@17.0.0:
+    resolution: {integrity: sha512-g9tl6XCKBsYsGAuKvg8BismI/a8cx+hG0vnrLnX6yHv8AiHRJG6RguvnpMTY3H/JW1ahfBy7v++GvnoDIZKI/w==}
+    engines: {node: '>=22'}
 
   gray-matter@4.0.3:
     resolution: {integrity: sha512-5v6yZd4JK3eMI3FqqCouswVqwugaA9r4dNZB1wwcmrD02QkV5H0y7XBQW8QwQqEaZY1pM9aqORSORhJRdNK44Q==}
@@ -2164,17 +2094,6 @@ packages:
   has-flag@4.0.0:
     resolution: {integrity: sha512-EykJT/Q1KjTWctppgIAgfSO0tKVuZUjhgMr17kqTumMl6Afv3EISleU7qZUzoXDFTAHTDC4NOoG/ZxU3EvlMPQ==}
     engines: {node: '>=8'}
-
-  has-property-descriptors@1.0.2:
-    resolution: {integrity: sha512-55JNKuIW+vq4Ke1BjOTjM2YctQIvCT7GFzHwmfZPGo5wnrgkid0YQtnAleFSqumZm4az3n2BS+erby5ipJdgrg==}
-
-  has-symbols@1.1.0:
-    resolution: {integrity: sha512-1cDNdwJ2Jaohmb3sg4OmKaMBwuC48sYni5HUw2DvsC8LjGTLK9h+eb1X6RyuOHe4hT0ULCW68iomhjUoKUqlPQ==}
-    engines: {node: '>= 0.4'}
-
-  has-tostringtag@1.0.2:
-    resolution: {integrity: sha512-NqADB8VjPFLM2V0VvHUewwwsw0ZWBaIdgo+ieHtK3hasLz4qeCRjYcqfB6AQrBggRKppKF8L52/VqdVsO47Dlw==}
-    engines: {node: '>= 0.4'}
 
   hasown@2.0.4:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
@@ -2240,9 +2159,6 @@ packages:
   import-meta-resolve@4.2.0:
     resolution: {integrity: sha512-Iqv2fzaTQN28s/FwZAoFq0ZSs/7hMAHJVX+w8PZl3cY19Pxk6jFFalxQoIfW2826i/fDLXv8IiEZRIT0lDuWcg==}
 
-  inherits@2.0.4:
-    resolution: {integrity: sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ==}
-
   inline-style-parser@0.2.9:
     resolution: {integrity: sha512-IttN8BqKLxzUrnTqHI+/hwAJQItBAUjdoHERCDv+oOuX48VP6bzW8+QjOXSfoevzq3YrYAwX1uLHp8TqO9yIeg==}
 
@@ -2255,10 +2171,6 @@ packages:
 
   is-alphanumerical@2.0.1:
     resolution: {integrity: sha512-hmbYhX/9MUMF5uh7tOXyK/n0ZvWpad5caBA17GsC6vyuCqaWliRG5K1qS9inmUhEMaOBIW7/whAnSwveW/LtZw==}
-
-  is-callable@1.2.7:
-    resolution: {integrity: sha512-1BC0BVFhS/p0qtw6enp8e+8OD0UrK0oFLztSjNzhcKA3WDuJxxAPXzPuPtKkjEY9UUoEWlX/8fgKeu2S8i9JTA==}
-    engines: {node: '>= 0.4'}
 
   is-core-module@2.18.0:
     resolution: {integrity: sha512-qyax9fgaKOEC4qK8WZn7Q4IcoZC9RC1O1fFxRcRTq/oMMkWT/uXpqpXa12kzWR409zAt1drYN9N9BO26UmBCmw==}
@@ -2294,15 +2206,8 @@ packages:
     resolution: {integrity: sha512-+Pgi+vMuUNkJyExiMBt5IlFoMyKnr5zhJ4Uspz58WOhBF5QoIZkFyNHIbBAtHwzVAgk5RtndVNsDRN61/mmDqg==}
     engines: {node: '>=12'}
 
-  is-typed-array@1.1.15:
-    resolution: {integrity: sha512-p3EcsicXjit7SaskXHs1hA91QxgTw46Fv6EFKKGS5DRFLD8yKnohjF3hxoju94b/OcMZoQukzpPpBE9uLVKzgQ==}
-    engines: {node: '>= 0.4'}
-
-  isarray@2.0.5:
-    resolution: {integrity: sha512-xHjhDr3cNBK0BzdUJSPXZntQUx/mwMS5Rw4A7lPJ90XGAO6ISP/ePDNuo0vhqOZU+UD5JoodwCAAoZQd3FeAKw==}
-
-  isomorphic-git@1.45.3:
-    resolution: {integrity: sha512-Zdp/46GW08Jehpi1UyWg4sWlG9P0hl6MsuU3a29tLa8Cu78sfLI5kky3dkdyluoPKIcctSAqh8vW4vw/RmNJ7Q==}
+  isomorphic-git@1.46.0:
+    resolution: {integrity: sha512-Hze1WieQMOuvVsrG1EIo8KP1XJvhQSTvoSLPLSQTK9ySgBzWfQcOTvvZA/DLeTtKPp5uAfUwSmZJZxWsqBQ3cg==}
     engines: {node: '>=14.17'}
     hasBin: true
 
@@ -2313,8 +2218,8 @@ packages:
     resolution: {integrity: sha512-6EuL879VkRA+1Cz578mKMiKvjPNEuk6+r1JaFzoSWejZmtf7xWbIyw1e3KkxlkzTIt9Taw6JBhEppG7utc1P+w==}
     hasBin: true
 
-  js-yaml@5.5.1:
-    resolution: {integrity: sha512-yGfcrUmqLe9gF2XWYmoS05HHltnn8w+OW/F7EYBUXXTnqTRjOcliEcSQ/K4joI5ioKhwkAemxHAnxMNuwT5JLg==}
+  js-yaml@5.6.1:
+    resolution: {integrity: sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw==}
     hasBin: true
 
   jsonc-parser@3.3.1:
@@ -2408,10 +2313,6 @@ packages:
 
   longest-streak@3.1.0:
     resolution: {integrity: sha512-9Ri+o0JYgehTaVBBDoMqIl8GXtbWg711O3srftcHhZ0dqnETqLaoIK0x17fUw9rFSlK/0NlsKe0Ahhyl5pXE2g==}
-
-  math-intrinsics@1.1.0:
-    resolution: {integrity: sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g==}
-    engines: {node: '>= 0.4'}
 
   mdast-util-from-markdown@2.1.0:
     resolution: {integrity: sha512-KRLgmPaP2H1ul2bpoJkOS+9pAcDAAj9Nu1mqLnh8NLeJG5tlvj42TH80PIGBpROWlRXLk0lDrWNuZCFy/tsB4A==}
@@ -2535,8 +2436,8 @@ packages:
     resolution: {integrity: sha512-z0yWI+4FDrrweS8Zmt4Ej5HdJmky15+L2e6Wgn3+iK5fWzb6T3fhNFq2+MeTRb064c6Wr4N/wv0DzQTjNzHNGQ==}
     engines: {node: '>=10'}
 
-  minimatch@11.0.10:
-    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
+  minimatch@11.0.28:
+    resolution: {integrity: sha512-jtXG/cRrI1RoEbBqbbMYLA/+rXk52vFbsbo5wW4+YnBnUwhQHbVT0/mPgdfwTlKq2m2MGRrWKELY/UomAaL0VQ==}
     engines: {node: 20 || >=22}
 
   minimatch@3.1.5:
@@ -2559,9 +2460,6 @@ packages:
 
   oniguruma-parser@0.12.2:
     resolution: {integrity: sha512-6HVa5oIrgMC6aA6WF6XyyqbhRPJrKR02L20+2+zpDtO5QAzGHAUGw5TKQvwi5vctNnRHkJYmjAhRVQF2EKdTQw==}
-
-  oniguruma-to-es@4.3.6:
-    resolution: {integrity: sha512-csuQ9x3Yr0cEIs/Zgx/OEt9iBw9vqIunAPQkx19R/fiMq2oGVTgcMqO/V3Ybqefr1TBvosI6jU539ksaBULJyA==}
 
   package-manager-detector@1.10.0:
     resolution: {integrity: sha512-FlC7wr4YYRfVyk1E3u3qwi7Vh6qVvPowYkHQSDEoSKCN0o0F7w0TzNfJSBb/1rwEQbU3c96Exx/2vMYiCIx+wQ==}
@@ -2603,12 +2501,8 @@ packages:
     resolution: {integrity: sha512-uB80kBFb/tfd68bVleG9T5GGsGPjJrLAUpR5PZIrhBnIaRTQRjqdJSsIKkOP6OAIFbj7GOrcudc5pNjZ+geV2g==}
     engines: {node: '>=6'}
 
-  possible-typed-array-names@1.1.0:
-    resolution: {integrity: sha512-/+5VFTchJDoVj3bhoqi6UeymcD00DAwb1nJwamzPvHEszJ4FpF6SNNbUbOS8yI56qHzdV8eK0qEfOSiodkTdxg==}
-    engines: {node: '>= 0.4'}
-
-  preact-render-to-string@6.8.3:
-    resolution: {integrity: sha512-yg04edGH7f5yfBUV4uyL2brzPB3e26AimLO5WNfUtwoCv8LBJ7Z+dElG8P5v+o8UqMUM6kZhnn4I/HEXNyP0ZQ==}
+  preact-render-to-string@6.8.4:
+    resolution: {integrity: sha512-OsrJuD6MuGhgmrwdqjPU4iJaCLcgLLz9XUBVZmrjzqTgdLZ1dzlCOue+i2L4Tv9gSSw9rhTff5Zgu5lTfP4iZA==}
     peerDependencies:
       preact: '>=10 || >= 11.0.0-0'
 
@@ -2647,15 +2541,6 @@ packages:
     resolution: {integrity: sha512-Kko+Y5XQ6fM+Ce3dq3m9YGxnacYZYl9cA1wZjaF3Vbry2L3i1qVg8+CAgNPsXRArPMUMCaOR7oa9Nqntc43JKA==}
     engines: {node: '>= 20.19.0'}
 
-  regex-recursion@6.0.2:
-    resolution: {integrity: sha512-0YCaSCq2VRIebiaUviZNs0cBz1kg5kVS2UKUfNIx8YVs1cN3AV7NTctO5FOKBA+UT2BPJIWZauYHPqJODG50cg==}
-
-  regex-utilities@2.3.0:
-    resolution: {integrity: sha512-8VhliFJAWRaUiVvREIiW2NXXTmHs4vMNnSzuJVhscgmGav3g9VDxLrQndI3dZZVVdp0ZO/5v0xmX516/7M9cng==}
-
-  regex@6.1.0:
-    resolution: {integrity: sha512-6VwtthbV4o/7+OaAF9I5L5V3llLEsoPyq9P1JVXkedTP33c7MfCG0/5NOPcSJn0TzXcG9YUrR0gQSWioew3LDg==}
-
   remark-frontmatter@5.0.0:
     resolution: {integrity: sha512-XTFYvNASMe5iPN0719nPrdItC9aU0ssC4v14mH1BCi1u0n1gAocqcujWUrByftZTbLhRtiKRyjYTSIOcr69UVQ==}
 
@@ -2682,9 +2567,6 @@ packages:
 
   rxjs@7.8.2:
     resolution: {integrity: sha512-dhKf903U/PQZY6boNNtAGdWbG85WAbjT/1xYoZIC7FAY0yWapOBQVsVrDl58W86//e1VpMNBtRV4MaXfdMySFA==}
-
-  safe-buffer@5.2.1:
-    resolution: {integrity: sha512-rp3So07KcdmmKbGvgaNxQSJr7bGVSVk5S9Eq1F+ppbRo70+YeaDxkw5Dd8NPN+GD6bjnYm2VuPuCXmpuYvmCXQ==}
 
   sass-embedded-all-unknown@1.108.2:
     resolution: {integrity: sha512-VlIJTjCc82VhLKV7EAPJ4fdJn/EM0q0djOzYBjmsuK1i95b1oVKS6NPa4qQMjeKq3LPTsNyH6eYHZTHKCMhIzw==}
@@ -2820,15 +2702,6 @@ packages:
   serve-handler@6.1.8:
     resolution: {integrity: sha512-CYwNp8vJjDHTSQq52gHRVNkNOl89b5Q4HOHuQzbvodSyN+Y7ZgXy1pJI1PUKbSKK7NYgoPvI33EjkIxNa7kDmA==}
 
-  set-function-length@1.2.2:
-    resolution: {integrity: sha512-pgRc4hJ4/sNjWCSS9AmnS40x3bNMDTknHgL5UaMBTMyJnU90EgWh1Rz+MC9eFu4BuN/UwZjKQuY/1v3rM7HMfg==}
-    engines: {node: '>= 0.4'}
-
-  sha.js@2.4.12:
-    resolution: {integrity: sha512-8LzC5+bvI45BjpfXU8V5fdU2mfeKiQe1D1gIMn7XUlF3OTUrpdJpPPH4EMAnF0DsHHdSZqCdSss5qCmJKuiO3w==}
-    engines: {node: '>= 0.10'}
-    hasBin: true
-
   sharp@0.35.6:
     resolution: {integrity: sha512-6MTx2/BiKtKIqmYG49Rovjaw9pSk/CM8w4Dy6gMCPFKw+ZpK/icwIJQnEGlkIzCR+HS4arUBzxNM6sE9CgNyeA==}
     engines: {node: '>=20.9.0'}
@@ -2842,10 +2715,6 @@ packages:
     resolution: {integrity: sha512-PcByqNyT/38F2kDNi006HAMRJaULuBzq/FOsw3qdZvX/GA9W/jamDaRskgHjubHiftXK5sIFxLNkvrXUwcof6Q==}
     engines: {node: '>= 0.4'}
 
-  shiki@4.6.0:
-    resolution: {integrity: sha512-imjLsVHgPuWhvpU3P+zOekvMYqnel7QmKsFC4Sn0fCuAvaaalBsxwKEsrU8Ko5BdFnZA6Go/8a0RzahS634UgA==}
-    engines: {node: '>=20'}
-
   simple-concat@1.0.1:
     resolution: {integrity: sha512-cSFtAPtRhljv69IK0hTVZQ+OfE9nePi/rtJmw5UjHeVyVroEqJXP1sFztKUy1qU+xvz3u/sfYJLa947b7nAN2Q==}
 
@@ -2855,10 +2724,6 @@ packages:
   sisteransi@2.0.1:
     resolution: {integrity: sha512-Xeg0ma58PRiVJnAZKotI4Re8LKcjRIvle3ynYviPguyb7NVYgMqnhCf0zQxxkKj26vxL0ZPsC9cicDyRDeZbwA==}
     engines: {node: '>=20'}
-
-  slash@5.1.0:
-    resolution: {integrity: sha512-ZA6oR3T/pEyuqwMgAKT0/hAv8oAXckzbkmR0UkUosQ+Mc4RxGoJkRmwHgHufaenlyAgE1Mxgpdcrf75y6XcnDg==}
-    engines: {node: '>=14.16'}
 
   source-map-js@1.3.0:
     resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
@@ -2927,10 +2792,6 @@ packages:
     resolution: {integrity: sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==}
     engines: {node: '>=12.0.0'}
 
-  to-buffer@1.2.2:
-    resolution: {integrity: sha512-db0E3UJjcFhpDhAF4tLo03oli3pwl3dbnzXOUIlRKrp+ldk/VUxzpWYZENsw2SZiuBjHAk7DfB0VU7NKdpb6sw==}
-    engines: {node: '>= 0.4'}
-
   to-regex-range@5.0.1:
     resolution: {integrity: sha512-65P7iz6X5yEr1cwcgvQxbbIw7Uk3gOy5dIdtZ4rDveLqhrdJP+Li/Hx6tyK0NEb+2GCyneCMJiGqrADCSNk8sQ==}
     engines: {node: '>=8.0'}
@@ -2955,10 +2816,6 @@ packages:
     resolution: {integrity: sha512-Yiex1Ovn8z2xPpOWckIiysV1SSyRMY9BkLF++q0yKiDxCqRhosKfMg3janKkiLBwZ5c/YryloKwGZcrEmtwxKw==}
     engines: {node: '>=18.0.0'}
     hasBin: true
-
-  typed-array-buffer@1.0.3:
-    resolution: {integrity: sha512-nAYYwfY3qnzX30IkA6AQZjVbtK6duGontcQm1WSG1MD94YLqK0515GNApXkoxKOWMusVssAHWLh9SeaoefYFGw==}
-    engines: {node: '>= 0.4'}
 
   typescript@7.0.2:
     resolution: {integrity: sha512-8FYau96o3NKOhbjKi/qNvG/W5jhzxkbdm5sj9AbZ/5T5sWqn3hJgLfGx27sRKZWTvyzCP8dLRBTf5tBTSRVUNA==}
@@ -3008,10 +2865,6 @@ packages:
   web-namespaces@2.0.1:
     resolution: {integrity: sha512-bKr1DkiNa2krS7qxNtdrtHAmzuYGFQLiQ13TsorsdT6ULTkPLKuu5+GsFpDlg6JFjUTwX2DyhMPG2be8uPrqsQ==}
 
-  which-typed-array@1.1.24:
-    resolution: {integrity: sha512-wk4Mf4pR5mRP7eYuuTBCIQ9d0ud2Fv2jRLQpfgnRjbOxAFHmjKFValgTpitVKzJJS8ajnYQV2Du1SZ8j6b/EUQ==}
-    engines: {node: '>= 0.4'}
-
   workerpool@10.0.3:
     resolution: {integrity: sha512-6z2Iis68Wqth93/G/wJP9u+R3O+d2XTlgWChGCwuT1qLbBsOYueGRZuJ++v3mtDP5KjYdy+WzvWC+VWETSVXJA==}
 
@@ -3022,8 +2875,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.23.1:
-    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -3047,8 +2900,8 @@ packages:
     resolution: {integrity: sha512-rwu/ClNdSMpkSrUb+d6BRsSkLUq1fmfsY6TOpYzTwvwkg1/NRG85KBy3kq++A8LKQwX6lsu+aWad+2khvuXrqw==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
-  yargs@18.2.0:
-    resolution: {integrity: sha512-9OpKOLeaoNFecEp7P6iYbzze/5CqWoH7N3SMs/6y1XF4nMvFMspEGZzJ6uFi9MmQwXhyzqYoSEKO3tvA3Z/o2w==}
+  yargs@18.2.1:
+    resolution: {integrity: sha512-0jkW1G4tKoGBS83KX29iv8yjnnfWi2mpl/llURSvX+ldzzowcb7yfhGNWtoInymcYjRSqh1n/ZfcuJZoc/fZfQ==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
   zwitch@2.0.4:
@@ -3056,9 +2909,13 @@ packages:
 
 snapshots:
 
-  '@arashnrim/design@https://codeload.github.com/arashnrim/design/tar.gz/e7dff18039cf3af7b7336e994fde7e2dbeb639f2(@takumi-rs/core@2.24.1(preact@10.29.8))':
+  '@arashnrim/design@https://codeload.github.com/arashnrim/design/tar.gz/e7dff18039cf3af7b7336e994fde7e2dbeb639f2(preact@10.29.8)':
     optionalDependencies:
       '@takumi-rs/core': 2.24.1(preact@10.29.8)
+    transitivePeerDependencies:
+      - csstype
+      - preact
+      - react
 
   '@bufbuild/protobuf@2.17.0': {}
 
@@ -3380,7 +3237,7 @@ snapshots:
   '@img/sharp-win32-x64@0.35.6':
     optional: true
 
-  '@isaacs/nonrecursive-glob-match@1.1.0': {}
+  '@isaacs/nonrecursive-glob-match@1.1.13': {}
 
   '@lucide/icons@1.88.0': {}
 
@@ -3595,8 +3452,8 @@ snapshots:
 
   '@quartz-community/alias-redirects@1.0.7(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
     optionalDependencies:
       vfile: 6.0.3
     transitivePeerDependencies:
@@ -3605,127 +3462,127 @@ snapshots:
 
   '@quartz-community/article-title@1.1.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
   '@quartz-community/backlinks@1.0.4(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
-  '@quartz-community/bases-page@1.5.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/bases-page@1.5.11(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
       '@lucide/icons': 1.88.0
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     optionalDependencies:
       vfile: 6.0.3
     transitivePeerDependencies:
       - unified
 
-  '@quartz-community/breadcrumbs@1.0.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/breadcrumbs@1.0.7(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
-  '@quartz-community/canvas-page@1.2.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/canvas-page@1.2.4(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
   '@quartz-community/citations@1.0.1(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
   '@quartz-community/cname@1.0.1(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
     transitivePeerDependencies:
       - unified
       - vfile
 
   '@quartz-community/comments@1.1.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
   '@quartz-community/content-meta@1.0.2(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
   '@quartz-community/content-page@1.0.3(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     optionalDependencies:
       vfile: 6.0.3
     transitivePeerDependencies:
       - unified
 
-  '@quartz-community/created-modified-date@1.0.5(@napi-rs/simple-git@1.2.0)(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/created-modified-date@1.0.6(@napi-rs/simple-git@1.2.0)(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     optionalDependencies:
       '@napi-rs/simple-git': 1.2.0
     transitivePeerDependencies:
       - unified
       - vfile
 
-  '@quartz-community/darkmode@1.0.3(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/darkmode@1.1.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
   '@quartz-community/description@1.0.4(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
-  '@quartz-community/encrypted-pages@1.3.1(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/encrypted-pages@1.3.2(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     optionalDependencies:
       vfile: 6.0.3
     transitivePeerDependencies:
@@ -3733,34 +3590,34 @@ snapshots:
 
   '@quartz-community/explicit-publish@1.2.0(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
     transitivePeerDependencies:
       - unified
       - vfile
 
-  '@quartz-community/explorer@1.2.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/explorer@1.2.8(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
-  '@quartz-community/favicon@1.0.1(sharp@0.35.6(@types/node@26.6.11))(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/favicon@1.0.1(sharp@0.35.6(@types/node@26.6.12))(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
     optionalDependencies:
-      sharp: 0.35.6(@types/node@26.6.11)
+      sharp: 0.35.6(@types/node@26.6.12)
     transitivePeerDependencies:
       - unified
       - vfile
 
-  '@quartz-community/folder-page@1.1.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/folder-page@1.1.7(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     optionalDependencies:
       vfile: 6.0.3
     transitivePeerDependencies:
@@ -3768,122 +3625,123 @@ snapshots:
 
   '@quartz-community/footer@1.1.2(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
   '@quartz-community/github-flavored-markdown@2.2.2(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
-  '@quartz-community/graph@1.0.11(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/graph@1.1.2(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
   '@quartz-community/hard-line-breaks@1.1.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
-  '@quartz-community/latex@1.1.3(@myriaddreamin/rehype-typst@0.7.0(supports-color@8.1.1))(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/latex@1.1.4(@myriaddreamin/rehype-typst@0.7.0(supports-color@8.1.1))(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     optionalDependencies:
       '@myriaddreamin/rehype-typst': 0.7.0(supports-color@8.1.1)
     transitivePeerDependencies:
       - unified
       - vfile
 
-  '@quartz-community/note-properties@1.3.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/note-properties@1.3.2(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     optionalDependencies:
       vfile: 6.0.3
     transitivePeerDependencies:
       - unified
 
-  '@quartz-community/obsidian-flavored-markdown@2.5.6(mdast-util-to-markdown@2.2.6)(preact@10.29.8)(supports-color@8.1.1)(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/obsidian-flavored-markdown@2.6.3(mdast-util-to-markdown@2.2.6)(preact@10.29.8)(supports-color@8.1.1)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/rehype-obsidian': 1.6.1
-      '@quartz-community/remark-obsidian': 2.2.6(mdast-util-to-markdown@2.2.6)(supports-color@8.1.1)
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/rehype-obsidian': 1.6.3
+      '@quartz-community/remark-obsidian': 2.3.0(mdast-util-to-markdown@2.2.6)(supports-color@8.1.1)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
       pele: 1.13.0
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
+      property-information: 7.2.0
     transitivePeerDependencies:
       - mdast-util-to-markdown
       - supports-color
       - unified
       - vfile
 
-  '@quartz-community/og-image@1.3.0(preact@10.29.8)(sharp@0.35.6(@types/node@26.6.11))(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/og-image@1.4.1(preact@10.29.8)(sharp@0.35.6(@types/node@26.6.12))(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     optionalDependencies:
-      sharp: 0.35.6(@types/node@26.6.11)
+      sharp: 0.35.6(@types/node@26.6.12)
       vfile: 6.0.3
     transitivePeerDependencies:
       - unified
 
   '@quartz-community/ox-hugo@1.0.4(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
   '@quartz-community/page-title@1.0.2(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
-  '@quartz-community/reader-mode@1.0.3(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/reader-mode@1.1.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
   '@quartz-community/recent-notes@1.0.3(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
-  '@quartz-community/rehype-obsidian@1.6.1': {}
+  '@quartz-community/rehype-obsidian@1.6.3': {}
 
-  '@quartz-community/remark-obsidian@2.2.6(mdast-util-to-markdown@2.2.6)(supports-color@8.1.1)':
+  '@quartz-community/remark-obsidian@2.3.0(mdast-util-to-markdown@2.2.6)(supports-color@8.1.1)':
     dependencies:
       '@types/mdast': 4.0.4
       '@types/unist': 3.0.3
@@ -3896,26 +3754,26 @@ snapshots:
 
   '@quartz-community/roam@1.1.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
   '@quartz-community/search@1.1.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
-  '@quartz-community/short-permalinks@1.2.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/short-permalinks@1.2.1(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     optionalDependencies:
       vfile: 6.0.3
     transitivePeerDependencies:
@@ -3923,128 +3781,90 @@ snapshots:
 
   '@quartz-community/spacer@1.0.2(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
   '@quartz-community/stacked-pages@1.0.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     optionalDependencies:
       vfile: 6.0.3
     transitivePeerDependencies:
       - unified
 
-  '@quartz-community/syntax-highlighting@1.0.5(preact@10.29.8)(shiki@4.6.0)(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/syntax-highlighting@3.0.1(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
-      shiki: 4.6.0
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      fire-opal: 2.2.0
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
+      - markdown-it
+      - shiki
       - unified
       - vfile
 
   '@quartz-community/table-of-contents@1.0.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
   '@quartz-community/tag-list@1.0.3(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
-  '@quartz-community/tag-page@1.1.0(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/tag-page@1.1.1(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      '@quartz-community/utils': 1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/utils': 1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     optionalDependencies:
       vfile: 6.0.3
     transitivePeerDependencies:
       - unified
 
-  '@quartz-community/types@1.5.0(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/types@1.8.0(unified@11.0.5)(vfile@6.0.3)':
     optionalDependencies:
       unified: 11.0.5
       vfile: 6.0.3
 
   '@quartz-community/unlisted-pages@1.2.0(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
     optionalDependencies:
       vfile: 6.0.3
     transitivePeerDependencies:
       - unified
 
-  '@quartz-community/utils@1.3.5(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-community/utils@1.3.6(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
 
-  '@quartz-themes/core@3.3.0(lightningcss@1.33.0)(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
+  '@quartz-themes/core@3.4.0(lightningcss@1.33.0)(preact@10.29.8)(unified@11.0.5)(vfile@6.0.3)':
     dependencies:
-      '@quartz-community/types': 1.5.0(unified@11.0.5)(vfile@6.0.3)
+      '@quartz-community/types': 1.8.0(unified@11.0.5)(vfile@6.0.3)
       lightningcss: 1.33.0
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
     transitivePeerDependencies:
       - unified
       - vfile
-
-  '@shikijs/core@4.6.0':
-    dependencies:
-      '@shikijs/primitive': 4.6.0
-      '@shikijs/types': 4.6.0
-      '@shikijs/vscode-textmate': 10.1.0
-      '@types/hast': 3.0.5
-      hast-util-to-html: 9.0.7
-
-  '@shikijs/engine-javascript@4.6.0':
-    dependencies:
-      '@shikijs/types': 4.6.0
-      '@shikijs/vscode-textmate': 10.1.0
-      oniguruma-to-es: 4.3.6
-
-  '@shikijs/engine-oniguruma@4.6.0':
-    dependencies:
-      '@shikijs/types': 4.6.0
-      '@shikijs/vscode-textmate': 10.1.0
-
-  '@shikijs/langs@4.6.0':
-    dependencies:
-      '@shikijs/types': 4.6.0
-
-  '@shikijs/primitive@4.6.0':
-    dependencies:
-      '@shikijs/types': 4.6.0
-      '@shikijs/vscode-textmate': 10.1.0
-      '@types/hast': 3.0.5
-
-  '@shikijs/themes@4.6.0':
-    dependencies:
-      '@shikijs/types': 4.6.0
-
-  '@shikijs/types@4.6.0':
-    dependencies:
-      '@shikijs/vscode-textmate': 10.1.0
-      '@types/hast': 3.0.5
-
-  '@shikijs/vscode-textmate@10.1.0': {}
 
   '@sindresorhus/merge-streams@4.0.0': {}
 
@@ -4090,7 +3910,7 @@ snapshots:
 
   '@takumi-rs/helpers@2.24.1(preact@10.29.8)':
     optionalDependencies:
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
 
   '@types/debug@4.1.13':
     dependencies:
@@ -4114,7 +3934,7 @@ snapshots:
 
   '@types/ms@2.1.0': {}
 
-  '@types/node@26.6.11':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -4132,7 +3952,7 @@ snapshots:
 
   '@types/ws@8.18.2':
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   '@types/yargs-parser@21.0.3': {}
 
@@ -4224,10 +4044,6 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  available-typed-arrays@1.0.7:
-    dependencies:
-      possible-typed-array-names: 1.1.0
-
   bail@2.0.2: {}
 
   balanced-match@1.0.2: {}
@@ -4239,7 +4055,7 @@ snapshots:
       balanced-match: 1.0.2
       concat-map: 0.0.1
 
-  brace-expansion@5.1.2:
+  brace-expansion@5.1.6:
     dependencies:
       balanced-match: 4.0.4
 
@@ -4252,23 +4068,6 @@ snapshots:
   bytes@3.0.0: {}
 
   cac@7.1.1: {}
-
-  call-bind-apply-helpers@1.0.2:
-    dependencies:
-      es-errors: 1.3.0
-      function-bind: 1.1.2
-
-  call-bind@1.0.9:
-    dependencies:
-      call-bind-apply-helpers: 1.0.2
-      es-define-property: 1.0.1
-      get-intrinsic: 1.3.0
-      set-function-length: 1.2.2
-
-  call-bound@1.0.4:
-    dependencies:
-      call-bind-apply-helpers: 1.0.2
-      get-intrinsic: 1.3.0
 
   ccount@2.0.1: {}
 
@@ -4284,7 +4083,7 @@ snapshots:
     dependencies:
       readdirp: 5.1.1
 
-  chokidar@6.0.0:
+  chokidar@6.0.1:
     dependencies:
       readdirp: 5.1.1
 
@@ -4320,12 +4119,6 @@ snapshots:
     dependencies:
       mimic-response: 3.1.0
 
-  define-data-property@1.1.4:
-    dependencies:
-      es-define-property: 1.0.1
-      es-errors: 1.3.0
-      gopd: 1.2.0
-
   dequal@2.0.3: {}
 
   detect-libc@2.1.2: {}
@@ -4336,23 +4129,11 @@ snapshots:
 
   diff3@0.0.3: {}
 
-  dunder-proto@1.0.1:
-    dependencies:
-      call-bind-apply-helpers: 1.0.2
-      es-errors: 1.3.0
-      gopd: 1.2.0
-
   emoji-regex@10.6.0: {}
 
   entities@9.0.0: {}
 
-  es-define-property@1.0.1: {}
-
   es-errors@1.3.0: {}
-
-  es-object-atoms@1.1.2:
-    dependencies:
-      es-errors: 1.3.0
 
   esbuild-sass-plugin@3.7.0(esbuild@0.28.2)(sass-embedded@1.108.2):
     dependencies:
@@ -4438,9 +4219,10 @@ snapshots:
     dependencies:
       to-regex-range: 5.0.1
 
-  for-each@0.3.5:
+  fire-opal@2.2.0:
     dependencies:
-      is-callable: 1.2.7
+      '@types/hast': 3.0.5
+      oniguruma-parser: 0.12.2
 
   format@0.2.2: {}
 
@@ -4453,39 +4235,18 @@ snapshots:
 
   get-east-asian-width@1.7.0: {}
 
-  get-intrinsic@1.3.0:
-    dependencies:
-      call-bind-apply-helpers: 1.0.2
-      es-define-property: 1.0.1
-      es-errors: 1.3.0
-      es-object-atoms: 1.1.2
-      function-bind: 1.1.2
-      get-proto: 1.0.1
-      gopd: 1.2.0
-      has-symbols: 1.1.0
-      hasown: 2.0.4
-      math-intrinsics: 1.1.0
-
-  get-proto@1.0.1:
-    dependencies:
-      dunder-proto: 1.0.1
-      es-object-atoms: 1.1.2
-
   glob-parent@5.1.2:
     dependencies:
       is-glob: 4.0.3
 
-  globby@16.2.4:
+  globby@17.0.0:
     dependencies:
       '@sindresorhus/merge-streams': 4.0.0
       fast-glob: 3.3.3
       ignore: 7.0.17
       is-path-inside: 4.0.0
       micromatch: 4.0.8
-      slash: 5.1.0
       unicorn-magic: 0.4.1
-
-  gopd@1.2.0: {}
 
   gray-matter@4.0.3:
     dependencies:
@@ -4495,16 +4256,6 @@ snapshots:
       strip-bom-string: 1.0.0
 
   has-flag@4.0.0: {}
-
-  has-property-descriptors@1.0.2:
-    dependencies:
-      es-define-property: 1.0.1
-
-  has-symbols@1.1.0: {}
-
-  has-tostringtag@1.0.2:
-    dependencies:
-      has-symbols: 1.1.0
 
   hasown@2.0.4:
     dependencies:
@@ -4618,8 +4369,6 @@ snapshots:
 
   import-meta-resolve@4.2.0: {}
 
-  inherits@2.0.4: {}
-
   inline-style-parser@0.2.9: {}
 
   is-absolute-url@5.0.0: {}
@@ -4630,8 +4379,6 @@ snapshots:
     dependencies:
       is-alphabetical: 2.0.1
       is-decimal: 2.0.1
-
-  is-callable@1.2.7: {}
 
   is-core-module@2.18.0:
     dependencies:
@@ -4655,13 +4402,7 @@ snapshots:
 
   is-plain-obj@4.1.0: {}
 
-  is-typed-array@1.1.15:
-    dependencies:
-      which-typed-array: 1.1.24
-
-  isarray@2.0.5: {}
-
-  isomorphic-git@1.45.3:
+  isomorphic-git@1.46.0:
     dependencies:
       async-lock: 1.5.0
       clean-git-ref: 2.0.1
@@ -4671,7 +4412,6 @@ snapshots:
       minimisted: 2.0.1
       pako: 1.0.11
       pify: 4.0.1
-      sha.js: 2.4.12
       simple-get: 4.0.1
 
   jju@1.4.0: {}
@@ -4681,7 +4421,7 @@ snapshots:
       argparse: 1.0.10
       esprima: 4.0.1
 
-  js-yaml@5.5.1:
+  js-yaml@5.6.1:
     dependencies:
       argparse: 3.0.4
 
@@ -4752,8 +4492,6 @@ snapshots:
       yaml: 2.9.1
 
   longest-streak@3.1.0: {}
-
-  math-intrinsics@1.1.0: {}
 
   mdast-util-from-markdown@2.1.0(supports-color@8.1.1):
     dependencies:
@@ -5032,10 +4770,10 @@ snapshots:
 
   mimic-response@3.1.0: {}
 
-  minimatch@11.0.10:
+  minimatch@11.0.28:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.0
-      brace-expansion: 5.1.2
+      '@isaacs/nonrecursive-glob-match': 1.1.13
+      brace-expansion: 5.1.6
 
   minimatch@3.1.5:
     dependencies:
@@ -5057,12 +4795,6 @@ snapshots:
       wrappy: 1.0.2
 
   oniguruma-parser@0.12.2: {}
-
-  oniguruma-to-es@4.3.6:
-    dependencies:
-      oniguruma-parser: 0.12.2
-      regex: 6.1.0
-      regex-recursion: 6.0.2
 
   package-manager-detector@1.10.0: {}
 
@@ -5098,15 +4830,13 @@ snapshots:
 
   pify@4.0.1: {}
 
-  possible-typed-array-names@1.1.0: {}
-
-  preact-render-to-string@6.8.3(preact@10.29.8):
+  preact-render-to-string@6.8.4(preact@10.29.8):
     dependencies:
-      preact: 10.29.8(preact-render-to-string@6.8.3)
+      preact: 10.29.8(preact-render-to-string@6.8.4)
 
-  preact@10.29.8(preact-render-to-string@6.8.3):
+  preact@10.29.8(preact-render-to-string@6.8.4):
     optionalDependencies:
-      preact-render-to-string: 6.8.3(preact@10.29.8)
+      preact-render-to-string: 6.8.4(preact@10.29.8)
 
   prettier@3.10.2: {}
 
@@ -5121,16 +4851,6 @@ snapshots:
   range-parser@1.2.0: {}
 
   readdirp@5.1.1: {}
-
-  regex-recursion@6.0.2:
-    dependencies:
-      regex-utilities: 2.3.0
-
-  regex-utilities@2.3.0: {}
-
-  regex@6.1.0:
-    dependencies:
-      regex-utilities: 2.3.0
 
   remark-frontmatter@5.0.0(supports-color@8.1.1):
     dependencies:
@@ -5176,8 +4896,6 @@ snapshots:
   rxjs@7.8.2:
     dependencies:
       tslib: 2.9.1
-
-  safe-buffer@5.2.1: {}
 
   sass-embedded-all-unknown@1.108.2:
     dependencies:
@@ -5291,22 +5009,7 @@ snapshots:
       path-to-regexp: 3.3.0
       range-parser: 1.2.0
 
-  set-function-length@1.2.2:
-    dependencies:
-      define-data-property: 1.1.4
-      es-errors: 1.3.0
-      function-bind: 1.1.2
-      get-intrinsic: 1.3.0
-      gopd: 1.2.0
-      has-property-descriptors: 1.0.2
-
-  sha.js@2.4.12:
-    dependencies:
-      inherits: 2.0.4
-      safe-buffer: 5.2.1
-      to-buffer: 1.2.2
-
-  sharp@0.35.6(@types/node@26.6.11):
+  sharp@0.35.6(@types/node@26.6.12):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
@@ -5337,20 +5040,9 @@ snapshots:
       '@img/sharp-win32-arm64': 0.35.6
       '@img/sharp-win32-ia32': 0.35.6
       '@img/sharp-win32-x64': 0.35.6
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   shell-quote@1.12.0: {}
-
-  shiki@4.6.0:
-    dependencies:
-      '@shikijs/core': 4.6.0
-      '@shikijs/engine-javascript': 4.6.0
-      '@shikijs/engine-oniguruma': 4.6.0
-      '@shikijs/langs': 4.6.0
-      '@shikijs/themes': 4.6.0
-      '@shikijs/types': 4.6.0
-      '@shikijs/vscode-textmate': 10.1.0
-      '@types/hast': 3.0.5
 
   simple-concat@1.0.1: {}
 
@@ -5361,8 +5053,6 @@ snapshots:
       simple-concat: 1.0.1
 
   sisteransi@2.0.1: {}
-
-  slash@5.1.0: {}
 
   source-map-js@1.3.0: {}
 
@@ -5424,12 +5114,6 @@ snapshots:
       fdir: 6.5.0(picomatch@4.0.7)
       picomatch: 4.0.7
 
-  to-buffer@1.2.2:
-    dependencies:
-      isarray: 2.0.5
-      safe-buffer: 5.2.1
-      typed-array-buffer: 1.0.3
-
   to-regex-range@5.0.1:
     dependencies:
       is-number: 7.0.0
@@ -5451,12 +5135,6 @@ snapshots:
       esbuild: 0.28.2
     optionalDependencies:
       fsevents: 2.3.3
-
-  typed-array-buffer@1.0.3:
-    dependencies:
-      call-bound: 1.0.4
-      es-errors: 1.3.0
-      is-typed-array: 1.1.15
 
   typescript@7.0.2:
     optionalDependencies:
@@ -5542,16 +5220,6 @@ snapshots:
 
   web-namespaces@2.0.1: {}
 
-  which-typed-array@1.1.24:
-    dependencies:
-      available-typed-arrays: 1.0.7
-      call-bind: 1.0.9
-      call-bound: 1.0.4
-      for-each: 0.3.5
-      get-proto: 1.0.1
-      gopd: 1.2.0
-      has-tostringtag: 1.0.2
-
   workerpool@10.0.3: {}
 
   wrap-ansi@9.0.2:
@@ -5562,7 +5230,7 @@ snapshots:
 
   wrappy@1.0.2: {}
 
-  ws@8.23.1: {}
+  ws@8.23.4: {}
 
   y18n@5.0.8: {}
 
@@ -5570,7 +5238,7 @@ snapshots:
 
   yargs-parser@22.0.0: {}
 
-  yargs@18.2.0:
+  yargs@18.2.1:
     dependencies:
       cliui: 9.0.1
       escalade: 3.2.0

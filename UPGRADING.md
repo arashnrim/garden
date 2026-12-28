@@ -152,6 +152,13 @@ next upgrade, revert that revert, or Git will treat the old changes as already m
 
 ## Log
 
+### 2026-12-29: v5.6.0
+
+Upgraded from v5.5.0 with `pnpm upgrade-quartz`. Accepted with these problems:
+
+- Tests that didn't fail before:
+  - quartz/plugins/pageTypes/parallelRender.test.ts
+
 The newest entry is the current version. The script adds its own.
 
 ### Before the script: v5.5.0
