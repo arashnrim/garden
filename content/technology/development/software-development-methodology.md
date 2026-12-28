@@ -1,6 +1,6 @@
 ---
 title: Software development methodology
-date: 2023-04-24T16:07:22+08:00
+created: 2023-04-24
 tags:
   - spark
   - knowledge

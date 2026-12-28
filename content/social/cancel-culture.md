@@ -1,8 +1,8 @@
 ---
+title: Cancel culture
 created: 2026-10-27
 tags:
   - spark
-title: Cancel culture
 ---
 
 > \[A\] form of social ostracism in which individuals, groups, or institutions face public backlash—often on social media—because of perceived objectionable behavior, statements, or values. Withdrawal of support often aims to deny or frustrate the expression of the called-out party’s beliefs or work.

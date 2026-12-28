@@ -1,6 +1,6 @@
 ---
 title: Enterprise design thinking
-date: 2023-05-26T09:58:01+08:00
+created: 2023-05-26
 tags:
   - spark
   - knowledge

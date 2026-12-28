@@ -1,6 +1,6 @@
 ---
 title: IEEE 802.11
-date: 2023-02-08T18:11:09+08:00
+created: 2023-02-08
 tags:
   - spark
   - knowledge

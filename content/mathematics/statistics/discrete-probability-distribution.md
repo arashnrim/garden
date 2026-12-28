@@ -1,6 +1,6 @@
 ---
 title: Discrete probability distribution
-date: 2022-10-31T14:12:37+08:00
+created: 2022-10-31
 tags:
   - spark
   - knowledge

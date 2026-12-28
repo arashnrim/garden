@@ -1,6 +1,6 @@
 ---
 title: Wi-Fi Protected Access
-date: 2023-02-08T17:41:23+08:00
+created: 2023-02-08
 tags:
   - spark
   - knowledge

@@ -1,8 +1,8 @@
 ---
+title: Decision models
 created: 2026-12-06
 tags:
   - spark
-title: Decision models
 ---
 
 Decision models refer to a class of AI models designed explicitly for fast and structured decisions, often for consumption by other software. This is not to be confused with concepts from the wider umbrella field of artificial intelligence, which includes ideas like decision networks and classification models.

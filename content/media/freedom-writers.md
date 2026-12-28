@@ -1,6 +1,6 @@
 ---
 title: Freedom Writers
-date: 2025-03-29
+created: 2025-03-29
 tags:
   - spark
   - thoughts

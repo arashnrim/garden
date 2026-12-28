@@ -1,6 +1,6 @@
 ---
 title: Digital gardening
-date: 2025-06-08
+created: 2025-06-08
 tags:
   - knowledge
   - ember

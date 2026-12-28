@@ -1,6 +1,6 @@
 ---
 title: Obsidian
-date: 2022-10-10
+created: 2022-10-10
 tags:
   - spark
   - knowledge

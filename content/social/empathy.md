@@ -1,6 +1,6 @@
 ---
 title: Empathy
-date: 2022-10-24T12:17:48+08:00
+created: 2022-10-24
 tags:
   - spark
   - knowledge

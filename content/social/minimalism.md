@@ -1,6 +1,6 @@
 ---
 title: Minimalism
-date: 2025-02-18
+created: 2025-02-18
 tags:
   - spark
   - knowledge

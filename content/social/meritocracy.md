@@ -1,6 +1,6 @@
 ---
 title: Meritocracy
-date: 2025-02-09
+created: 2025-02-09
 tags:
   - spark
   - thoughts

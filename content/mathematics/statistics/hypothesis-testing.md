@@ -1,6 +1,6 @@
 ---
 title: Hypothesis testing
-date: 2023-01-24T17:27:32+08:00
+created: 2023-01-24
 tags:
   - spark
   - knowledge

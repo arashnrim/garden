@@ -1,6 +1,6 @@
 ---
 title: Residential gateway
-date: 2023-01-09T09:45:30+08:00
+created: 2023-01-09
 tags:
   - spark
   - knowledge

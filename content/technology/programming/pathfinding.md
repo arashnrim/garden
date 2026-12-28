@@ -1,6 +1,6 @@
 ---
 title: Pathfinding
-date: 2025-06-05
+created: 2025-06-05
 tags:
   - spark
 ---

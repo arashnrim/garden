@@ -1,6 +1,6 @@
 ---
 title: Nusantara (home lab)
-date: 2025-06-06
+created: 2025-06-06
 tags:
   - ember
 ---

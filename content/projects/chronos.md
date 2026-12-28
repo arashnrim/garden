@@ -1,8 +1,8 @@
 ---
+title: Chronos
 created: 2026-11-27
 tags:
   - spark
-title: Chronos
 ---
 
 Chronos is a shared calendar tool that displays availability info at a glance. It's primarily a web UI for seeing at-a-glance info of availability based on a shared calendar in Google Calendar, since my current team keeps track of offs, leaves, and other general unavailabilities there. While this gives easy-to-see, at-a-glance info of who would be unavailable, there isn't a way to see who's left. This little tool was therefore built to quickly determine this, based on a config file.

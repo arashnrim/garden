@@ -1,6 +1,6 @@
 ---
 title: Wired Equivalent Privacy
-date: 2023-02-08T17:39:34+08:00
+created: 2023-02-08
 tags:
   - spark
   - knowledge

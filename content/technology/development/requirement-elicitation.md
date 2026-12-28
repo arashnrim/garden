@@ -1,6 +1,6 @@
 ---
 title: Requirement elicitation
-date: 2023-04-24T16:53:54+08:00
+created: 2023-04-24
 tags:
   - spark
   - knowledge

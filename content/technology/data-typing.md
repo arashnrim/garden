@@ -1,6 +1,6 @@
 ---
 title: Data typing
-date: 2022-10-13T11:36:54+08:00
+created: 2022-10-13
 tags:
   - spark
   - knowledge

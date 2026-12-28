@@ -1,9 +1,9 @@
 ---
+title: Creating as a counter to your quarter-life crisis
 created: 2026-10-11
 tags:
   - spark
   - blog
-title: Creating as a counter to your quarter-life crisis
 ---
 
 > [!success] Published!

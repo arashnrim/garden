@@ -1,6 +1,6 @@
 ---
 title: Continuous probability distribution
-date: 2022-11-13
+created: 2022-11-13
 tags:
   - spark
   - knowledge

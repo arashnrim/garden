@@ -1,9 +1,9 @@
 ---
 title: Two halves, one ecosystem
+created: 2025-01-31
 tags:
   - ember
   - thoughts
-date: 2025-01-31
 ---
 
 ![](fn-delta-venn-diagram.png)

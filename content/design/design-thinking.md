@@ -1,6 +1,6 @@
 ---
 title: Design thinking
-date: 2022-10-19T13:50:15+08:00
+created: 2022-10-19
 tags:
   - spark
   - knowledge

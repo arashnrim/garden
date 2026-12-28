@@ -32,9 +32,11 @@
 
 - **Filenames are kebab-case slugs** (e.g. `address-resolution-protocol.md`); the human title
   lives in frontmatter `title:`. The Templater template enforces this.
-- **Frontmatter**: `title` (almost always), `tags`, and a date — older notes use `date:`
-  (ISO 8601 with `+08:00`), newer ones use `created: YYYY-MM-DD`. Match whichever the
-  surrounding/new-note convention uses; new notes from the template get `created` + `spark`.
+- **Frontmatter**, in this order: `title`, `created`, `modified` (optional), `tags`, then anything
+  specific to the note (e.g. `author`). Use `created`, not Quartz's `date` alias. Dates are
+  `YYYY-MM-DD`, without a time. Without `modified`, Quartz shows the created date as the modified
+  date. Index and tag pages usually only have a `title`. New notes from the template get `title`,
+  `created` and `spark`.
 - **Links are Obsidian wikilinks**: `[[slug]]` or `[[slug|display text]]`, linking by filename
   slug, not path. Callouts (`> [!info]`), footnotes, and `![[embeds]]` are used.
 - **Tags are a maturity + type taxonomy**, defined in `content/tags/`:

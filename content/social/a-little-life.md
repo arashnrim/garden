@@ -1,6 +1,6 @@
 ---
 title: A little life
-date: 2025-02-10
+created: 2025-02-10
 tags:
   - spark
   - thoughts

@@ -1,6 +1,6 @@
 ---
 title: Simple pleasures of life
-date: 2025-06-02
+created: 2025-06-02
 tags:
   - spark
   - knowledge

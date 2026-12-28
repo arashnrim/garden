@@ -1,6 +1,6 @@
 ---
 title: SQL
-date: 2022-10-13T11:26:45+08:00
+created: 2022-10-13
 tags:
   - spark
   - knowledge

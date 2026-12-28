@@ -1,6 +1,6 @@
 ---
 title: Cloud computing
-date: 2023-03-15T13:45:24+08:00
+created: 2023-03-15
 tags:
   - spark
   - knowledge
