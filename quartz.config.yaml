@@ -162,6 +162,9 @@ plugins:
   - source: "@quartz-community/og-image"
     enabled: false
 
+  - source: ./plugins/link-preview
+    enabled: true
+
   - source: "@quartz-community/cname"
     enabled: true
 

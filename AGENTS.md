@@ -23,6 +23,7 @@
 | `content/templates/`         | Obsidian Templater templates (not real notes — contains `<% tp.* %>` syntax)         |
 | `quartz.config.yaml`         | **The site config**: title, baseUrl, analytics, theme, colours, fonts, plugin layout |
 | `quartz.config.default.yaml` | Upstream's default config — reference only; diff against it to see customisations    |
+| `plugins/link-preview/`      | Our own plugin: draws each note's link preview with `@arashnrim/design`              |
 | `quartz/`                    | Upstream engine (build pipeline, CLI, components, styles)                            |
 | `quartz/static/fonts/`       | Symlinks to JetBrains Mono (in `@arashnrim/design`) and General Sans (see below)     |
 | `public/`                    | Build output (gitignored)                                                            |
@@ -97,6 +98,8 @@ Formatting:
 
 - Theme is a near-monochrome dark palette (light and dark modes are identical, both `#0a0a0a`
   backgrounds); code blocks use `rose-pine`.
+- Link previews come from `plugins/link-preview/` instead of the og-image plugin, which can only use
+  Google's fonts. It takes the name `CustomOgImages` so that Quartz leaves its default tags out.
 - Design tokens come from `@arashnrim/design` (shared with arash.codes and blog.arash.codes, pinned
   to a release tag). `quartz/styles/custom.scss` maps them onto Quartz's variables, so the mapped
   colours **override** `theme.colors` in `quartz.config.yaml`. Only `tokens.css` is used;
