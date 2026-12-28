@@ -285,6 +285,8 @@ plugins:
     options:
       title: Recently updated
       showTags: true
+      hideTagPages: true
+      hideFolderPages: true
     layout:
       position: left
       priority: 50
@@ -294,6 +296,8 @@ plugins:
     options:
       title: Recently updated
       showTags: true
+      hideTagPages: true
+      hideFolderPages: true
     layout:
       position: right
       priority: 40
