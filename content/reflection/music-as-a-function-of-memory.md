@@ -2,6 +2,7 @@
 title: Music as a function of memory
 tags:
   - spark
+created: 2025-05-23
 ---
 
 > [!success] Published!

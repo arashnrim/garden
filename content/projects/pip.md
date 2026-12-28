@@ -53,6 +53,14 @@ Currently, Pip can be interacted with through two interfaces:
 
 # Devlog
 
+**26 December 2026**
+
+Happy holidays! Quite a bit has changed since I've last left an update, but the general aspect with Pip running under Hermes Agent hasn't changed much.
+
+What has changed, however, is that I often use Claude Code and Codex to supercharge complex coding problems and masquarade as Pip. Earlier, Pip created a `pip-git` command that wrapped around `git`, supplying the additional arguments needed to change its author info and signing keys. This meant that other harnesses could tap into that with my explicit instruction to commit as Pip.
+
+From my empirical use, this has meant that using Pip through Hermes has decreased somewhat, though — the harness wasn't as comparably good to Claude Code or Codex, which often handled intent and tool calling much better. I noticed that my tokens burnt out fast when supplying Hermes Agent with my ChatGPT Plus subscription.
+
 **6 December 2026**
 
 My mind's getting perpetually blown at how well frontier models are able to seemingly understand the intents beneath a pretty short prompt given and perform things exactly the way they're expected to.
