@@ -1,6 +1,6 @@
 ---
 title: Area networks
-date: 2023-01-09T09:24:02+08:00
+created: 2023-01-09T09:24:02+08:00
 tags:
   - spark
   - knowledge

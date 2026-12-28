@@ -1,6 +1,6 @@
 ---
 title: Allan variance and deviation
-date: 2025-02-19
+created: 2025-02-19
 tags:
   - spark
   - knowledge

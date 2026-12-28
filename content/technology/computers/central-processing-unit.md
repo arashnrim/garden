@@ -1,6 +1,6 @@
 ---
 title: Central processing unit
-date: 2022-10-20T11:50:07+08:00
+created: 2022-10-20T11:50:07+08:00
 tags:
   - spark
   - knowledge

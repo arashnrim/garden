@@ -1,8 +1,8 @@
 ---
+title: The JavaScript ecosystem
 created: 2026-11-07
 tags:
   - ember
-title: The JavaScript ecosystem
 ---
 
 While [JavaScript](https://ecma-international.org/publications-and-standards/standards/ecma-262/) is renowned for being a language most beginner developers rage at coming from relatively easier languages (i.e., [Python](https://www.python.org/)), it's ubiquitous in modern development and has applicability across a wide range of uses and stacks.

@@ -1,6 +1,6 @@
 ---
 title: Loneliness epidemic
-date: 2025-06-17
+created: 2025-06-17
 tags:
   - spark
   - thoughts

@@ -1,6 +1,6 @@
 ---
 title: Power-on self-test
-date: 2022-10-26T22:02:08+08:00
+created: 2022-10-26T22:02:08+08:00
 tags:
   - spark
   - knowledge

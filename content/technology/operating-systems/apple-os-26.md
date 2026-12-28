@@ -1,6 +1,6 @@
 ---
 title: Apple OS 26
-date: 2025-06-10
+created: 2025-06-10
 tags:
   - spark
   - thoughts

@@ -1,6 +1,6 @@
 ---
 title: Graceful degradation
-date: 2025-06-10
+created: 2025-06-10
 tags:
   - spark
   - knowledge

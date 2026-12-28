@@ -1,6 +1,6 @@
 ---
 title: System development life cycle
-date: 2023-04-24T16:00:20+08:00
+created: 2023-04-24T16:00:20+08:00
 tags:
   - spark
   - knowledge

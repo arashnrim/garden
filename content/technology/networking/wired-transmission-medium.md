@@ -1,6 +1,6 @@
 ---
 title: Wired transmission medium
-date: 2023-01-09T09:55:38+08:00
+created: 2023-01-09T09:55:38+08:00
 tags:
   - spark
   - knowledge

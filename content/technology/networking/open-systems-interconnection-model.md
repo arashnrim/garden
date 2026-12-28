@@ -1,6 +1,6 @@
 ---
 title: Open Systems Interconnection model
-date: 2023-01-30T10:25:32+08:00
+created: 2023-01-30T10:25:32+08:00
 tags:
   - spark
   - knowledge

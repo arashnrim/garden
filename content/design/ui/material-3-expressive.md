@@ -1,6 +1,6 @@
 ---
 title: Material 3 Expressive
-date: 2025-06-10
+created: 2025-06-10
 tags:
   - spark
 ---

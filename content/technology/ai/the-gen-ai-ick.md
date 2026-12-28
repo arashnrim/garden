@@ -1,10 +1,10 @@
 ---
+title: The gen AI ick
 created: 2026-10-03
 tags:
   - spark
   - reflection
   - blog
-title: The gen AI ick
 ---
 
 > [!note] Trying something new

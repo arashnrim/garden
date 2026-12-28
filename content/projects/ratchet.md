@@ -1,8 +1,8 @@
 ---
+title: Ratchet
 created: 2026-10-03
 tags:
   - spark
-title: Ratchet
 ---
 
 Currently an exploratory project, Ratchet is a Telegram bot I'm making to help assist in day-to-day mechanic work as part of my assigned vocational work in [national service](https://www.ns.gov.sg/web/about-us). Because of immediate and critical security and privacy constraints dealing with sensitive information, there isn't much development work going on. As a whole, though, the project is being developed with these in mind:

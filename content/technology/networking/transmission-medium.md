@@ -1,6 +1,6 @@
 ---
 title: Transmission medium
-date: 2023-02-08T16:05:56+08:00
+created: 2023-02-08T16:05:56+08:00
 tags:
   - spark
   - knowledge

@@ -1,6 +1,6 @@
 ---
 title: Probability
-date: 2022-10-25T17:42:14+08:00
+created: 2022-10-25T17:42:14+08:00
 tags:
   - spark
   - knowledge
