@@ -24,7 +24,7 @@
 | `quartz.config.yaml`         | **The site config**: title, baseUrl, analytics, theme, colours, fonts, plugin layout |
 | `quartz.config.default.yaml` | Upstream's default config — reference only; diff against it to see customisations    |
 | `quartz/`                    | Upstream engine (build pipeline, CLI, components, styles)                            |
-| `quartz/static/fonts/`       | General Sans and JetBrains Mono, symlinked from `@arashnrim/design`                  |
+| `quartz/static/fonts/`       | Symlinks to JetBrains Mono (in `@arashnrim/design`) and General Sans (see below)     |
 | `public/`                    | Build output (gitignored)                                                            |
 | `.quartz/plugins/`           | Installed community plugins cache (gitignored)                                       |
 
@@ -101,6 +101,9 @@ Formatting:
   to a release tag). `quartz/styles/custom.scss` maps them onto Quartz's variables, so the mapped
   colours **override** `theme.colors` in `quartz.config.yaml`. Only `tokens.css` is used;
   `pnpm-workspace.yaml` marks its Astro peer as optional so Astro isn't installed.
+- General Sans can't be kept in a repository under its licence, so the `prepare` script downloads it
+  to `node_modules/.cache/general-sans/` on `pnpm install`. If the font goes missing, Quartz builds
+  without it and doesn't say so; delete `node_modules` and reinstall to get it back.
 - Analytics: self-hosted Umami at `analytics.arash.codes`.
 - Many components are duplicated with `display: desktop-only` / `mobile-only` variants (ToC,
   graph, recent notes) — when changing one, check its twin.
