@@ -1,6 +1,6 @@
 ---
 title: Open source
-created: 2022-10-20T12:05:40+08:00
+created: 2022-10-20
 tags:
   - spark
   - knowledge

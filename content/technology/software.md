@@ -1,6 +1,6 @@
 ---
 title: Software
-created: 2022-10-20T11:59:23+08:00
+created: 2022-10-20
 tags:
   - spark
   - knowledge

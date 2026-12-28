@@ -1,6 +1,6 @@
 ---
 title: Basic input/output system
-created: 2022-10-26T21:56:17+08:00
+created: 2022-10-26
 tags:
   - spark
   - knowledge

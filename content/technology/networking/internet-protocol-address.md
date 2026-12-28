@@ -1,6 +1,6 @@
 ---
 title: Internet Protocol address
-created: 2023-01-30T09:47:27+08:00
+created: 2023-01-30
 tags:
   - spark
   - knowledge

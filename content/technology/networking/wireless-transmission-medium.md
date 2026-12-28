@@ -1,6 +1,6 @@
 ---
 title: Wireless transmission medium
-created: 2023-02-08T17:15:44+08:00
+created: 2023-02-08
 tags:
   - spark
   - knowledge

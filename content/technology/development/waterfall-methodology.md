@@ -1,6 +1,6 @@
 ---
 title: Waterfall methodology
-created: 2023-04-24T16:10:13+08:00
+created: 2023-04-24
 tags:
   - spark
   - knowledge

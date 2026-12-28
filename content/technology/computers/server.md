@@ -1,6 +1,6 @@
 ---
 title: Server
-created: 2022-10-20T12:23:40+08:00
+created: 2022-10-20
 tags:
   - spark
   - knowledge

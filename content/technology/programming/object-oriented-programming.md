@@ -1,6 +1,6 @@
 ---
 title: Object-oriented programming
-created: 2022-10-17T11:07:08+08:00
+created: 2022-10-17
 tags:
   - spark
   - knowledge

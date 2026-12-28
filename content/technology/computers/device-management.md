@@ -1,6 +1,6 @@
 ---
 title: Device management
-created: 2022-10-26T22:16:49+08:00
+created: 2022-10-26
 tags:
   - spark
   - knowledge

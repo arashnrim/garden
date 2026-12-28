@@ -1,6 +1,6 @@
 ---
 title: Network Interface Controller
-created: 2023-01-09T09:29:11+08:00
+created: 2023-01-09
 tags:
   - spark
   - knowledge

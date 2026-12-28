@@ -1,6 +1,6 @@
 ---
 title: Operating system kernel
-created: 2022-10-26T22:15:53+08:00
+created: 2022-10-26
 tags:
   - spark
   - knowledge

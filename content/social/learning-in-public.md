@@ -1,6 +1,6 @@
 ---
 title: Learning in public
-created: 2022-10-13T00:38:55+08:00
+created: 2022-10-13
 tags:
   - spark
   - knowledge

@@ -1,6 +1,6 @@
 ---
 title: Extensible File Allocation Table
-created: 2022-12-13T22:17:06+08:00
+created: 2022-12-13
 tags:
   - spark
   - knowledge

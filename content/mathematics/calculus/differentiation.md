@@ -1,6 +1,6 @@
 ---
 title: Differentiation
-created: 2023-04-25T08:07:46+08:00
+created: 2023-04-25
 tags:
   - spark
   - knowledge

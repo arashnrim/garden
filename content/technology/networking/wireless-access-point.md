@@ -1,6 +1,6 @@
 ---
 title: Wireless access point
-created: 2023-01-09T09:38:55+08:00
+created: 2023-01-09
 tags:
   - spark
   - knowledge

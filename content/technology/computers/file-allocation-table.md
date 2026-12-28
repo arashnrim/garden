@@ -1,6 +1,6 @@
 ---
 title: File Allocation Table
-created: 2022-11-21T10:08:43+08:00
+created: 2022-11-21
 tags:
   - spark
   - knowledge

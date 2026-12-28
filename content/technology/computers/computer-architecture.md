@@ -1,6 +1,6 @@
 ---
 title: Computer architecture
-created: 2022-10-20T12:55:53+08:00
+created: 2022-10-20
 tags:
   - spark
   - knowledge

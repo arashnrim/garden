@@ -1,6 +1,6 @@
 ---
 title: Operating system
-created: 2022-10-20T11:57:17+08:00
+created: 2022-10-20
 tags:
   - spark
   - knowledge

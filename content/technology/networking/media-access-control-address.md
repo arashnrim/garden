@@ -1,6 +1,6 @@
 ---
 title: Media access control address
-created: 2023-02-08T21:44:37+08:00
+created: 2023-02-08
 tags:
   - spark
   - knowledge

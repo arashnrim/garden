@@ -1,6 +1,6 @@
 ---
 title: Permutation
-created: 2022-10-25T17:51:31+08:00
+created: 2022-10-25
 tags:
   - spark
   - knowledge

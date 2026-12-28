@@ -1,6 +1,6 @@
 ---
 title: Database design
-created: 2022-10-21T10:03:43+08:00
+created: 2022-10-21
 tags:
   - spark
   - knowledge

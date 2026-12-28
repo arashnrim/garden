@@ -1,6 +1,6 @@
 ---
 title: Memory management
-created: 2022-11-07T09:20:32+08:00
+created: 2022-11-07
 tags:
   - spark
   - knowledge

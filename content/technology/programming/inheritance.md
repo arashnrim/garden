@@ -1,6 +1,6 @@
 ---
 title: Inheritance
-created: 2022-11-21T11:03:49+08:00
+created: 2022-11-21
 tags:
   - spark
   - knowledge

@@ -1,6 +1,6 @@
 ---
 title: Databases
-created: 2022-10-13T11:29:12+08:00
+created: 2022-10-13
 tags:
   - spark
   - knowledge

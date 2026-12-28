@@ -1,6 +1,6 @@
 ---
 title: Address Resolution Protocol
-created: 2023-01-31T00:23:38+08:00
+created: 2023-01-31
 tags:
   - spark
   - knowledge

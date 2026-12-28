@@ -1,6 +1,6 @@
 ---
 title: Network switch and bridge
-created: 2023-01-09T09:22:25+08:00
+created: 2023-01-09
 tags:
   - spark
   - knowledge

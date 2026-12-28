@@ -1,6 +1,6 @@
 ---
 title: Twisted pair cable
-created: 2023-02-08T15:18:55+08:00
+created: 2023-02-08
 tags:
   - spark
   - knowledge

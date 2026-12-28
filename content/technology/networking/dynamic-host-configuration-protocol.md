@@ -1,6 +1,6 @@
 ---
 title: Dynamic Host Configuration Protocol
-created: 2023-01-30T10:09:55+08:00
+created: 2023-01-30
 tags:
   - spark
   - knowledge

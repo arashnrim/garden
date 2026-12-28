@@ -1,6 +1,6 @@
 ---
 title: Random access memory
-created: 2022-11-07T09:37:21+08:00
+created: 2022-11-07
 tags:
   - spark
   - knowledge
