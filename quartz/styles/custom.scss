@@ -2,8 +2,6 @@
 // Shared tokens with arash.codes and blog.arash.codes (github.com/arashnrim/design)
 @use "../../node_modules/@arashnrim/design/styles/tokens.css";
 
-// put your custom CSS here!
-
 @font-face {
   font-family: "General Sans";
   src: url("static/fonts/GeneralSans-Variable.woff2") format("woff2-variations");
@@ -95,8 +93,6 @@ article {
   }
 }
 
-// Custom styling overrides for irregular list behaviors
-
 // Hide the empty bullet span from obsidian-flavored-markdown; WebKit puts it on its own line
 article ul.has-list-bullet > li > .list-bullet:empty {
   display: none;
@@ -116,8 +112,6 @@ article li > .callout {
 .callout > .callout-content > :last-child {
   margin-bottom: 1rem;
 }
-
-// Callouts and quotes, styled after the blog's
 
 .callout {
   border-width: 3px;

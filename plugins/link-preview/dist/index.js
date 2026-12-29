@@ -7,11 +7,6 @@ import { mkdir, writeFile } from "node:fs/promises"
 import path from "node:path"
 import { h } from "preact"
 
-/*
- * Gives every note its own link preview, drawn by the design package. It's used
- * instead of @quartz-community/og-image, which can only use Google's fonts.
- */
-
 const DIRECTORY = "link-previews"
 const DEFAULT_IMAGE = `${DIRECTORY}/default.png`
 

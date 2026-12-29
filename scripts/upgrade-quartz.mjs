@@ -81,15 +81,12 @@ const readJson = (file) => JSON.parse(fs.readFileSync(file, "utf8"))
 const saveState = (state) => fs.writeFileSync(stateFile, JSON.stringify(state, null, 2))
 const packageAt = (ref) => JSON.parse(git(["show", `${ref}:package.json`]).stdout)
 
-// --- Finding the release ---------------------------------------------------------------------------
-
 function findReleases(wanted) {
   if (!git(["remote", "get-url", "upstream"], { allowFailure: true }).ok) {
     git(["remote", "add", "upstream", UPSTREAM_URL])
   }
   git(["fetch", "--quiet", "upstream", "--tags"])
 
-  // Full releases only: no pre-releases
   const releases = (args) =>
     lines(git(["tag", "--list", "v*", ...args]).stdout)
       .filter((tag) => /^v\d+\.\d+\.\d+$/.test(tag))
@@ -115,8 +112,6 @@ function findReleases(wanted) {
   const nextMajor = all.find((tag) => semver.major(tag) > semver.major(target))
   return { current, target, nextMajor }
 }
-
-// --- Merging ---------------------------------------------------------------------------------------
 
 /** The newer of two version ranges, or ours when they can't be compared (e.g. a GitHub link). */
 function newerRange(ours, theirs) {
@@ -186,8 +181,6 @@ function requireResolved() {
     )
   }
 }
-
-// --- Checking --------------------------------------------------------------------------------------
 
 function build(output) {
   const result = pnpm(["quartz", "build", "-o", output], { allowFailure: true })
@@ -259,7 +252,7 @@ async function devServerProblem() {
       // Already stopped
     }
   }
-  process.once("exit", stop) // e.g. on Ctrl-C
+  process.once("exit", stop)
   const problem = (message) => {
     const all = lines(output.trim())
     const errors = all.filter((line) => /error|EMFILE/i.test(line))
@@ -320,8 +313,6 @@ async function check(state) {
   if (touched) problems.push(`The merge changed notes:\n${bullets(lines(touched))}`)
   return problems
 }
-
-// --- Reporting and finishing -----------------------------------------------------------------------
 
 /** Things only a person can decide. None of them stop the upgrade, as nothing is published yet. */
 function thingsToReview({ current, target, notes = [] }) {
