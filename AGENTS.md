@@ -24,6 +24,7 @@
 | `quartz.config.yaml`         | **The site config**: title, baseUrl, analytics, theme, colours, fonts, plugin layout |
 | `quartz.config.default.yaml` | Upstream's default config — reference only; diff against it to see customisations    |
 | `plugins/link-preview/`      | Our own plugin: draws each note's link preview with `@arashnrim/design`              |
+| `plugins/entrances/`         | Our own plugin: eases the lists on folder and tag pages into place                   |
 | `quartz/`                    | Upstream engine (build pipeline, CLI, components, styles)                            |
 | `scripts/`                   | Our own scripts, e.g. `upgrade-quartz.mjs`                                           |
 | `quartz/static/fonts/`       | Symlinks to JetBrains Mono (in `@arashnrim/design`) and General Sans (see below)     |
@@ -103,6 +104,9 @@ Formatting:
   Google's fonts. It takes the name `CustomOgImages` so that Quartz leaves its default tags out.
   It's plain JavaScript kept in `dist/`, because Vercel runs `quartz plugin install`, which tries to
   compile any plugin without that folder.
+- `plugins/entrances/` uses the shared animations from `@arashnrim/design/motion`, like the blog's
+  cards. Notes stay still on purpose, since text that moves is hard to read. It's also plain
+  JavaScript in `dist/`, for the same reason.
 - Design tokens come from `@arashnrim/design` (shared with arash.codes and blog.arash.codes, pinned
   to a release tag). `quartz/styles/custom.scss` maps them onto Quartz's variables, so the mapped
   colours **override** `theme.colors` in `quartz.config.yaml`. Only `tokens.css` is used;

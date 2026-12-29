@@ -165,6 +165,9 @@ plugins:
   - source: ./plugins/link-preview
     enabled: true
 
+  - source: ./plugins/entrances
+    enabled: true
+
   - source: "@quartz-community/cname"
     enabled: true
 
