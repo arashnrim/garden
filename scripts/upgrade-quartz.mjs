@@ -170,6 +170,8 @@ function merge(state) {
   // We use pnpm. Its lockfile is regenerated below, so start from ours
   inCheckout(["rm", "--quiet", "--force", "--ignore-unmatch", "package-lock.json"])
   inCheckout(["checkout", state.head, "--", "pnpm-lock.yaml"])
+  // Ours is about Delta, not Quartz
+  inCheckout(["checkout", state.head, "--", "README.md"])
 }
 
 function requireResolved() {

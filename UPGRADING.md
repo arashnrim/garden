@@ -96,6 +96,7 @@ Resolve the usual conflicts:
 - `package.json`: take upstream's dependency versions, unless ours is newer. Keep our pnpm scripts,
   `prepare`, `packageManager`, `lint-staged`, `husky` and `@arashnrim/design`. Leave
   `@capsizecss/metrics` and `generate-font-metrics` out (see [Gotchas](#gotchas)).
+- `README.md`: keep ours, with `git checkout HEAD -- README.md`. It's about Delta, not Quartz.
 - `pnpm-lock.yaml`: never edit it by hand. Regenerate it:
 
 ```bash

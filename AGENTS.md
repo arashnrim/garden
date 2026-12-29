@@ -9,8 +9,9 @@
 - The vast majority of day-to-day work is **content** (`content/`) and **site config**
   (`quartz.config.yaml`). The engine code in `quartz/` is upstream's; avoid editing it unless
   genuinely needed, since it makes upstream merges painful.
-- `README.md`, `CHANGELOG.md`, `.changeset/`, `docs/`, `CODE_OF_CONDUCT.md` and most of `.github/`
-  are upstream Quartz artefacts, not about this site.
+- `README.md` is Arash's own, not upstream's. Upgrades must keep it.
+- `CHANGELOG.md`, `.changeset/`, `docs/`, `CODE_OF_CONDUCT.md` and most of `.github/` are upstream
+  Quartz artefacts, not about this site.
 
 ## Layout
 
