@@ -41,7 +41,7 @@
   "bin": {
     "quartz": "./quartz/bootstrap-cli.mjs"
   },
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.31.0",
   "dependencies": {
     "@arashnrim/design": "github:arashnrim/design#v0.5.0",
     "@clack/prompts": "^1.8.0",

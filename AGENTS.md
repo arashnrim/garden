@@ -56,7 +56,7 @@
 
 ## Commands
 
-The project uses **pnpm** (`packageManager: pnpm@12.26.0`, `pnpm-lock.yaml`; Node ≥ 22.22,
+The project uses **pnpm** (`packageManager: pnpm@12.31.0`, `pnpm-lock.yaml`; Node ≥ 22.22,
 `.node-version` = 22.22.1). `npx` isn't on PATH in this environment — use `pnpm exec` / `pnpm`.
 
 ```bash
