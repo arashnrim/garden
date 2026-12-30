@@ -1,7 +1,7 @@
 ---
 title: Agentic systems
 created: 2025-02-04
-modified: 2026-12-29
+modified: 2026-12-30
 tags:
   - knowledge
   - ember
@@ -52,6 +52,14 @@ I found that I wasn't prompted much to manually review commands that an agentic 
 With such capable systems, it became easier to "take a model's word for it" and trust the output it produces. After all, if a system abides by your instructions, even understanding and completing the task to the spirit of the task and not merely the words, what are the chances that something catastrophically bad would happen?
 
 From here then begins this cycle of slight carelessness — the slipping of certain issues that otherwise would've been caught had I adopted a more tougher, scrutinising posture that I did at the start of using these agentic systems. When the chances of mistakes are low, the level of trust establishes a certain sense of _laissez faire_ between you and the model, potentially contributing to a greater likelihood of overlooking errors when they do happen.
+
+### Loss of experience
+
+You know that feeling when someone spoils a movie or a show for you ahead of time, and you feel this weird, inexplicable rage at them for ruining something? It turns out that that _something_ could be experience, and this is what I liken AI-assisted development to, at least for personal projects.
+
+It can feel liberating to let agentic systems loose on your existing codebases and projects, but I suppose there is also a certain regret in letting them implement the very things you thought about and not being able to directly immediately say if their implementation is good or bad, because you simply aren't familiar with them. Perhaps I'm being too emotional over source code, but there is a certain sense of loss when another system writes code for you in a codebase you own — the same loss of experience as being spoiled.
+
+In my experience, the "why didn't I think of that?" can be constructive, but the "I wish I thought of that" is a manifestation of this guilt — that you kinda got spoiled from the experience of learning and enjoying to solve it yourself as a person with the skills needed for the job. They sound similar, but I'd argue there's a distinction!
 
 [^1]: Around late December 2026; at first through a friend's shared link that gave me a week of Claude Pro, to which I subscribed to along with ChatGPT Plus to test both out for a month. 💸
 

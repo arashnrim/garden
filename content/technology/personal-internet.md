@@ -1,6 +1,7 @@
 ---
 title: A personal internet
 created: 2025-06-08
+modified: 2026-12-29
 tags:
   - thoughts
   - ember
@@ -23,6 +24,14 @@ A personal internet has been in my circle for a while already, and [I've even wr
 - While there's no explicit definition from an authoritative source of truth, the **web revival** can mean a wider internet-based movement that puts humanity, creativity, and equality as values in the face of rapid digitalisation and clustering. In my own words, I think it's the rejection that the social aspect of the internet must necessarily be centralised around the popular social media platforms we use daily (e.g. Instagram, X, TikTok).
 - [**IndieWeb**](https://indieweb.org/) (capital "I" and "W") is community of independent and personal websites, serving as a people-focused alternative to the corporate web. The community emphasises ten (plus one) principles of building on the open web. The video above mentions that this community likely made popular the term "indie web", but is not the sole and only implementation of it.
 - The **indie web** (lowercased, spaces) is the undefined term of a web that's created by people. Everything about a personal internet fits in the context of an indie web, because it's _independent_ — made by people to be seen by other people.
+
+# Website builders and the personal internet
+
+An interesting observation I've seen from my own foray into the personal internet is the intrinsic, almost intimate relationship between website builders and a personal internet. Most builders that are geared towards the personal internet utilise language and openness in a way that's refreshing to see in the internet we know today.
+
+Take, for example, [Neocities](https://neocities.org/); its own pitch to you, as an individual, is already about personal freedom — unlimited creativity, zero ads, with features so powerful yet easy to create with. More examples like [HOTGLUE](https://hotglue.me/), [wwwobble](https://wwwobble.org/), and [Lurk](https://lurk.me/)[1] have these really fun and cozy DIY vibe that begins with welcoming first, then building later.
+
+Maybe I've been approaching this very differently; the personal internet requires — mandates — individual participation; your personality is who you are. I think my more curiosity-driven perspective has slanted somewhat to something merely resembling observation, almost like a scientific study of things, rather than participation. Maybe it's time to change that! Maybe I'm thinking too much and reading too much into it?
 
 # Good places to start
 
@@ -53,3 +62,5 @@ Some help I've found that helps to implement the personal internet on a technica
 # Discussions from Beyond Text: The Handmade Web: Reclaiming Digital Spaces
 
 The discussions have moved over to [[reclaiming-digital-spaces|its own separate note]] — have a look!
+
+[^1]: These three links came from [`effigies@commons` on quxnet](https://quxnet.net/boards/comp.web/threads/1306?page=1#post-16783)!
