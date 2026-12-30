@@ -188,7 +188,7 @@ importers:
   .:
     dependencies:
       '@arashnrim/design':
-        specifier: github:arashnrim/design#19f8a175a7bb52aa10cb8ce284af14d3322ab103
+        specifier: github:arashnrim/design#v0.6.0
         version: https://codeload.github.com/arashnrim/design/tar.gz/19f8a175a7bb52aa10cb8ce284af14d3322ab103(@takumi-rs/core@2.24.1(preact@10.29.8))
       '@clack/prompts':
         specifier: ^1.8.0
