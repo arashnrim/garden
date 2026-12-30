@@ -26,6 +26,7 @@
 | `quartz.config.default.yaml` | Upstream's default config — reference only; diff against it to see customisations    |
 | `plugins/link-preview/`      | Our own plugin: draws each note's link preview with `@arashnrim/design`              |
 | `plugins/entrances/`         | Our own plugin: eases the lists on folder and tag pages into place                   |
+| `plugins/link-marks/`        | Our own plugin: marks links to other sites (↗), the blog (fn()) and so on            |
 | `quartz/`                    | Upstream engine (build pipeline, CLI, components, styles)                            |
 | `scripts/`                   | Our own scripts, e.g. `upgrade-quartz.mjs`                                           |
 | `quartz/static/fonts/`       | Symlinks to JetBrains Mono (in `@arashnrim/design`) and General Sans (see below)     |
@@ -108,6 +109,10 @@ Formatting:
 - `plugins/entrances/` uses the shared animations from `@arashnrim/design/motion`, like the blog's
   cards. Notes stay still on purpose, since text that moves is hard to read. It's also plain
   JavaScript in `dist/`, for the same reason.
+- `plugins/link-marks/` gives links in notes the same marks as the other sites (↗, `fn()`), using
+  `@arashnrim/design/links` and its `links.css`. They replace Quartz's own icon, so `externalLinkIcon`
+  is off. A link can opt out with `data-mark="none"` or `data-divider="none"`, or pick its tab with
+  `data-tab="same"` or `data-tab="new"`, written as HTML.
 - Design tokens come from `@arashnrim/design` (shared with arash.codes and blog.arash.codes, pinned
   to a release tag). `quartz/styles/custom.scss` maps them onto Quartz's variables, so the mapped
   colours **override** `theme.colors` in `quartz.config.yaml`. Only `tokens.css` is used;

@@ -1,6 +1,7 @@
 @use "./variables.scss" as *;
 // Shared tokens with arash.codes and blog.arash.codes (github.com/arashnrim/design)
 @use "../../node_modules/@arashnrim/design/styles/tokens.css";
+@use "../../node_modules/@arashnrim/design/styles/links.css";
 
 @font-face {
   font-family: "General Sans";
@@ -53,6 +54,10 @@ html {
   --gray: var(--color-text-muted);
   --darkgray: var(--color-text);
   --dark: var(--color-text);
+
+  // The names Astro gives the fonts on the other sites, which `--sans` and `--mono` rely on
+  --font-general-sans: "General Sans";
+  --font-jetbrains-mono: "JetBrains Mono";
 }
 
 *::selection {

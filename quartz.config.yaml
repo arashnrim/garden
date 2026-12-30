@@ -44,6 +44,7 @@ configuration:
         textHighlight: "#b3aa0288"
   links:
     markdownLinkResolution: shortest
+    externalLinkIcon: false
   contentIndex:
     enableSiteMap: true
     enableRSS: true
@@ -166,6 +167,9 @@ plugins:
     enabled: true
 
   - source: ./plugins/entrances
+    enabled: true
+
+  - source: ./plugins/link-marks
     enabled: true
 
   - source: "@quartz-community/cname"

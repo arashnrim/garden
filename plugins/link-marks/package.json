@@ -1,0 +1,20 @@
+{
+  "name": "link-marks",
+  "version": "1.0.0",
+  "description": "Marks where links to other sites lead, like the rest of arash.codes",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.js",
+    "./package.json": "./package.json"
+  },
+  "quartz": {
+    "name": "link-marks",
+    "displayName": "Link marks",
+    "category": "transformer",
+    "version": "1.0.0",
+    "quartzVersion": ">=5.1.0",
+    "defaultOrder": 65,
+    "defaultEnabled": true
+  }
+}
