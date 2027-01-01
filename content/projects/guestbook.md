@@ -1,6 +1,7 @@
 ---
 title: Arash's guestbook
 created: 2026-03-23
+modified: 2026-12-30
 tags:
   - spark
 ---
@@ -10,6 +11,15 @@ I've been inspired by the many different guestbooks as I explored [[personal-int
 [Visit the GitHub repository here!](https://github.com/arashnrim/guestbook)
 
 # Devlog
+
+**30 December 2026**
+
+I tried using an [[agentic-systems|agentic AI system]], Claude Code, to help me see what I can do to further extend the functionality of the guestbook. It eventually came up with the idea to use postcards: I had that idea too, but just didn't know how to execute it! Over a day or so, I went back and forth with it to shape and design how and what a postcard-like thing would look like. I think the few things that helped me understand guestbooks better:
+
+- What really sells a postcard — and it's the stamp and the little squiggly line, which I eventually learnt was a cancellation mark to invalidate the stamp so that it can't be reused. That's very sneaky, very suspicious, and very smart.
+- Claude Code helped me nail some of the pesky CSS problems that I've always had issues with time and again, though it never really did overwrite my changes at any time. The prompt-result-iterate cycle went rather smoothly.
+
+**I dunno**
 
 - I'm once again picking up [Astro](https://astro.build) as my preferred framework of choice. This scenario fits the bill perfectly; a small web app that only depends on a little bit of hydration and interactivity. Besides, I think I love Astro's philosophy of zero JavaScript by default; web apps should be light!
 - I spent a lot of time deciding on how the back-end implementation should be done. There are two major paths that I see:

@@ -1,6 +1,7 @@
 ---
 title: The theatre
 created: 2026-06-21
+modified: 2027-01-01
 tags:
   - spark
 ---
@@ -72,3 +73,12 @@ I'm realising lately that I haven't been remembering all the media I've watched 
   > - Some cast got so little screentime it makes you question what purpose they serve in the overall picture. Case in point: Ghost, Professor X (though I understand it was complicated due to Patrick Stewart's condition), the Scarlet Witch (only showing a < 15 second fight montage sprinkled with cuts).
   > - The plot holes that spawn faster than there can be Incursions. Most importantly: if the X-Men are the only people left in their world, or their world is left in an irreparable state, why not abandon ship to another one? Though I think Magneto anchors this somewhat: it doesn't matter in the end; all worlds are precious enough to want to fight to maintain.
   > - The plot design that has you going "so what was all that for?" Thinking about Thor temporarily receiving the Odinforce, the dialogue between Steve Rogers and Doom, which honestly could've been avoided, and that fight scene involving Tobey Maguire's Spider-Man.
+
+- [The Avengers](https://www.imdb.com/title/tt0848228/) (2012) 💻
+- [Thor: The Dark World](https://www.imdb.com/title/tt1981115/) (2013) 💻
+- [Guardians of the Galaxy](https://www.imdb.com/title/tt2015381/) (2014) 💻
+- [Avengers: Age of Ultron](https://www.imdb.com/title/tt2395427/) (2015) 💻
+
+  > [!note]- Notes for The Avengers, Thor: The Dark World, Guardians of the Galaxy, and Avengers: Age of Ultron
+  >
+  > Can you tell yet that I'm doing a full binge of the Infinity Saga to cleanse myself of what happened during Avengers: Doomsday?
