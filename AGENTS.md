@@ -27,6 +27,7 @@
 | `plugins/link-preview/`      | Our own plugin: draws each note's link preview with `@arashnrim/design`              |
 | `plugins/entrances/`         | Our own plugin: eases the lists on folder and tag pages into place                   |
 | `plugins/link-marks/`        | Our own plugin: marks links to other sites (↗), the blog (fn()) and so on            |
+| `plugins/site-metadata/`     | Our own plugin: the garden's name for search engines, and a home screen icon         |
 | `quartz/`                    | Upstream engine (build pipeline, CLI, components, styles)                            |
 | `scripts/`                   | Our own scripts, e.g. `upgrade-quartz.mjs`                                           |
 | `quartz/static/fonts/`       | Symlinks to JetBrains Mono (in `@arashnrim/design`) and General Sans (see below)     |
@@ -113,6 +114,8 @@ Formatting:
   `@arashnrim/design/links` and its `links.css`. They replace Quartz's own icon, so `externalLinkIcon`
   is off. A link can opt out with `data-mark="none"` or `data-divider="none"`, or pick its tab with
   `data-tab="same"` or `data-tab="new"`, written as HTML.
+- `plugins/site-metadata/` adds the home page's JSON-LD and the iPhone home screen icon to the page head,
+  so `Head.tsx` can stay upstream's.
 - Design tokens come from `@arashnrim/design` (shared with arash.codes and blog.arash.codes, pinned
   to a release tag). `quartz/styles/custom.scss` maps them onto Quartz's variables, so the mapped
   colours **override** `theme.colors` in `quartz.config.yaml`. Only `tokens.css` is used;

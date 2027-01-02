@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
   pageTitle: Δ Delta
-  pageTitleSuffix: ""
+  pageTitleSuffix: " | Δ Delta"
   enableSPA: true
   enablePopovers: true
   analytics:
@@ -164,6 +164,9 @@ plugins:
     enabled: false
 
   - source: ./plugins/link-preview
+    enabled: true
+
+  - source: ./plugins/site-metadata
     enabled: true
 
   - source: ./plugins/entrances
