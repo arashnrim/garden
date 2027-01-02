@@ -1,3 +1,5 @@
+![Δ next to my digital garden's homepage](.github/banner.png)
+
 # Δ Delta
 
 Welcome to the code repository for [Δ Delta](https://garden.arash.codes)! Δ Delta is my digital garden meant to be a consolidation of raw thoughts and ideas. It's powered by the amazing [Quartz 4](https://quartz.jzhao.xyz) and is the next step in my foray into digital gardening after making a previous, smaller one called Lectern for school notes.
