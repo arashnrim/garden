@@ -84,7 +84,8 @@ Formatting:
 
 ## Deploy & CI
 
-- Deployed on **Vercel** (`vercel.json`: `cleanUrls`). Pushing to `main` is what publishes.
+- Deployed on **Vercel** (`vercel.ts`: `cleanUrls`, and redirects from notes with a trailing slash).
+  Pushing to `main` is what publishes.
 - The workflows in `.github/workflows/` are upstream's and are all gated on
   `github.repository == 'jackyzha0/quartz'`, so **none of them run on this fork**. There is no CI
   safety net — build locally if you change config or engine code.
